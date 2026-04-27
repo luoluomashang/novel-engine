@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "base_views": {
+    "story_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "character_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "world_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "relationship_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "thread_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "progression_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "authoring_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    }
+  },
+  "effective_views": {
+    "story_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "character_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "world_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "relationship_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "thread_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "progression_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    },
+    "authoring_view": {
+      "status": "ready",
+      "last_build_id": "view-build:2026-04-26T13:59:11+00:00",
+      "last_success_at": "2026-04-26T13:59:11+00:00",
+      "input_hash": "view-build:2026-04-26T13:59:11+00:00",
+      "blocking_reason": "",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    }
+  },
+  "compiled_packs": {
+    "ch001": {
+      "status": "partial",
+      "last_build_id": "compiled-pack:2026-04-26T15:27:23+00:00",
+      "last_success_at": null,
+      "input_hash": "compiled-pack:2026-04-26T15:27:23+00:00",
+      "blocking_reason": "已生成部分 compiled pack 产物。",
+      "availability_scope": "current_stage_required",
+      "required_for_current_stage": true
+    }
+  }
+}

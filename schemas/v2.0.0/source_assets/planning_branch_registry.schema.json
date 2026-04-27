@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Planning Branch Registry",
+  "type": "object",
+  "required": ["schema_version", "modes", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "modes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["mode_id", "mode_name", "stage_scope", "target_effect", "can_change_end_goal", "requires_user_confirm", "forbidden_changes", "output_contract"],
+        "properties": {
+          "mode_id": {"type": "string"},
+          "mode_name": {"type": "string"},
+          "stage_scope": {"type": "array"},
+          "target_effect": {"type": "string"},
+          "can_change_end_goal": {"type": "boolean"},
+          "requires_user_confirm": {"type": "boolean"},
+          "forbidden_changes": {"type": "array"},
+          "output_contract": {"type": "object"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

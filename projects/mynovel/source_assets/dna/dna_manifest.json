@@ -1,0 +1,28 @@
+{
+  "schema_version": "2.0.0",
+  "asset_bundle_id": "mynovel:dna",
+  "generated_at": "2025-07-14T08:00:00+00:00",
+  "producer_stage": "dna_build",
+  "source_files": [
+    "source_assets/reference_analysis/reference_summary.json",
+    "source_assets/reference_analysis/reports/天启预报.json"
+  ],
+  "content_hashes": {},
+  "depends_on": [
+    "source_assets/reference_analysis/reference_manifest.json",
+    "source_assets/reference_analysis/reference_summary.json"
+  ],
+  "status": "ready",
+  "assets": {
+    "style_dna": "source_assets/dna/style_dna.json",
+    "scene_formulas": "source_assets/dna/scene_formulas.json",
+    "reader_hook_map": "source_assets/dna/reader_hook_map.json",
+    "banned_patterns": "source_assets/dna/banned_patterns.json",
+    "prose_constraints": "source_assets/dna/prose_constraints.json"
+  },
+  "constraint_count": 16,
+  "scene_formula_count": 5,
+  "hook_type_count": 5,
+  "banned_pattern_count": 8,
+  "summary_zh": "已基于《天启预报》人工精读三段（前段/中段/后段）完成完整DNA资产构建，共16条可执行约束、5条场景公式、5种钩子策略、8类禁用模式。所有资产均可直接用于立项、章纲、节奏和正文生成约束。"
+}

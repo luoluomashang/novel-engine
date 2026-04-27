@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Compiled Pack Manifest",
+  "type": "object",
+  "required": ["schema_version", "chapter_id", "dependencies", "status", "consumer_ready"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "dependencies": {"type": "array"},
+    "status": {"type": "string"},
+    "consumer_ready": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0.0",
+  "planning_blacklist": [
+    "summaryese",
+    "functional_commentary",
+    "empty_transition",
+    "result_first"
+  ],
+  "draft_blacklist": [
+    "meta_commentary",
+    "explanation_tone",
+    "user_input_restatement",
+    "cliche_templates",
+    "modern_register_leak"
+  ],
+  "final_review_blacklist": [
+    "summaryese",
+    "functional_commentary",
+    "translationese_or_abstract_modifier_stack",
+    "meta_commentary",
+    "cliche_templates"
+  ],
+  "hard_banned_patterns": [
+    "作为AI",
+    "本章主要讲述",
+    "为了推动剧情",
+    "读者可以看到",
+    "接下来他将"
+  ],
+  "rewrite_not_rephrase_rules": [
+    "如果问题是结构性空转，重排行动链，不只替换词语。",
+    "如果问题是解释腔，改成角色动作、对话或可见后果。",
+    "如果问题是结果先行，先写压力触发，再写角色反应和结果。"
+  ],
+  "allowlist_exceptions": [
+    "承担推进功能的直给解释。",
+    "角色化口语中的短促判断。",
+    "必要术语首次出现时的最小定义。",
+    "有效压力句和章末钩子。"
+  ],
+  "stage_bindings": {
+    "chapter_planning": [
+      "planning_blacklist",
+      "rewrite_not_rephrase_rules"
+    ],
+    "scene_planning": [
+      "planning_blacklist"
+    ],
+    "draft": [
+      "draft_blacklist"
+    ],
+    "review": [
+      "final_review_blacklist",
+      "allowlist_exceptions"
+    ],
+    "finalize": [
+      "hard_banned_patterns",
+      "rewrite_not_rephrase_rules"
+    ]
+  },
+  "severity_levels": {
+    "hard": [
+      "meta_commentary",
+      "user_input_restatement"
+    ],
+    "medium": [
+      "summaryese",
+      "functional_commentary",
+      "result_first"
+    ],
+    "soft": [
+      "translationese_or_abstract_modifier_stack",
+      "cliche_templates"
+    ]
+  },
+  "review_routes": {
+    "hard": "block_and_rewrite",
+    "medium": "targeted_rewrite",
+    "soft": "local_edit_if_not_structural"
+  },
+  "source_discussion_ref": {
+    "document": "Novel_Engine_v2.0.1_高分交互预设与工作流技能落地方案.md",
+    "section": "5.2/failure_mode_policy"
+  },
+  "summary_zh": "AI 味与失败模式治理已绑定规划、写作、审阅和定稿阶段。"
+}

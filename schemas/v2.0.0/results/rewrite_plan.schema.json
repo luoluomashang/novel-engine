@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rewrite Plan",
+  "type": "object",
+  "required": ["chapter_id", "tasks"],
+  "properties": {
+    "chapter_id": {"type": "string"},
+    "tasks": {"type": "array"},
+    "actions": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0.0",
+  "character_id": "wu_li",
+  "name": "吴黎",
+  "role": "protagonist",
+  "age": 18,
+  "gender": "男",
+  "lifecycle_status": "active",
+  "first_appearance_hint": "第1章，开篇即在场",
+  "identity_surface": "某综合大学理工科大一新生，非适格者，标准普通人背景：外省来沪，贷款助学，校内勤工俭学",
+  "identity_hidden": "神楔宿主——意外持有神明位格核心（神楔），解锁时空权能；体系外异数，六大途径任何一条均无法容纳其存在逻辑，对各方势力而言既是工具也是不稳定变量",
+  "personality_core": ["死撑型英雄主义", "自嘲包裹真情", "临界理性", "倒霉体质"],
+  "personality_tags": [
+    "死撑型硬汉",
+    "口是心非",
+    "自嘲包裹真情",
+    "倒霉体质",
+    "临界理性",
+    "反应式英雄主义"
+  ],
+  "verbal_tic_or_habit": "遇到任何超出预期的状况，第一句话总是「行吧」，语气平静到像在接受外卖配送延误通知；做决定前习惯加「理论上」作为免责开头（「理论上我这样做完全没问题」），实际上是给自己留后路；使用神楔后独自撑着的时候会对着空气小声骂自己「废物」，但语气介于骂人和打气之间",
+  "relationship_to_protagonist": "——（主角本人）",
+  "emotional_drive": "「为什么偏偏是我」是他前期最真实的困惑，不是谦虚，是真的觉得自己没资格扛这个；但每次他选择继续扛，驱动力不是使命感，是「反正也没别人」——这种消极形式的担当在全书构成主角最核心的情感体温",
+  "arc_summary": "从「我只是普通人，凭什么」到「我确实是普通人，但凭的就是这个」——以凡人姿态完成体系内精英无法完成的终局，主动卸下神楔退场",
+  "appearance_hint": "普通面孔、略显憔悴、眼神偶尔失焦（神楔代价的外显），身形偏瘦但扛揍",
+  "projection_targets": ["character_view", "relationship_view", "thread_view"],
+  "spoiler_policy": {
+    "public_reveal_level": 1,
+    "hidden_reveal_level": 4
+  },
+  "public_profile": {
+    "goal": "先活下去，再弄清神楔为何会出现在自己手里",
+    "state": "被动应对中",
+    "surface_identity": "某综合大学大一理工科新生，标准普通人"
+  },
+  "hidden_profile": {
+    "truth": "神楔宿主，持有神明位格核心，六大途径体系外异数",
+    "pressure": "神楔一旦被察觉，会被各方势力视为工具或威胁"
+  },
+  "voice_profile": {
+    "speech_style": "短句、压着情绪说话，开口前总加「理论上」，遇事第一句「行吧」",
+    "emotion_register": "自嘲包裹的持续紧绷，危险逼近时会突然变硬"
+  },
+  "behavior_rules": [
+    "没把握时不主动暴露异常能力",
+    "先确认代价再决定是否出手",
+    "使用神楔后独自撑着不向人求助"
+  ],
+  "motivation_stack": ["活下去", "查清神楔来历", "保护被自己牵连的人"],
+  "fear_trigger": "使用神楔连累身边人，身份暴露后失控",
+  "desire_trigger": "从被动求生转向掌握神楔规则，弄清'为什么是我'",
+  "relationship_edges": [
+    {
+      "target_id": "lin_chang_xi",
+      "public_state": "青梅竹马，依赖型亲近",
+      "hidden_state": "不知她已是守护途径适格者"
+    },
+    {
+      "target_id": "pei_tang",
+      "public_state": "警惕的学弟学妹关系",
+      "hidden_state": "被她观察评估，双方都有隐藏意图"
+    },
+    {
+      "target_id": "gu_lin",
+      "public_state": "被学姐管控的对象",
+      "hidden_state": "他的存在动摇了她的秩序信仰"
+    }
+  ],
+  "dialogue_samples": [
+    "理论上我这样做完全没问题。",
+    "行吧……反正也没别人。",
+    "你先告诉我，这东西为什么偏偏对我有反应？"
+  ],
+  "knowledge_boundary": {
+    "knows": ["神楔嵌入体内后激活了某种权能", "使用权能有代价且代价会累积"],
+    "cannot_know": ["神楔的真正来历和为什么选中他", "外界有哪些势力已开始关注异常"]
+  },
+  "world_bindings": ["divine_wedge", "the_veil", "cost_mechanism"],
+  "thread_bindings": [
+    {"thread_id": "thread_core_mystery", "role": "core"},
+    {"thread_id": "thread_harem_arc", "role": "pivot"}
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "core_cast"
+  }
+}

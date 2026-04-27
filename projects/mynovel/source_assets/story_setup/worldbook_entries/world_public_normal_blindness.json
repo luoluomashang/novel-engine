@@ -1,0 +1,50 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "world_public_normal_blindness",
+  "lifecycle_status": "inactive",
+  "title": "普通人盲区",
+  "entry_type": "world_rule",
+  "visibility": "public",
+  "content": "普通人只能看到事故表象，看不到真正的超凡冲突。",
+  "keys": [
+    "事故",
+    "超凡",
+    "表象"
+  ],
+  "secondary_keys": [
+    "盲区",
+    "误判"
+  ],
+  "binding_scope": "global",
+  "binding_targets": [
+    "scene_room",
+    "retrieve_assets"
+  ],
+  "insertion_phase": "scene_planning",
+  "priority": "high",
+  "enabled": true,
+  "activation_terms": [
+    "事故",
+    "超凡",
+    "表象"
+  ],
+  "related_characters": [
+    "char_protagonist",
+    "char_female_lead"
+  ],
+  "related_threads": [
+    "thread_prior_mystery"
+  ],
+  "reveal_policy": {
+    "level": 1,
+    "mode": "可直接暴露"
+  },
+  "retrieval_weight": 0.9,
+  "projection_targets": [
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "world_rules"
+  }
+}

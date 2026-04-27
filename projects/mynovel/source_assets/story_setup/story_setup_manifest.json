@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.0.0",
+  "asset_bundle_id": "story-setup:mynovel",
+  "generated_at": "2026-04-26T13:47:45+00:00",
+  "producer_stage": "story_setup",
+  "source_files": [
+    "source_assets/story_setup/story_setup_brief.json"
+  ],
+  "content_hashes": {
+    "source_assets/story_setup/character_cards/ai_fei_nie_er.json": "d4d6ea2ee415fabc37b72597148a2888755ef2d0b287133647072e82c778bc71",
+    "source_assets/story_setup/character_cards/char_enemy.json": "78c1c72be50ede4c3e26cbdc7d0b912f7d4cbb37a5fdf19c0c7440dd3c243565",
+    "source_assets/story_setup/character_cards/char_female_lead.json": "75394b0d79a306cb4067d7637be256bb94794b2e7b9869bda7f67936d3ad86b0",
+    "source_assets/story_setup/character_cards/char_protagonist.json": "2303ad1149dfb5003a1c24d5557b91fbbd1f3ad9e598d005d75e655bab82cbd5",
+    "source_assets/story_setup/character_cards/gu_lin.json": "6719cae96ffbde4766f819021abdb44e4a200fcc75819fc5b0da4a13f4a85edb",
+    "source_assets/story_setup/character_cards/lin_chang_xi.json": "f1d322575f024e7a809289f547619a5551357a1d0f74e6d618f5c8e3e23663cc",
+    "source_assets/story_setup/character_cards/manifest.json": "da05046cd80f2fb7808e3e12354ee86440b318e816f62479a33ea8a017002cce",
+    "source_assets/story_setup/character_cards/pei_tang.json": "fb14751ebaba1dbfe64b6f11200237cdf20b7c3f0ee08b4a485f13bed160619e",
+    "source_assets/story_setup/character_cards/wu_li.json": "1dc346bf10d5bca4fc6afd0dc8952fcd746f89711cad0f568b6ed075c93a2723",
+    "source_assets/story_setup/story_core_asset.json": "08c61218f2129944964bb56cba1ce00a54c55cdec9ab47629434b0ae29dc3e6a",
+    "source_assets/story_setup/story_setup_brief.json": "140d21c131603ecadb6df089294e69ca1cd0c6ca73d04aa05e7227e62be069aa",
+    "source_assets/story_setup/story_thread_pack.json": "e80f13e3408a445e5d526eb9b4a88869d1f7c0895d4d553ec401ec803f100c69",
+    "source_assets/story_setup/worldbook_entries/cost_mechanism.json": "2f105175fb3b857bca2b9975a57894273407a0f8bcdb13434e8e7299ead57880",
+    "source_assets/story_setup/worldbook_entries/divine_wedge.json": "7b4060dd80d319f85d37d231a8cf6ff4698a4608e665d2627155635b1ce4d34a",
+    "source_assets/story_setup/worldbook_entries/manifest.json": "6297b1b9a8fddf65b0d3b74ac4da8a5148a6d489a469f72acfe1c6cf74ae4891",
+    "source_assets/story_setup/worldbook_entries/pathway_abyss.json": "dea000f55ef3bb9e7b7d41242d9ea66288a4ec2a32733aaa9a83b2fef4293c68",
+    "source_assets/story_setup/worldbook_entries/pathway_destruction.json": "c3d374f37edf0d1545421f6012a335b93c625e589dee4378194933eb24fb5038",
+    "source_assets/story_setup/worldbook_entries/pathway_guardian.json": "85f8090cb1e827e7d4854960f9c89e67807b26b27b1ca553548325f4ec593acf",
+    "source_assets/story_setup/worldbook_entries/pathway_life.json": "47d841a5f074431aa404a3fb136df21a4078a54ba5a9d4aa341a69a5130d7e74",
+    "source_assets/story_setup/worldbook_entries/pathway_mystery.json": "752503fbfb0f5ea3ae14d8e5e7a6b3a5c5d543638f1022874eb27fe3bd54ffa7",
+    "source_assets/story_setup/worldbook_entries/pathway_truth.json": "82a7f243d8fafdf470f91d4be7c3ee34e12e8d8f23b92b771572753f4a32b8f5",
+    "source_assets/story_setup/worldbook_entries/qualified_ones.json": "1f8a153e55a19ed3a13117bc4906d7ed19b97169fe0aadf5e7c07226207cf9ba",
+    "source_assets/story_setup/worldbook_entries/six_pathways_overview.json": "dab7687f085bbb4cda8afed1df68ee921a4d367a4968f9c552fafa77225c64b1",
+    "source_assets/story_setup/worldbook_entries/the_veil.json": "1fbe68f6f10b3342bb3b556056141553e8e51de0f93a8d1f3a0cca36716a9bb2",
+    "source_assets/story_setup/worldbook_entries/world_hidden_protagonist_link.json": "9baed395c27bf0c8d90a0ffa9530eb8979d168686828b6b4802c88a7a6bbec17",
+    "source_assets/story_setup/worldbook_entries/world_hidden_pursuit_rule.json": "2c08487c4cbe662d905f94ca92bc1816bd765e90adf573566fed2763d31a239a",
+    "source_assets/story_setup/worldbook_entries/world_public_city_order.json": "f91263f9de6bdd2294ac309aa7def0376990f47e4bcade0e20435f0e6d8501db",
+    "source_assets/story_setup/worldbook_entries/world_public_normal_blindness.json": "881bccdcd17ffa742773a88ccb315bec7dda9af7277a058d04ce3b7d13abff9e"
+  },
+  "depends_on": [],
+  "status": "ready",
+  "projection_targets": [
+    "story_view",
+    "character_view",
+    "world_view",
+    "relationship_view",
+    "thread_view",
+    "progression_view"
+  ],
+  "published_view_targets": [
+    "story_view",
+    "character_view",
+    "world_view",
+    "relationship_view",
+    "thread_view",
+    "progression_view"
+  ],
+  "consumer_contracts": {
+    "chapter_room": [
+      "published/effective_views/story_view.json",
+      "published/effective_views/progression_view.json"
+    ],
+    "scene_room": [
+      "published/effective_views/story_view.json",
+      "published/effective_views/character_view.json",
+      "published/effective_views/world_view.json",
+      "published/effective_views/thread_view.json"
+    ]
+  },
+  "compile_hints": {
+    "compiler": "scripts/bridge/story_setup_compiler.py",
+    "rebuild": "scripts/bridge/rebuild_published_views.py",
+    "asset_layout": {
+      "character_cards": "directory_manifest",
+      "worldbook_entries": "directory_manifest",
+      "story_thread_pack": "synthesized_from_active_assets"
+    },
+    "last_publish": {
+      "scope": "character-card",
+      "asset_type": "story_setup",
+      "asset_ids": [
+        "ai_fei_nie_er"
+      ]
+    }
+  }
+}

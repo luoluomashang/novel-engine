@@ -1,0 +1,17 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-04-26T15:38:34+00:00",
+  "chapter_id": "ch001",
+  "status": "missing",
+  "checks": {
+    "delta_present": true,
+    "evidence_present": true,
+    "apply_report_present": true,
+    "delta_fact_count": 0,
+    "evidence_entry_count": 0,
+    "supporting_change_count": 0,
+    "evidence_ratio": 1.0
+  },
+  "warnings": [],
+  "summary_zh": "runtime facts 与 evidence 完整度已刷新。"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Style DNA",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "reference_count", "style_tags", "prompt_constraint_bundle", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "reference_count": {"type": "integer"},
+    "style_tags": {"type": "array"},
+    "prompt_constraint_bundle": {"type": "object"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

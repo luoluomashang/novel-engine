@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Input Interpretation Policy",
+  "type": "object",
+  "required": ["schema_version", "user_agency_mode", "dialogue_integration_mode", "action_attempt_translation", "decision_boundary", "auto_action_forbidden_types", "implicit_expansion_rules", "ooc_filter_rules", "retry_when_ambiguous", "projection_targets", "source_discussion_ref"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "user_agency_mode": {"type": "string"},
+    "dialogue_integration_mode": {"type": "string"},
+    "action_attempt_translation": {"type": "object"},
+    "decision_boundary": {"type": "array"},
+    "auto_action_forbidden_types": {"type": "array"},
+    "implicit_expansion_rules": {"type": "array"},
+    "ooc_filter_rules": {"type": "array"},
+    "retry_when_ambiguous": {"type": "array"},
+    "projection_targets": {"type": "array"},
+    "source_discussion_ref": {"type": "object"}
+  },
+  "additionalProperties": true
+}

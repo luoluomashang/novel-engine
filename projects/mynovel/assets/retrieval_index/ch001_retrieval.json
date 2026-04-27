@@ -1,0 +1,196 @@
+{
+  "schema_version": "2.0.0",
+  "chapter_id": "ch001",
+  "status": "degraded",
+  "relevant_characters": [
+    {
+      "id": "lin_chang_xi",
+      "character_id": "lin_chang_xi",
+      "name": "林长熙",
+      "role": "love_interest_1",
+      "appearance": "",
+      "current_situation": "主动低调，隐藏守护途径觉醒者身份",
+      "known_ability": "守护吴黎，确保他安全",
+      "reader_expectation": ""
+    },
+    {
+      "id": "wu_li",
+      "character_id": "wu_li",
+      "name": "吴黎",
+      "role": "protagonist",
+      "appearance": "",
+      "current_situation": "被动应对中",
+      "known_ability": "先活下去，再弄清神楔为何会出现在自己手里",
+      "reader_expectation": ""
+    },
+    {
+      "id": "ai_fei_nie_er",
+      "character_id": "ai_fei_nie_er",
+      "name": "艾菲涅尔·因茨贝特",
+      "role": "love_interest_3",
+      "appearance": "",
+      "current_situation": "以交换生身份进入吴黎的生活半径，对异常现象保持高敏感观察，但不会公开承认自己的真实判断标准。",
+      "known_ability": "完成交换学习与学术交流，并以专业名义接触与古代遗迹和异常记录相关的公开线索。",
+      "reader_expectation": ""
+    }
+  ],
+  "relevant_world_info": [],
+  "relevant_hooks": [
+    {
+      "id": "hook_001",
+      "owner_thread": "thread_external_pressure",
+      "description": "大一穷生捡到神明位格核心，时空权能随用随崩，偏偏没人知道为什么是他",
+      "priority": "high",
+      "status": "open"
+    },
+    {
+      "id": "hook_002",
+      "owner_thread": "thread_harem_arc",
+      "description": "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。",
+      "priority": "medium",
+      "status": "open"
+    }
+  ],
+  "recent_archives": [],
+  "query_contract": {
+    "chapter_id": "ch001",
+    "character_queries": [
+      {
+        "requested_id": "wu_li",
+        "source": "context_query.character_ids",
+        "aliases": [
+          "wu_li"
+        ],
+        "priority": "normal"
+      },
+      {
+        "requested_id": "lin_chang_xi",
+        "source": "context_query.character_ids",
+        "aliases": [
+          "lin_chang_xi"
+        ],
+        "priority": "normal"
+      }
+    ],
+    "world_queries": [
+      {
+        "term": "开篇立钩/立规则/立关系/给反压。",
+        "source": "context_query.keyword_queries"
+      },
+      {
+        "term": "大一穷学生意外持有神明'芯片'，时空权能爽到飞却随时精神崩碎——没人知道为什么偏偏选中他，包括他自己。",
+        "source": "context_query.keyword_queries"
+      },
+      {
+        "term": "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。",
+        "source": "context_query.keyword_queries"
+      },
+      {
+        "term": "试探",
+        "source": "context_query.keyword_queries"
+      },
+      {
+        "term": "追索",
+        "source": "context_query.keyword_queries"
+      },
+      {
+        "term": "陌生试探",
+        "source": "context_query.keyword_queries"
+      },
+      {
+        "term": "本章必须让主角感到‘再暴露一次就会被更高层盯上’。",
+        "source": "context_query.keyword_queries"
+      }
+    ],
+    "hook_queries": [],
+    "thread_ids": [
+      "thread_core_mystery",
+      "thread_external_pressure"
+    ],
+    "requested_scopes": {
+      "characters": 2,
+      "world_info": 7,
+      "hooks": 2
+    },
+    "raw_sources": {
+      "notes_for_context_compiler": []
+    }
+  },
+  "source_notes": {
+    "relevant_characters": [
+      {
+        "id": "lin_chang_xi",
+        "source": "context_query.character_ids",
+        "reason": "当前章节明确需要的人物相关集。",
+        "priority": 2,
+        "matched_requests": [
+          "lin_chang_xi"
+        ]
+      },
+      {
+        "id": "wu_li",
+        "source": "context_query.character_ids",
+        "reason": "当前章节明确需要的人物相关集。",
+        "priority": 2,
+        "matched_requests": [
+          "wu_li"
+        ]
+      },
+      {
+        "id": "ai_fei_nie_er",
+        "source": "character_public fallback",
+        "reason": "显式人物 query 未命中公开层别名，已按最小相关集回退。",
+        "priority": 2,
+        "matched_requests": []
+      }
+    ],
+    "relevant_world_info": [],
+    "relevant_hooks": [
+      {
+        "id": "hook_001",
+        "source": "context_query.thread_ids",
+        "reason": "仅保留与本章 thread / hook 直接相关的开放钩子。",
+        "priority": 2,
+        "matched_requests": [
+          "thread_external_pressure"
+        ]
+      },
+      {
+        "id": "hook_002",
+        "source": "open_hooks fallback",
+        "reason": "显式 hook/thread query 未命中开放钩子条目，已按最小相关集回退。",
+        "priority": 2,
+        "matched_requests": []
+      }
+    ],
+    "recent_archives": []
+  },
+  "retrieval_health": {
+    "passed": false,
+    "status": "degraded",
+    "issues": [
+      "world query 非空，但未命中公开层世界信息；当前结果依赖 fallback。",
+      "world query 非空，但 relevant_world_info 为空。"
+    ],
+    "requested_scopes": {
+      "characters": 2,
+      "world_info": 7,
+      "hooks": 2
+    },
+    "hit_counts": {
+      "characters": 3,
+      "world_info": 0,
+      "hooks": 2
+    }
+  },
+  "retrieval_boundary": {
+    "minimal_relevant_set": {
+      "character_limit": 3,
+      "world_info_limit": 2,
+      "hook_limit": 2,
+      "recent_archive_limit": 2
+    },
+    "stop_boundary": "命中角色最多 3 个、世界信息最多 2 条、开放钩子最多 2 条、最近章节最多 2 章后停止扩读。"
+  },
+  "summary_zh": "已召回角色 3 个、世界信息 0 条、开放钩子 2 条。 但存在 2 项 retrieval 告警。"
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0.0",
+  "chapter_id": "ch001",
+  "stage_id": "context_compile",
+  "stage_name": "场景规划",
+  "status": "ready",
+  "generated_at": "2026-04-26T15:27:23+00:00",
+  "source_path": "chapters/ch001/context_permission_source.json",
+  "compiled_pack_root": "published/compiled/chapters/ch001",
+  "max_reveal_level": 1,
+  "thread_permissions": [
+    {
+      "thread_id": "thread_external_pressure",
+      "can_write": [
+        "大一穷生捡到神明位格核心，时空权能随用随崩，偏偏没人知道为什么是他"
+      ],
+      "can_hint": [
+        "大一穷生捡到神明位格核心，时空权能随用随崩，偏偏没人知道为什么是他"
+      ],
+      "cannot_reveal": []
+    },
+    {
+      "thread_id": "thread_harem_arc",
+      "can_write": [
+        "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。"
+      ],
+      "can_hint": [
+        "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。"
+      ],
+      "cannot_reveal": []
+    }
+  ],
+  "character_knowledge_limits": [
+    {
+      "character": "吴黎",
+      "knows": [
+        "体内有某个东西，已主动激活，激活会有代价（失忆片段+偏头痛）",
+        "这次位移动作可能被路人看见（暴露风险，他自己的感知）",
+        "超凡公开存在（路人的漠然反应，他一直都知道）",
+        "林长熙今天刚好在同一区域这一事实"
+      ],
+      "cannot_know": [
+        "体内那个东西的名称、来历、等级",
+        "林长熙与自己存在守护关系",
+        "外界任何势力已关注到这次异常",
+        "这次位移是否真的被记录或上报",
+        "代价累积不归零的深层机制"
+      ]
+    },
+    {
+      "character": "林长熙",
+      "knows": [
+        "吴黎在同一区域（她刚好在）",
+        "吴黎在流鼻血（可见的身体外显）",
+        "吴黎看起来刚经历了什么（外部观察，不明原因）"
+      ],
+      "cannot_know": [
+        "吴黎体内异常的名称和来历",
+        "吴黎激活的具体机制",
+        "吴黎使用的代价有多重"
+      ]
+    }
+  ],
+  "forbidden_topics": [
+    "神楔（正文全程禁止出现，含叙述者视角）",
+    "守护途径（林长熙身份本章完全不暴露）",
+    "选中机制（禁止任何暗示'为什么是吴黎'的叙述）",
+    "外部势力察觉（本章不出现任何外部势力对异常的反应）",
+    "代价累积不归零（规则层信息禁止出现）",
+    "旁白升级宣告（'他的能力觉醒/成长'之类）",
+    "总结腔收尾（章末最后画面之后禁止追加任何文字）",
+    "文学化情感铺陈（'某种莫名情绪''不由得''只见'等 banned_words）",
+    "meta_commentary",
+    "explanation_tone",
+    "本章功能",
+    "读者会看到",
+    "作为AI",
+    "创作意图是",
+    "下面将",
+    "user_input_restatement",
+    "cliche_templates",
+    "modern_register_leak"
+  ],
+  "planning_source_ref": "scene_plan:ch001:2026-04-26T14:45:00+00:00",
+  "planning_trace": {
+    "primary_source": "explicit",
+    "fallback_used": true,
+    "proposal_scope": "bundle",
+    "revision_mode": "bundle",
+    "fallback_fields": [
+      "world_focus"
+    ],
+    "source_path": "projects\\mynovel\\chapters\\ch001\\scene_plan_source.json",
+    "discussion_ref": "{'scene_architect_pass': 'scene-architect:ch001:axis_b:2026-04-26', 'beat_designer_pass': 'beat-designer:ch001:axis_b:v1:2026-04-26'}"
+  }
+}

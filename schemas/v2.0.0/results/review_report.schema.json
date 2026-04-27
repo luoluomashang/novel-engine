@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Review Report",
+  "type": "object",
+  "required": ["chapter_id", "passed", "issues", "summary_zh"],
+  "properties": {
+    "chapter_id": {"type": "string"},
+    "passed": {"type": "boolean"},
+    "issues": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

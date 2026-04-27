@@ -1,0 +1,45 @@
+{
+  "schema_version": "2.0.0",
+  "view_id": "progression_view",
+  "layer": "base",
+  "build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "consumer_ready": true,
+  "progression": {
+    "current_arc": "第一卷-异常逼近",
+    "arc_goal": "以普通人之躯硬撑神明之力，查明神楔来历并活到拯救世界那天",
+    "progression_baseline": {
+      "current_arc": "第一卷-异常逼近",
+      "arc_type": "崛起",
+      "arc_goal": "以普通人之躯硬撑神明之力，查明神楔来历并活到拯救世界那天",
+      "arc_pressure": [
+        "异常暴露得越明显，追索就来得越快。",
+        "本章必须让主角感到‘再暴露一次就会被更高层盯上’。"
+      ],
+      "next_payoff_targets": [
+        "首章先立住危险门缝感和异常实锤，不急着直接兑现完整爽点。",
+        "本章先把怀疑坐实，不做真正和解。"
+      ]
+    }
+  },
+  "payoff_windows": [
+    {
+      "thread_id": "thread_external_pressure",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_harem_arc",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_core_mystery",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_prior_mystery",
+      "window": "ch005-ch010"
+    }
+  ],
+  "main_drive": "以普通人之躯硬撑神明之力（每次使用神楔代价为精神崩坏与身体损耗，无死亡硬线），查明来历不明的神楔真相并活到拯救世界那天，以凡人异数完成六大途径无法完成的终局",
+  "summary_zh": "基于 story_core_proposal（执楔，都市高武，番茄男频1000章）完成故事核心立项。主角吴黎，大一普通生，意外持有神明位格核心（神楔），解锁近神级时空权能，代价为精神崩坏与身体损耗累积不归零。谜底主线：神楔为何选中吴黎，前任持有者的遗愿与凡人意志对抗神明逻辑收束。帷幕之下六大途径（毁灭、神秘、真理、深渊、守护、生命）构成超凡秩序框架。四位女性角色各有独立情感驱动与闭环弧线（林长熙·守护途径青梅姐姐、裴棠·神秘途径腹黑学妹、艾菲涅尔·金发留学生、顾凛·真理途径高冷学姐）。全书三段弧1000章，以凡人姿态卸下神楔退场为终局。"
+}

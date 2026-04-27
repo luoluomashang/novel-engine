@@ -1,0 +1,168 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "base_views": {
+    "story_view": {
+      "path": "published/base_views/story_view.json",
+      "schema": "published_views/story_view.schema.json",
+      "producer": "scripts/bridge/story_setup_compiler.py",
+      "consumers": [
+        "chapter_room.py",
+        "compile_context.py",
+        "validate_consistency.py"
+      ]
+    },
+    "character_view": {
+      "path": "published/base_views/character_view.json",
+      "schema": "published_views/character_view.schema.json",
+      "producer": "scripts/bridge/story_setup_compiler.py",
+      "consumers": [
+        "scene_room.py",
+        "retrieve_assets.py",
+        "validate_spoiler.py",
+        "update_canon.py"
+      ]
+    },
+    "world_view": {
+      "path": "published/base_views/world_view.json",
+      "schema": "published_views/world_view.schema.json",
+      "producer": "scripts/bridge/story_setup_compiler.py",
+      "consumers": [
+        "scene_room.py",
+        "retrieve_assets.py",
+        "validate_spoiler.py"
+      ]
+    },
+    "relationship_view": {
+      "path": "published/base_views/relationship_view.json",
+      "schema": "published_views/relationship_view.schema.json",
+      "producer": "scripts/bridge/story_setup_compiler.py",
+      "consumers": [
+        "scene_room.py",
+        "update_canon.py"
+      ]
+    },
+    "thread_view": {
+      "path": "published/base_views/thread_view.json",
+      "schema": "published_views/thread_view.schema.json",
+      "producer": "scripts/bridge/story_setup_compiler.py",
+      "consumers": [
+        "scene_room.py",
+        "retrieve_assets.py",
+        "update_canon.py"
+      ]
+    },
+    "progression_view": {
+      "path": "published/base_views/progression_view.json",
+      "schema": "published_views/progression_view.schema.json",
+      "producer": "scripts/bridge/story_setup_compiler.py",
+      "consumers": [
+        "chapter_room.py",
+        "build_permission_pack.py",
+        "compile_context.py",
+        "update_canon.py"
+      ]
+    },
+    "authoring_view": {
+      "path": "published/base_views/authoring_view.json",
+      "schema": "published_views/authoring_view.schema.json",
+      "producer": "scripts/bridge/authoring_setup_compiler.py",
+      "consumers": [
+        "chapter_room.py",
+        "scene_room.py",
+        "compile_context.py",
+        "export_prompt_pack.py",
+        "review_chapter.py",
+        "finalize_chapter.py"
+      ]
+    }
+  },
+  "effective_views": {
+    "story_view": {
+      "path": "published/effective_views/story_view.json",
+      "schema": "published_views/story_view.schema.json",
+      "producer": "scripts/bridge/merge_runtime_facts.py",
+      "consumers": [
+        "chapter_room.py",
+        "compile_context.py",
+        "validate_consistency.py"
+      ]
+    },
+    "character_view": {
+      "path": "published/effective_views/character_view.json",
+      "schema": "published_views/character_view.schema.json",
+      "producer": "scripts/bridge/merge_runtime_facts.py",
+      "consumers": [
+        "scene_room.py",
+        "retrieve_assets.py",
+        "validate_spoiler.py",
+        "update_canon.py"
+      ]
+    },
+    "world_view": {
+      "path": "published/effective_views/world_view.json",
+      "schema": "published_views/world_view.schema.json",
+      "producer": "scripts/bridge/merge_runtime_facts.py",
+      "consumers": [
+        "scene_room.py",
+        "retrieve_assets.py",
+        "validate_spoiler.py"
+      ]
+    },
+    "relationship_view": {
+      "path": "published/effective_views/relationship_view.json",
+      "schema": "published_views/relationship_view.schema.json",
+      "producer": "scripts/bridge/merge_runtime_facts.py",
+      "consumers": [
+        "scene_room.py",
+        "update_canon.py"
+      ]
+    },
+    "thread_view": {
+      "path": "published/effective_views/thread_view.json",
+      "schema": "published_views/thread_view.schema.json",
+      "producer": "scripts/bridge/merge_runtime_facts.py",
+      "consumers": [
+        "scene_room.py",
+        "retrieve_assets.py",
+        "update_canon.py"
+      ]
+    },
+    "progression_view": {
+      "path": "published/effective_views/progression_view.json",
+      "schema": "published_views/progression_view.schema.json",
+      "producer": "scripts/bridge/merge_runtime_facts.py",
+      "consumers": [
+        "chapter_room.py",
+        "build_permission_pack.py",
+        "compile_context.py",
+        "update_canon.py"
+      ]
+    },
+    "authoring_view": {
+      "path": "published/effective_views/authoring_view.json",
+      "schema": "published_views/authoring_view.schema.json",
+      "producer": "scripts/bridge/merge_runtime_facts.py",
+      "consumers": [
+        "chapter_room.py",
+        "scene_room.py",
+        "compile_context.py",
+        "export_prompt_pack.py",
+        "review_chapter.py",
+        "finalize_chapter.py"
+      ]
+    }
+  },
+  "compiled_packs": {
+    "ch001": {
+      "path": "published/compiled/chapters/ch001",
+      "schema": "published_views/compiled_pack_manifest.schema.json",
+      "producer": "scripts/bridge/rebuild_published_views.py",
+      "consumers": [
+        "draft-chapter",
+        "review_chapter.py",
+        "export_prompt_pack.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scene Plan Source",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "plan_id",
+    "chapter_id",
+    "discussion_summary",
+    "beat_count_target",
+    "beat_strategy",
+    "beat_candidates",
+    "reveal_budget",
+    "permission_intent",
+    "query_focus",
+    "source_discussion_ref"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "plan_id": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "discussion_summary": {"type": "string"},
+    "beat_count_target": {"type": "integer", "minimum": 1},
+    "beat_strategy": {"type": "string"},
+    "beat_candidates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "goal", "conflict", "turn", "exit_hook"],
+        "properties": {
+          "beat_id": {"type": ["integer", "string"]},
+          "title": {"type": "string"},
+          "goal": {"type": "string"},
+          "conflict": {"type": "string"},
+          "turn": {"type": "string"},
+          "exit_hook": {"type": "string"},
+          "beat_type": {"type": "string"},
+          "active_role": {"type": "string"},
+          "visible_action": {"type": "string"},
+          "relationship_shift": {"type": "string"},
+          "information_drop": {"type": "string"},
+          "emotion_curve": {"type": "object"},
+          "micro_hook": {"type": "string"},
+          "exit_state": {"type": "string"},
+          "writer_view": {"type": "object"},
+          "reveal_limit": {"type": "integer", "minimum": 1}
+        },
+        "additionalProperties": true
+      }
+    },
+    "reveal_budget": {
+      "type": "object",
+      "required": ["max_reveal_level"],
+      "properties": {
+        "max_reveal_level": {"type": "integer", "minimum": 1},
+        "forbidden_reveals": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      },
+      "additionalProperties": true
+    },
+    "permission_intent": {
+      "type": "object",
+      "required": ["thread_permissions", "character_knowledge_limits"],
+      "properties": {
+        "thread_permissions": {"type": "array", "items": {"type": "object"}},
+        "character_knowledge_limits": {"type": "array", "items": {"type": "object"}},
+        "forbidden_topics": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "query_focus": {
+      "type": "object",
+      "required": ["keyword_queries"],
+      "properties": {
+        "character_ids": {"type": "array", "items": {"type": "string"}},
+        "thread_ids": {"type": "array", "items": {"type": "string"}},
+        "keyword_queries": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "active_cast_focus": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "thread_focus": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "world_focus": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "rhythm_constraints": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "forbidden_reveals": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "writer_pressure_notes": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "revision_notes": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "source_discussion_ref": {"type": "string"},
+    "user_confirmed_constraints": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "planning_trace": {"type": "object"}
+  },
+  "additionalProperties": true
+}

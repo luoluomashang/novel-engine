@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "chapter_id": "ch001",
+  "chapter_plan_source_id": "chapter_plan:ch001:2026-04-26T14:15:22+00:00",
+  "scene_plan_source_id": "scene_plan:ch001:2026-04-26T14:45:00+00:00",
+  "latest_chapter_proposal_id": "chapter_planning:ch001:2026-04-26T14:33:25+00:00",
+  "latest_scene_proposal_id": "scene_planning:ch001:2026-04-26T15:21:31+00:00",
+  "latest_confirmed_chapter_proposal_id": "chapter_planning:ch001:2026-04-26T14:33:25+00:00",
+  "latest_confirmed_scene_proposal_id": "scene_planning:ch001:2026-04-26T15:21:31+00:00",
+  "upstream_story_view_build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "upstream_progression_view_build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "status": "scene_planning_confirmed",
+  "updated_at": "2026-04-26T15:21:31+00:00"
+}

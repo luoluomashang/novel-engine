@@ -1,0 +1,522 @@
+{
+  "schema_version": "2.0.0",
+  "view_id": "character_view",
+  "layer": "effective",
+  "build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "consumer_ready": true,
+  "active_character_ids": [
+    "ai_fei_nie_er",
+    "char_enemy",
+    "char_female_lead",
+    "char_protagonist",
+    "gu_lin",
+    "lin_chang_xi",
+    "pei_tang",
+    "wu_li"
+  ],
+  "characters": [
+    {
+      "character_id": "ai_fei_nie_er",
+      "lifecycle_status": "active",
+      "name": "艾菲涅尔·因茨贝特",
+      "role": "love_interest_3",
+      "public_profile": {
+        "goal": "完成交换学习与学术交流，并以专业名义接触与古代遗迹和异常记录相关的公开线索。",
+        "state": "以交换生身份进入吴黎的生活半径，对异常现象保持高敏感观察，但不会公开承认自己的真实判断标准。",
+        "surface_identity": "某国考古学交换生，礼貌直率，对中国校园文化和本地习俗充满强烈好奇。"
+      },
+      "hidden_profile": {
+        "truth": "疑似某国皇女，某古老贵族传承的持有者；来华的真正目标是核验家族旧史中关于帷幕异常事件的残缺记录，并与当前异常实况进行实地比对，为家族传承补充最新的现场信息。",
+        "pressure": "她从小接受的训练要求她把卷入异常的人都视为可评估、可利用的变量，但与吴黎并肩后，她开始怀疑传承使命真正应当保护的是规则，还是人。"
+      },
+      "voice_profile": {
+        "speech_style": "中文说得认真而略带口音，句子通常很直；遇到真正重要的话题，会先用中文起句“我有一个问题”，再切到英语把意思补完整；不懂就当场问，不靠暧昧试探。",
+        "emotion_register": "社交时礼貌明亮，判断时直白锋利；一旦触及家族、传承或真实任务，她会先收起笑意，再把情绪压得更平。"
+      },
+      "behavior_rules": [
+        "可以借“外国人不懂”的直球身份问出别人绕开的敏感问题，但她不是故意装傻。",
+        "小黑本打开时偏观察和记录，小黑本合上时进入真实判断或防御状态。",
+        "公开行动优先用交换生、考古学或学术调查的理由包装，避免直接暴露传承任务。"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "wu_li",
+          "public_state": "以交换生与考古专业的身份接近他，对他保持明显的观察与试探；关系在冲突和互相拆穿中转为能并肩处理异常的同行者。",
+          "hidden_state": "最初把他视为与异常线索高度相关的观察对象，后来逐步把他当成自己愿意亲自站队的人。"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "家族传承中留有与帷幕异常相关的残缺记录",
+          "吴黎多次出现在异常事件的关键位置",
+          "自己的任务包含对异常线索和相关人员的接触、核验与上报"
+        ],
+        "cannot_know": [
+          "近期异常背后的真正源头",
+          "为什么吴黎会反复卷入这些异常",
+          "这条异常链条与更高层布局的完整逻辑"
+        ]
+      },
+      "world_bindings": [
+        "the_veil"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_external_pressure",
+          "role": "external_tracker"
+        },
+        {
+          "thread_id": "thread_harem_arc",
+          "role": "late_joiner"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    },
+    {
+      "character_id": "char_enemy",
+      "lifecycle_status": "active",
+      "name": "待定压迫源",
+      "role": "阶段压迫源",
+      "public_profile": {
+        "goal": "回收异常线索并抹掉见过它的人。",
+        "state": "主动追索",
+        "surface_identity": "比主角先熟悉异常规则的猎手。"
+      },
+      "hidden_profile": {
+        "truth": "压迫源背后势力需要确认主角与异常的真实关联。",
+        "pressure": "他不能空手回去，也不能让主角过早死掉。"
+      },
+      "voice_profile": {
+        "speech_style": "命令句和短促判断为主。",
+        "emotion_register": "持续施压，不浪费解释。"
+      },
+      "behavior_rules": [
+        "每次出手都要比上次更近一步。",
+        "不在公开层暴露真正任务边界。"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "char_protagonist",
+          "public_state": "猎人与猎物",
+          "hidden_state": "对主角身份另有确认任务"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "异常会识别特定目标",
+          "主角身上出现了异常指向"
+        ],
+        "cannot_know": [
+          "主角与旧案的完整因果"
+        ]
+      },
+      "world_bindings": [
+        "world_public_city_order",
+        "world_hidden_pursuit_rule"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_core_mystery",
+          "role": "hunter"
+        },
+        {
+          "thread_id": "thread_external_pressure",
+          "role": "pressure"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    },
+    {
+      "character_id": "char_female_lead",
+      "lifecycle_status": "active",
+      "name": "待定关键配角",
+      "role": "关键配角",
+      "public_profile": {
+        "goal": "确认主角与异常事件的关系。",
+        "state": "试探观察",
+        "surface_identity": "比主角更早接触异常的人。"
+      },
+      "hidden_profile": {
+        "truth": "关键配角来自处理异常事件的秘密系统。",
+        "pressure": "她既要接近主角，又不能过早暴露自己的真实立场。"
+      },
+      "voice_profile": {
+        "speech_style": "话不多，句子稳，常用反问逼对方露底。",
+        "emotion_register": "表面克制，底层始终在算风险。"
+      },
+      "behavior_rules": [
+        "先观察，再给最小量信息。",
+        "不在没有确认前暴露系统层背景。"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "char_protagonist",
+          "public_state": "互疑",
+          "hidden_state": "未来会短暂联手"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "异常事件并非孤例",
+          "主角与异常的反应不正常"
+        ],
+        "cannot_know": [
+          "异常完整来源",
+          "背后势力的终极目的"
+        ]
+      },
+      "world_bindings": [
+        "world_public_normal_blindness",
+        "world_hidden_pursuit_rule"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_prior_mystery",
+          "role": "investigator"
+        },
+        {
+          "thread_id": "thread_external_pressure",
+          "role": "observer"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    },
+    {
+      "character_id": "char_protagonist",
+      "lifecycle_status": "active",
+      "name": "待定主角",
+      "role": "主角",
+      "public_profile": {
+        "goal": "先活下来，再弄清异常为何会主动找上自己。",
+        "state": "被动求生",
+        "surface_identity": "表面上仍是普通人。"
+      },
+      "hidden_profile": {
+        "truth": "主角并非偶然卷入异常，而是被某种异常力量主动锁定。",
+        "pressure": "一旦身份坐实，就会成为更高层追索目标。"
+      },
+      "voice_profile": {
+        "speech_style": "短句、压着情绪说话，危险逼近时会突然变硬。",
+        "emotion_register": "克制中的持续紧绷。"
+      },
+      "behavior_rules": [
+        "没有把握时不主动暴露自己知道异常。",
+        "先确认风险，再决定是否出手。"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "char_female_lead",
+          "public_state": "陌生试探",
+          "hidden_state": "共同卷入旧案后会短暂联手"
+        },
+        {
+          "target_id": "char_enemy",
+          "public_state": "敌意锁定",
+          "hidden_state": "被异常物标记后成为清除目标"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "异常会主动发出信号",
+          "异常一旦暴露会引来追索"
+        ],
+        "cannot_know": [
+          "异常与自己真正关联的来源"
+        ]
+      },
+      "world_bindings": [
+        "world_public_city_order",
+        "world_hidden_protagonist_link"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_core_mystery",
+          "role": "core"
+        },
+        {
+          "thread_id": "thread_prior_mystery",
+          "role": "witness"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    },
+    {
+      "character_id": "gu_lin",
+      "lifecycle_status": "active",
+      "name": "顾凛",
+      "role": "love_interest_4",
+      "public_profile": {
+        "goal": "管控超凡体系外的异常，维护规则秩序",
+        "state": "S级适格者主动降权，以普通学姐身份行事",
+        "surface_identity": "某综合大学大三物理系学生，高冷，不近人情，实则是真理途径S级适格者"
+      },
+      "hidden_profile": {
+        "truth": "真理途径S级觉醒者，主动申请降权；她的秩序信仰被吴黎这个体系外异数正面冲击",
+        "pressure": "按规则她应当管控甚至消除吴黎这类体系外异常，但他的存在方式瓦解了她信仰的地基"
+      },
+      "voice_profile": {
+        "speech_style": "只给结论不给过程，陈述句末不上扬；被逼哑口无言时多说一句多余的话，然后自己沉默",
+        "emotion_register": "绝对理性的外壳包裹真实情感，唯一泄漏口是偶尔那句多余的话"
+      },
+      "behavior_rules": [
+        "从不打伞（被淋是算错天气的代价）",
+        "接受吴黎递来的伞是全书第一次破例",
+        "被逼到无话可说时说一句多余的话，然后沉默"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "wu_li",
+          "public_state": "体系外异常，需要管控的对象",
+          "hidden_state": "她秩序信仰被冲击的来源，最终选择以个人意志为他兜底"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "吴黎是六大途径体系外的异数，存在是规则撕裂口",
+          "某种来历不明的力量在他身上"
+        ],
+        "cannot_know": [
+          "那种力量是神楔",
+          "神楔的真正来历和位格"
+        ]
+      },
+      "world_bindings": [
+        "the_veil",
+        "qualified_ones",
+        "pathway_truth",
+        "six_pathways_overview"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_core_mystery",
+          "role": "antagonist_then_ally"
+        },
+        {
+          "thread_id": "thread_harem_arc",
+          "role": "climax"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    },
+    {
+      "character_id": "lin_chang_xi",
+      "lifecycle_status": "active",
+      "name": "林长熙",
+      "role": "love_interest_1",
+      "public_profile": {
+        "goal": "守护吴黎，确保他安全",
+        "state": "主动低调，隐藏守护途径觉醒者身份",
+        "surface_identity": "某综合大学大三学生，表面普通，实为守护途径适格者"
+      },
+      "hidden_profile": {
+        "truth": "守护途径中阶觉醒者，守护对象一直是吴黎，力量与守护意志直接绑定",
+        "pressure": "守护途径力量若被发现会被超凡组织纳入管控体系；同时不想让吴黎知道自己已觉醒"
+      },
+      "voice_profile": {
+        "speech_style": "打电话开头永远是「吃了没」，习惯把东西递到吴黎手边，被道谢时微皱眉什么都不说",
+        "emotion_register": "温柔稳定，把担心藏在日常关心里，从不点破"
+      },
+      "behavior_rules": [
+        "刻意把守护途径能力藏在生活关心里使用",
+        "不主动暴露觉醒者身份给吴黎",
+        "吴黎遇险时会以不暴露能力的方式介入"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "wu_li",
+          "public_state": "青梅竹马，邻家姐姐式亲近",
+          "hidden_state": "守护途径觉醒者，守护对象即吴黎，他不知道"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "吴黎身边出现了超凡异常",
+          "自己的守护途径力量与守护吴黎的意志绑定"
+        ],
+        "cannot_know": [
+          "神楔的存在和来历",
+          "吴黎使用神楔的代价有多重"
+        ]
+      },
+      "world_bindings": [
+        "the_veil",
+        "qualified_ones",
+        "pathway_guardian"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_harem_arc",
+          "role": "anchor"
+        },
+        {
+          "thread_id": "thread_core_mystery",
+          "role": "side"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    },
+    {
+      "character_id": "pei_tang",
+      "lifecycle_status": "active",
+      "name": "裴棠",
+      "role": "love_interest_2",
+      "public_profile": {
+        "goal": "追踪感应到的未知残响，确认来源",
+        "state": "伪装成普通学妹，实际在执行暗线追踪任务",
+        "surface_identity": "某综合大学大一计算机系学生，表面是个爱玩手机的腹黑学妹"
+      },
+      "hidden_profile": {
+        "truth": "神秘途径觉醒者，能感应超凡世界中理性无法触及的信息残片；某暗线组织的外围探查者，感应到吴黎身边的未知残响",
+        "pressure": "组织要求她评估并上报，但她感应到的只是边缘信号，根本无法确认来源是什么"
+      },
+      "voice_profile": {
+        "speech_style": "关键节点低头玩手机，用「是吗，好巧」+歪头回应试探，话永远说七分",
+        "emotion_register": "克制、算计，但偶尔把那三分藏进一个多余的眼神"
+      },
+      "behavior_rules": [
+        "重要场合低头玩手机（实际一字不漏在听）",
+        "不主动透露自己的真实目的",
+        "被吴黎无意中破坏计划时停顿0.5秒说「……行」"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "wu_li",
+          "public_state": "腹黑学妹，时不时出现在他附近",
+          "hidden_state": "在观察他身上的未知残响，被他打破预期后逐渐心动"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "吴黎身边存在超凡世界理性层无法解释的信息残响",
+          "某暗线组织在关注这个异常"
+        ],
+        "cannot_know": [
+          "神楔的存在",
+          "那个「未知残响」实际上就是神楔的边缘信号"
+        ]
+      },
+      "world_bindings": [
+        "the_veil",
+        "qualified_ones",
+        "pathway_mystery"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_core_mystery",
+          "role": "tracker"
+        },
+        {
+          "thread_id": "thread_harem_arc",
+          "role": "late_joiner"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    },
+    {
+      "character_id": "wu_li",
+      "lifecycle_status": "active",
+      "name": "吴黎",
+      "role": "protagonist",
+      "public_profile": {
+        "goal": "先活下去，再弄清神楔为何会出现在自己手里",
+        "state": "被动应对中",
+        "surface_identity": "某综合大学大一理工科新生，标准普通人"
+      },
+      "hidden_profile": {
+        "truth": "神楔宿主，持有神明位格核心，六大途径体系外异数",
+        "pressure": "神楔一旦被察觉，会被各方势力视为工具或威胁"
+      },
+      "voice_profile": {
+        "speech_style": "短句、压着情绪说话，开口前总加「理论上」，遇事第一句「行吧」",
+        "emotion_register": "自嘲包裹的持续紧绷，危险逼近时会突然变硬"
+      },
+      "behavior_rules": [
+        "没把握时不主动暴露异常能力",
+        "先确认代价再决定是否出手",
+        "使用神楔后独自撑着不向人求助"
+      ],
+      "relationship_edges": [
+        {
+          "target_id": "lin_chang_xi",
+          "public_state": "青梅竹马，依赖型亲近",
+          "hidden_state": "不知她已是守护途径适格者"
+        },
+        {
+          "target_id": "pei_tang",
+          "public_state": "警惕的学弟学妹关系",
+          "hidden_state": "被她观察评估，双方都有隐藏意图"
+        },
+        {
+          "target_id": "gu_lin",
+          "public_state": "被学姐管控的对象",
+          "hidden_state": "他的存在动摇了她的秩序信仰"
+        }
+      ],
+      "knowledge_boundary": {
+        "knows": [
+          "神楔嵌入体内后激活了某种权能",
+          "使用权能有代价且代价会累积"
+        ],
+        "cannot_know": [
+          "神楔的真正来历和为什么选中他",
+          "外界有哪些势力已开始关注异常"
+        ]
+      },
+      "world_bindings": [
+        "divine_wedge",
+        "the_veil",
+        "cost_mechanism"
+      ],
+      "thread_bindings": [
+        {
+          "thread_id": "thread_core_mystery",
+          "role": "core"
+        },
+        {
+          "thread_id": "thread_harem_arc",
+          "role": "pivot"
+        }
+      ],
+      "projection_targets": [
+        "character_view",
+        "relationship_view",
+        "thread_view"
+      ]
+    }
+  ],
+  "summary_zh": "当前共有 8 张 active 角色卡进入 published view。",
+  "base_build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "applied_fact_ids": [],
+  "rejected_fact_ids": [],
+  "conflicted_fact_ids": [],
+  "runtime_conflicts": []
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.0.0",
+  "view_id": "relationship_view",
+  "layer": "base",
+  "build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "consumer_ready": true,
+  "relationships": [
+    {
+      "source_id": "ai_fei_nie_er",
+      "target_id": "wu_li",
+      "public_state": "以交换生与考古专业的身份接近他，对他保持明显的观察与试探；关系在冲突和互相拆穿中转为能并肩处理异常的同行者。",
+      "hidden_state": "最初把他视为与异常线索高度相关的观察对象，后来逐步把他当成自己愿意亲自站队的人。"
+    },
+    {
+      "source_id": "char_enemy",
+      "target_id": "char_protagonist",
+      "public_state": "猎人与猎物",
+      "hidden_state": "对主角身份另有确认任务"
+    },
+    {
+      "source_id": "char_female_lead",
+      "target_id": "char_protagonist",
+      "public_state": "互疑",
+      "hidden_state": "未来会短暂联手"
+    },
+    {
+      "source_id": "char_protagonist",
+      "target_id": "char_female_lead",
+      "public_state": "陌生试探",
+      "hidden_state": "共同卷入旧案后会短暂联手"
+    },
+    {
+      "source_id": "char_protagonist",
+      "target_id": "char_enemy",
+      "public_state": "敌意锁定",
+      "hidden_state": "被异常物标记后成为清除目标"
+    },
+    {
+      "source_id": "gu_lin",
+      "target_id": "wu_li",
+      "public_state": "体系外异常，需要管控的对象",
+      "hidden_state": "她秩序信仰被冲击的来源，最终选择以个人意志为他兜底"
+    },
+    {
+      "source_id": "lin_chang_xi",
+      "target_id": "wu_li",
+      "public_state": "青梅竹马，邻家姐姐式亲近",
+      "hidden_state": "守护途径觉醒者，守护对象即吴黎，他不知道"
+    },
+    {
+      "source_id": "pei_tang",
+      "target_id": "wu_li",
+      "public_state": "腹黑学妹，时不时出现在他附近",
+      "hidden_state": "在观察他身上的未知残响，被他打破预期后逐渐心动"
+    },
+    {
+      "source_id": "wu_li",
+      "target_id": "lin_chang_xi",
+      "public_state": "青梅竹马，依赖型亲近",
+      "hidden_state": "不知她已是守护途径适格者"
+    },
+    {
+      "source_id": "wu_li",
+      "target_id": "pei_tang",
+      "public_state": "警惕的学弟学妹关系",
+      "hidden_state": "被她观察评估，双方都有隐藏意图"
+    },
+    {
+      "source_id": "wu_li",
+      "target_id": "gu_lin",
+      "public_state": "被学姐管控的对象",
+      "hidden_state": "他的存在动摇了她的秩序信仰"
+    },
+    {
+      "source_id": "ai_fei_nie_er",
+      "target_id": "wu_li",
+      "public_state": "以交换生与考古专业的身份接近他，对他保持明显的观察与试探；关系在冲突和互相拆穿中转为能并肩处理异常的同行者。",
+      "hidden_state": "最初把他视为与异常线索高度相关的观察对象，后来逐步把他当成自己愿意亲自站队的人。"
+    },
+    {
+      "source_id": "char_enemy",
+      "target_id": "char_protagonist",
+      "public_state": "猎人与猎物",
+      "hidden_state": "对主角身份另有确认任务"
+    },
+    {
+      "source_id": "char_female_lead",
+      "target_id": "char_protagonist",
+      "public_state": "互疑",
+      "hidden_state": "未来会短暂联手"
+    },
+    {
+      "source_id": "char_protagonist",
+      "target_id": "char_female_lead",
+      "public_state": "陌生试探",
+      "hidden_state": "共同卷入旧案后会短暂联手"
+    },
+    {
+      "source_id": "char_protagonist",
+      "target_id": "char_enemy",
+      "public_state": "敌意锁定",
+      "hidden_state": "被异常物标记后成为清除目标"
+    },
+    {
+      "source_id": "gu_lin",
+      "target_id": "wu_li",
+      "public_state": "体系外异常，需要管控的对象",
+      "hidden_state": "她秩序信仰被冲击的来源，最终选择以个人意志为他兜底"
+    },
+    {
+      "source_id": "lin_chang_xi",
+      "target_id": "wu_li",
+      "public_state": "青梅竹马，邻家姐姐式亲近",
+      "hidden_state": "守护途径觉醒者，守护对象即吴黎，他不知道"
+    },
+    {
+      "source_id": "pei_tang",
+      "target_id": "wu_li",
+      "public_state": "腹黑学妹，时不时出现在他附近",
+      "hidden_state": "在观察他身上的未知残响，被他打破预期后逐渐心动"
+    },
+    {
+      "source_id": "wu_li",
+      "target_id": "lin_chang_xi",
+      "public_state": "青梅竹马，依赖型亲近",
+      "hidden_state": "不知她已是守护途径适格者"
+    },
+    {
+      "source_id": "wu_li",
+      "target_id": "pei_tang",
+      "public_state": "警惕的学弟学妹关系",
+      "hidden_state": "被她观察评估，双方都有隐藏意图"
+    },
+    {
+      "source_id": "wu_li",
+      "target_id": "gu_lin",
+      "public_state": "被学姐管控的对象",
+      "hidden_state": "他的存在动摇了她的秩序信仰"
+    }
+  ],
+  "summary_zh": "关系边已从角色卡与线程包投影。"
+}

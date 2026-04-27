@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "world_hidden_protagonist_link",
+  "lifecycle_status": "inactive",
+  "title": "主角与异常的隐秘关联",
+  "entry_type": "hidden_truth",
+  "visibility": "hidden",
+  "content": "这股异常与主角之间存在一条尚未揭开的隐秘关联。",
+  "keys": [
+    "异常",
+    "关联"
+  ],
+  "secondary_keys": [
+    "前史",
+    "旧案"
+  ],
+  "binding_scope": "character_bound",
+  "binding_targets": [
+    "char_protagonist"
+  ],
+  "insertion_phase": "thread_synthesis",
+  "priority": "high",
+  "enabled": true,
+  "activation_terms": [
+    "异常",
+    "关联"
+  ],
+  "related_characters": [
+    "char_protagonist"
+  ],
+  "related_threads": [
+    "thread_core_mystery"
+  ],
+  "reveal_policy": {
+    "level": 4,
+    "mode": "必须渐进揭示"
+  },
+  "retrieval_weight": 0.7,
+  "projection_targets": [
+    "world_view",
+    "thread_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "hidden_truths"
+  }
+}

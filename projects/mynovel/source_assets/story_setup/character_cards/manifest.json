@@ -1,0 +1,21 @@
+{
+  "schema_version": "2.0.0",
+  "asset_type": "character_cards",
+  "active_character_ids": [
+    "ai_fei_nie_er",
+    "char_enemy",
+    "char_female_lead",
+    "char_protagonist",
+    "gu_lin",
+    "lin_chang_xi",
+    "pei_tang",
+    "wu_li"
+  ],
+  "inactive_character_ids": [],
+  "archived_character_ids": [],
+  "default_cast": [
+    "ai_fei_nie_er",
+    "char_enemy"
+  ],
+  "updated_at": "2026-04-26T13:47:45+00:00"
+}

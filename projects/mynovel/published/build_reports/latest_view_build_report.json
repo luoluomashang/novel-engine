@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0.0",
+  "build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "status": "ready",
+  "source_asset_inputs": [
+    "source_assets/story_setup/story_setup_manifest.json",
+    "source_assets/story_setup/story_setup_brief.json",
+    "source_assets/dna/dna_manifest.json",
+    "source_assets/authoring_setup/authoring_setup_manifest.json",
+    "source_assets/authoring_setup/project_playbook_asset.json",
+    "source_assets/authoring_setup/input_interpretation_policy.json",
+    "source_assets/authoring_setup/output_sidecar_contract.json",
+    "source_assets/authoring_setup/failure_mode_policy.json",
+    "source_assets/authoring_setup/planning_branch_registry.json"
+  ],
+  "base_views": {
+    "story_view": "ready",
+    "character_view": "ready",
+    "world_view": "ready",
+    "relationship_view": "ready",
+    "thread_view": "ready",
+    "progression_view": "ready",
+    "authoring_view": "ready"
+  },
+  "effective_views": {
+    "story_view": "ready",
+    "character_view": "ready",
+    "world_view": "ready",
+    "relationship_view": "ready",
+    "thread_view": "ready",
+    "progression_view": "ready",
+    "authoring_view": "ready"
+  },
+  "compiled_packs": {
+    "ch001": "expected_missing"
+  },
+  "applied_runtime_facts": [],
+  "rejected_runtime_facts": [],
+  "conflicted_runtime_facts": [],
+  "conflicts": [],
+  "errors": [],
+  "summary_zh": "base views 与 effective views 已按 v2 bridge contract 完成重建。"
+}

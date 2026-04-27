@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "stages": {
+    "reference_analysis": {
+      "status": "ready",
+      "requires": [
+        "references/raw"
+      ],
+      "provides": [
+        "source_assets/reference_analysis"
+      ]
+    },
+    "dna_build": {
+      "status": "blocked",
+      "requires": [
+        "source_assets/reference_analysis/reference_manifest.json"
+      ]
+    },
+    "story_setup": {
+      "ready": true,
+      "blocking_reasons": []
+    },
+    "authoring_setup": {
+      "ready": true,
+      "blocking_reasons": []
+    },
+    "chapter_planning": {
+      "ready": true,
+      "blocking_reasons": []
+    }
+  }
+}

@@ -1,0 +1,1108 @@
+{
+  "passed": false,
+  "summary": "Claude Code 配置审计未通过，请查看 claude_code_audit.json 中的 issues。",
+  "settings": {
+    "agent": "orchestrator"
+  },
+  "skills": {
+    "count": 14,
+    "required_count": 14,
+    "items": [
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\analyze-reference\\SKILL.md",
+        "folder": "analyze-reference",
+        "name": "analyze-reference",
+        "description": "拆解参考作品、提炼节奏、情绪、场景结构与禁用模式。Use when benchmarking imported novels from projects/<project-id>/references/raw/ and writing v2 outputs into source_assets/reference_analysis/.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\build-dna\\SKILL.md",
+        "folder": "build-dna",
+        "name": "build-dna",
+        "description": "根据参考拆解结果编译 style_dna、scene_formulas、reader_hook_map、banned_patterns 和 prose_constraints。Use when source_assets/reference_analysis/reference_summary.json and reports/ already exist.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\chapter-room\\SKILL.md",
+        "folder": "chapter-room",
+        "name": "chapter-room",
+        "description": "根据 published views 与 chapter planning source 生成章节 proposal；必要时调用 discussion agents，并通过 confirm-stage chapter_planning 生效。Use when chapter_planning is ready or a chapter plan needs revision.",
+        "disable_model_invocation": false
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\character-room\\SKILL.md",
+        "folder": "character-room",
+        "name": "character-room",
+        "description": "为单张角色卡生成或修订 proposal，并通过 scoped confirm-stage materialize。Use when a character card needs creation, revision, lifecycle change, or reactivation.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\compile-context\\SKILL.md",
+        "folder": "compile-context",
+        "name": "compile-context",
+        "description": "检索 effective views 与章节归档，并生成当前章节的 published compiled packs。Use when scene beats, context_permission_source, and context_query are ready.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\draft-chapter\\SKILL.md",
+        "folder": "draft-chapter",
+        "name": "draft-chapter",
+        "description": "根据 published compiled packs 与 scene beats 生成试写或整章正文。Use when the chapter is ready to draft.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\finalize-chapter\\SKILL.md",
+        "folder": "finalize-chapter",
+        "name": "finalize-chapter",
+        "description": "把通过审阅的 draft 整理成 final.md，并生成 runtime facts 与 view change evidence。Use when review is complete and the chapter is ready to finalize.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\init-project\\SKILL.md",
+        "folder": "init-project",
+        "name": "init-project",
+        "description": "初始化一个新的 Novel Engine 项目骨架。Use when creating a fresh project under projects/ before any reference analysis or story setup.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\review-chapter\\SKILL.md",
+        "folder": "review-chapter",
+        "name": "review-chapter",
+        "description": "审阅章节正文，先做 guard 检查，再生成 chunk 标注。Use when draft.md exists and the chapter needs review before finalization.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\rewrite-chunk\\SKILL.md",
+        "folder": "rewrite-chunk",
+        "name": "rewrite-chunk",
+        "description": "根据 rewrite plan 和用户意图局部重写正文片段，并修补邻接连续性。Use when review_annotations and rewrite_plan are ready.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\scene-room\\SKILL.md",
+        "folder": "scene-room",
+        "name": "scene-room",
+        "description": "根据章节合同、effective views 与 scene planning source 生成场景 proposal；必要时调用 discussion agents，并通过 confirm-stage scene_planning 生效。Use when scene_planning is ready or an existing scene plan needs revision.",
+        "disable_model_invocation": false
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\story-room\\SKILL.md",
+        "folder": "story-room",
+        "name": "story-room",
+        "description": "根据 DNA 资产生成 story setup proposal，必要时调用 discussion agents，并通过 confirm-stage 落正式 bundle 或 scoped publish。Use when source_assets/dna/* is ready or story setup needs revision.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\update-canon\\SKILL.md",
+        "folder": "update-canon",
+        "name": "update-canon",
+        "description": "把 final.md、runtime facts 和 evidence 应用到 effective views、workflow 与章节归档。Use when a chapter is finalized and ready to persist.",
+        "disable_model_invocation": true
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\skills\\worldbook-room\\SKILL.md",
+        "folder": "worldbook-room",
+        "name": "worldbook-room",
+        "description": "为单条世界书资产生成或修订 proposal，并通过 scoped confirm-stage materialize。Use when a worldbook entry needs creation, revision, lifecycle change, or enable/disable updates.",
+        "disable_model_invocation": true
+      }
+    ]
+  },
+  "agents": {
+    "count": 19,
+    "required_count": 19,
+    "items": [
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\annotation-agent.md",
+        "name": "annotation-agent",
+        "description": "按 chunk 切分正文并生成 review_annotations.json。Use proactively after guard review when localized rewrite instructions are needed.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\asset-reviser.md",
+        "name": "asset-reviser",
+        "description": "输出 proposal-only 的资产差分 patch。Use proactively for field-level story setup revisions, lifecycle changes, scoped publish patches, and reconfirm decisions.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\beat-designer.md",
+        "name": "beat-designer",
+        "description": "输出 proposal-only 的 beat_candidates 与节奏拆分建议。Use proactively for scene beat design, reveal pacing, micro-hook planning, and writer pressure notes.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\canon-librarian.md",
+        "name": "canon-librarian",
+        "description": "检索 effective views 与章节归档，为当前章节生成最小必要上下文。Use proactively for retrieval, permission-aware selection, and context compilation support.",
+        "tools": "Read, Grep, Glob, Edit, Write, Bash"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\chapter-architect.md",
+        "name": "chapter-architect",
+        "description": "基于 published views 和 recent summary 输出 proposal-only 的 chapter_plan_source 结构。Use proactively for chapter structure design, candidate_scene_axes, alignment notes, and outline-patch proposals.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\chapter-planner.md",
+        "name": "chapter-planner",
+        "description": "输出章节目标与章纲。Use proactively when a project has stable story setup assets, effective progression state, and recent summary, and a chapter needs concrete planning.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\chapter-requirement-analyst.md",
+        "name": "chapter-requirement-analyst",
+        "description": "收口章节规划需求并输出 proposal-only 的 chapter_plan_source 字段。Use proactively for chapter planning requirement analysis, must-hit events, ending hook directions, and constraint gathering.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\character-designer.md",
+        "name": "character-designer",
+        "description": "输出 proposal-only 的角色卡资产定义。Use proactively for character-card design, lifecycle_status, relationship edges, and scoped character-card proposal generation.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\draft-writer.md",
+        "name": "draft-writer",
+        "description": "根据章节级 compiled packs 和 scene beats 直接写正文。Use proactively for trial and full chapter drafting without reading hidden truth.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\guard-agent.md",
+        "name": "guard-agent",
+        "description": "负责章节守门检查。Use proactively for consistency, anti-spoiler, and anti-template-style review before finalization.",
+        "tools": "Read, Grep, Glob, Edit, Write, Bash"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\orchestrator.md",
+        "name": "orchestrator",
+        "description": "Novel Engine 总调度代理。Use proactively for stage routing, discussion-vs-materialize decisions, and chaining worker subagents across story setup, chapter planning, scene planning, drafting, review, rewrite, and canon update in this repo.",
+        "tools": "Read, Grep, Glob, Edit, Write, Bash, Agent(style-miner), Agent(requirement-analyst), Agent(story-architect), Agent(character-designer), Agent(worldbook-designer), Agent(asset-reviser), Agent(canon-librarian), Agent(chapter-planner), Agent(scene-planner), Agent(draft-writer), Agent(guard-agent), Agent(annotation-agent), Agent(rewrite-agent)"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\plan-reviser.md",
+        "name": "plan-reviser",
+        "description": "输出 planning source 的 proposal-only field patch 与 revision scope 建议。Use proactively for chapter/scene plan revisions, diff-based updates, reconfirm decisions, and minimal proposal patches.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\requirement-analyst.md",
+        "name": "requirement-analyst",
+        "description": "收口故事立项需求并输出 assumptions 与 open questions。Use proactively for story setup requirement analysis, title candidates, hook clarification, and proposal-only constraint gathering.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\rewrite-agent.md",
+        "name": "rewrite-agent",
+        "description": "按照 rewrite plan 局部改写章节正文。Use proactively when chunk-level fixes are needed and the rest of the chapter should remain stable.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\scene-architect.md",
+        "name": "scene-architect",
+        "description": "基于章节合同和 effective views 输出 proposal-only 的 scene_plan_source 结构。Use proactively for beat strategy, reveal budget, permission intent, and query focus design.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\scene-planner.md",
+        "name": "scene-planner",
+        "description": "把章纲压成 scene beats，并定义当前章的信息释放边界。Use proactively for beat design, reveal limits, and context query construction.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\story-architect.md",
+        "name": "story-architect",
+        "description": "把 requirement summary 压成故事核心 proposal。Use proactively for one-line hook, main drive, platform promise, payoff cycle, mystery arc, and story-core proposal-only fields.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\style-miner.md",
+        "name": "style-miner",
+        "description": "拆解参考作品并编译创作 DNA。Use proactively for reference benchmarking, style extraction, rhythm formulas, reader hooks, banned patterns, and prose constraints.",
+        "tools": "Read, Grep, Glob, Edit, Write, Bash"
+      },
+      {
+        "file": "E:\\opencodeProject\\new-novel\\novel-engine\\.claude\\agents\\worldbook-designer.md",
+        "name": "worldbook-designer",
+        "description": "输出 proposal-only 的世界书条目定义。Use proactively for worldbook-entry design, binding_scope, reveal policy, enabled flags, and scoped worldbook-entry proposals.",
+        "tools": "Read, Grep, Glob, Edit, Write"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "claude_md.boundary",
+      "description": "CLAUDE.md 写明生产路径与回归路径边界",
+      "passed": true
+    },
+    {
+      "id": "claude_md.v2_contract",
+      "description": "CLAUDE.md 已声明 discussion agents、scoped publish 与 published-view contract",
+      "passed": true
+    },
+    {
+      "id": "settings.default_agent",
+      "description": "默认 agent 指向 orchestrator",
+      "passed": true
+    },
+    {
+      "id": "skill.analyze-reference.frontmatter",
+      "description": "skill analyze-reference 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.analyze-reference.single_definition",
+      "description": "skill analyze-reference 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.analyze-reference.routing",
+      "description": "skill analyze-reference 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.analyze-reference.v2_only",
+      "description": "skill analyze-reference 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.analyze-reference.contract",
+      "description": "skill analyze-reference 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.build-dna.frontmatter",
+      "description": "skill build-dna 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.build-dna.single_definition",
+      "description": "skill build-dna 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.build-dna.routing",
+      "description": "skill build-dna 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.build-dna.v2_only",
+      "description": "skill build-dna 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.build-dna.contract",
+      "description": "skill build-dna 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.chapter-room.frontmatter",
+      "description": "skill chapter-room 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.chapter-room.single_definition",
+      "description": "skill chapter-room 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.chapter-room.routing",
+      "description": "skill chapter-room 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.chapter-room.v2_only",
+      "description": "skill chapter-room 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.chapter-room.contract",
+      "description": "skill chapter-room 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.character-room.frontmatter",
+      "description": "skill character-room 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.character-room.single_definition",
+      "description": "skill character-room 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.character-room.routing",
+      "description": "skill character-room 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.character-room.v2_only",
+      "description": "skill character-room 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.character-room.contract",
+      "description": "skill character-room 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.compile-context.frontmatter",
+      "description": "skill compile-context 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.compile-context.single_definition",
+      "description": "skill compile-context 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.compile-context.routing",
+      "description": "skill compile-context 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.compile-context.v2_only",
+      "description": "skill compile-context 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.compile-context.contract",
+      "description": "skill compile-context 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.draft-chapter.frontmatter",
+      "description": "skill draft-chapter 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.draft-chapter.single_definition",
+      "description": "skill draft-chapter 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.draft-chapter.routing",
+      "description": "skill draft-chapter 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.draft-chapter.v2_only",
+      "description": "skill draft-chapter 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.draft-chapter.contract",
+      "description": "skill draft-chapter 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.finalize-chapter.frontmatter",
+      "description": "skill finalize-chapter 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.finalize-chapter.single_definition",
+      "description": "skill finalize-chapter 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.finalize-chapter.routing",
+      "description": "skill finalize-chapter 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.finalize-chapter.v2_only",
+      "description": "skill finalize-chapter 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.finalize-chapter.contract",
+      "description": "skill finalize-chapter 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.init-project.frontmatter",
+      "description": "skill init-project 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.init-project.single_definition",
+      "description": "skill init-project 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.init-project.routing",
+      "description": "skill init-project 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.init-project.v2_only",
+      "description": "skill init-project 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.init-project.contract",
+      "description": "skill init-project 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.review-chapter.frontmatter",
+      "description": "skill review-chapter 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.review-chapter.single_definition",
+      "description": "skill review-chapter 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.review-chapter.routing",
+      "description": "skill review-chapter 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.review-chapter.v2_only",
+      "description": "skill review-chapter 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.review-chapter.contract",
+      "description": "skill review-chapter 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.rewrite-chunk.frontmatter",
+      "description": "skill rewrite-chunk 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.rewrite-chunk.single_definition",
+      "description": "skill rewrite-chunk 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.rewrite-chunk.routing",
+      "description": "skill rewrite-chunk 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.rewrite-chunk.v2_only",
+      "description": "skill rewrite-chunk 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.rewrite-chunk.contract",
+      "description": "skill rewrite-chunk 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.scene-room.frontmatter",
+      "description": "skill scene-room 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.scene-room.single_definition",
+      "description": "skill scene-room 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.scene-room.routing",
+      "description": "skill scene-room 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.scene-room.v2_only",
+      "description": "skill scene-room 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.scene-room.contract",
+      "description": "skill scene-room 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.story-room.frontmatter",
+      "description": "skill story-room 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.story-room.single_definition",
+      "description": "skill story-room 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.story-room.routing",
+      "description": "skill story-room 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.story-room.v2_only",
+      "description": "skill story-room 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.story-room.contract",
+      "description": "skill story-room 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.update-canon.frontmatter",
+      "description": "skill update-canon 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.update-canon.single_definition",
+      "description": "skill update-canon 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.update-canon.routing",
+      "description": "skill update-canon 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.update-canon.v2_only",
+      "description": "skill update-canon 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.update-canon.contract",
+      "description": "skill update-canon 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skill.worldbook-room.frontmatter",
+      "description": "skill worldbook-room 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "skill.worldbook-room.single_definition",
+      "description": "skill worldbook-room 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "skill.worldbook-room.routing",
+      "description": "skill worldbook-room 包含预期的 Claude Code 路由约束",
+      "passed": true
+    },
+    {
+      "id": "skill.worldbook-room.v2_only",
+      "description": "skill worldbook-room 只包含 v2 正式路径与 contract",
+      "passed": true
+    },
+    {
+      "id": "skill.worldbook-room.contract",
+      "description": "skill worldbook-room 写明阶段产物契约",
+      "passed": true
+    },
+    {
+      "id": "skills.required_set",
+      "description": "14 个工作流 skills 全部存在",
+      "passed": true
+    },
+    {
+      "id": "agent.annotation-agent.frontmatter",
+      "description": "agent annotation-agent 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.annotation-agent.single_definition",
+      "description": "agent annotation-agent 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.annotation-agent.routing",
+      "description": "agent annotation-agent 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.annotation-agent.v2_only",
+      "description": "agent annotation-agent 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.annotation-agent.contract",
+      "description": "agent annotation-agent 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.asset-reviser.frontmatter",
+      "description": "agent asset-reviser 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.asset-reviser.single_definition",
+      "description": "agent asset-reviser 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.asset-reviser.routing",
+      "description": "agent asset-reviser 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.asset-reviser.v2_only",
+      "description": "agent asset-reviser 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.asset-reviser.contract",
+      "description": "agent asset-reviser 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.beat-designer.frontmatter",
+      "description": "agent beat-designer 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.beat-designer.single_definition",
+      "description": "agent beat-designer 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.beat-designer.routing",
+      "description": "agent beat-designer 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.beat-designer.v2_only",
+      "description": "agent beat-designer 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.beat-designer.contract",
+      "description": "agent beat-designer 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.canon-librarian.frontmatter",
+      "description": "agent canon-librarian 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.canon-librarian.single_definition",
+      "description": "agent canon-librarian 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.canon-librarian.routing",
+      "description": "agent canon-librarian 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.canon-librarian.v2_only",
+      "description": "agent canon-librarian 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.canon-librarian.contract",
+      "description": "agent canon-librarian 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-architect.frontmatter",
+      "description": "agent chapter-architect 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-architect.single_definition",
+      "description": "agent chapter-architect 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-architect.routing",
+      "description": "agent chapter-architect 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-architect.v2_only",
+      "description": "agent chapter-architect 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-architect.contract",
+      "description": "agent chapter-architect 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-planner.frontmatter",
+      "description": "agent chapter-planner 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-planner.single_definition",
+      "description": "agent chapter-planner 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-planner.routing",
+      "description": "agent chapter-planner 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-planner.v2_only",
+      "description": "agent chapter-planner 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-planner.contract",
+      "description": "agent chapter-planner 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-requirement-analyst.frontmatter",
+      "description": "agent chapter-requirement-analyst 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-requirement-analyst.single_definition",
+      "description": "agent chapter-requirement-analyst 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-requirement-analyst.routing",
+      "description": "agent chapter-requirement-analyst 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-requirement-analyst.v2_only",
+      "description": "agent chapter-requirement-analyst 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.chapter-requirement-analyst.contract",
+      "description": "agent chapter-requirement-analyst 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.character-designer.frontmatter",
+      "description": "agent character-designer 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.character-designer.single_definition",
+      "description": "agent character-designer 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.character-designer.routing",
+      "description": "agent character-designer 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.character-designer.v2_only",
+      "description": "agent character-designer 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.character-designer.contract",
+      "description": "agent character-designer 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.draft-writer.frontmatter",
+      "description": "agent draft-writer 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.draft-writer.single_definition",
+      "description": "agent draft-writer 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.draft-writer.routing",
+      "description": "agent draft-writer 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.draft-writer.v2_only",
+      "description": "agent draft-writer 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.draft-writer.contract",
+      "description": "agent draft-writer 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.guard-agent.frontmatter",
+      "description": "agent guard-agent 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.guard-agent.single_definition",
+      "description": "agent guard-agent 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.guard-agent.routing",
+      "description": "agent guard-agent 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.guard-agent.v2_only",
+      "description": "agent guard-agent 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.guard-agent.contract",
+      "description": "agent guard-agent 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.orchestrator.frontmatter",
+      "description": "agent orchestrator 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.orchestrator.single_definition",
+      "description": "agent orchestrator 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.orchestrator.routing",
+      "description": "agent orchestrator 包含预期职责或工具约束",
+      "passed": false
+    },
+    {
+      "id": "agent.orchestrator.v2_only",
+      "description": "agent orchestrator 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.orchestrator.contract",
+      "description": "agent orchestrator 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.plan-reviser.frontmatter",
+      "description": "agent plan-reviser 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.plan-reviser.single_definition",
+      "description": "agent plan-reviser 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.plan-reviser.routing",
+      "description": "agent plan-reviser 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.plan-reviser.v2_only",
+      "description": "agent plan-reviser 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.plan-reviser.contract",
+      "description": "agent plan-reviser 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.requirement-analyst.frontmatter",
+      "description": "agent requirement-analyst 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.requirement-analyst.single_definition",
+      "description": "agent requirement-analyst 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.requirement-analyst.routing",
+      "description": "agent requirement-analyst 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.requirement-analyst.v2_only",
+      "description": "agent requirement-analyst 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.requirement-analyst.contract",
+      "description": "agent requirement-analyst 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.rewrite-agent.frontmatter",
+      "description": "agent rewrite-agent 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.rewrite-agent.single_definition",
+      "description": "agent rewrite-agent 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.rewrite-agent.routing",
+      "description": "agent rewrite-agent 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.rewrite-agent.v2_only",
+      "description": "agent rewrite-agent 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.rewrite-agent.contract",
+      "description": "agent rewrite-agent 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-architect.frontmatter",
+      "description": "agent scene-architect 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-architect.single_definition",
+      "description": "agent scene-architect 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-architect.routing",
+      "description": "agent scene-architect 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-architect.v2_only",
+      "description": "agent scene-architect 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-architect.contract",
+      "description": "agent scene-architect 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-planner.frontmatter",
+      "description": "agent scene-planner 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-planner.single_definition",
+      "description": "agent scene-planner 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-planner.routing",
+      "description": "agent scene-planner 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-planner.v2_only",
+      "description": "agent scene-planner 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.scene-planner.contract",
+      "description": "agent scene-planner 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.story-architect.frontmatter",
+      "description": "agent story-architect 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.story-architect.single_definition",
+      "description": "agent story-architect 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.story-architect.routing",
+      "description": "agent story-architect 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.story-architect.v2_only",
+      "description": "agent story-architect 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.story-architect.contract",
+      "description": "agent story-architect 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.style-miner.frontmatter",
+      "description": "agent style-miner 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.style-miner.single_definition",
+      "description": "agent style-miner 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.style-miner.routing",
+      "description": "agent style-miner 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.style-miner.v2_only",
+      "description": "agent style-miner 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.style-miner.contract",
+      "description": "agent style-miner 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agent.worldbook-designer.frontmatter",
+      "description": "agent worldbook-designer 含有合法 frontmatter",
+      "passed": true
+    },
+    {
+      "id": "agent.worldbook-designer.single_definition",
+      "description": "agent worldbook-designer 只保留一套正式定义",
+      "passed": true
+    },
+    {
+      "id": "agent.worldbook-designer.routing",
+      "description": "agent worldbook-designer 包含预期职责或工具约束",
+      "passed": true
+    },
+    {
+      "id": "agent.worldbook-designer.v2_only",
+      "description": "agent worldbook-designer 不再引用旧 direct-read 或过时 contract",
+      "passed": true
+    },
+    {
+      "id": "agent.worldbook-designer.contract",
+      "description": "agent worldbook-designer 写明输入输出与禁止行为",
+      "passed": true
+    },
+    {
+      "id": "agents.required_set",
+      "description": "orchestrator 与 18 个 worker/discussion agents 全部存在",
+      "passed": true
+    }
+  ],
+  "issues": [
+    {
+      "type": "agent_routing_gap",
+      "severity": "medium",
+      "message": "agent `orchestrator` 缺少关键职责或工具声明。",
+      "details": [
+        "workflow/current_stage.json",
+        "workflow/progress.json",
+        "requirement-analyst",
+        "story-architect",
+        "character-designer",
+        "worldbook-designer",
+        "asset-reviser",
+        "chapter-requirement-analyst",
+        "chapter-architect",
+        "scene-architect",
+        "beat-designer",
+        "plan-reviser",
+        "confirm-stage",
+        "proposal",
+        "materialize",
+        "回归脚本只用于验收和测试"
+      ]
+    }
+  ]
+}

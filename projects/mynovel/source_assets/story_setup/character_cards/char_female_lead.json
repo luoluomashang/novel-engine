@@ -1,0 +1,84 @@
+{
+  "schema_version": "2.0.0",
+  "character_id": "char_female_lead",
+  "lifecycle_status": "active",
+  "name": "待定关键配角",
+  "role": "关键配角",
+  "public_profile": {
+    "goal": "确认主角与异常事件的关系。",
+    "state": "试探观察",
+    "surface_identity": "比主角更早接触异常的人。"
+  },
+  "hidden_profile": {
+    "truth": "关键配角来自处理异常事件的秘密系统。",
+    "pressure": "她既要接近主角，又不能过早暴露自己的真实立场。"
+  },
+  "personality_core": [
+    "冷静",
+    "警惕",
+    "对异常信息高度克制"
+  ],
+  "voice_profile": {
+    "speech_style": "话不多，句子稳，常用反问逼对方露底。",
+    "emotion_register": "表面克制，底层始终在算风险。"
+  },
+  "behavior_rules": [
+    "先观察，再给最小量信息。",
+    "不在没有确认前暴露系统层背景。"
+  ],
+  "motivation_stack": [
+    "确认主角是否异常核心",
+    "找到旧案缺口",
+    "避免现场失控"
+  ],
+  "fear_trigger": "让旧案再次失控并惊动上层。",
+  "desire_trigger": "在不暴露身份的前提下拉到可用盟友。",
+  "relationship_edges": [
+    {
+      "target_id": "char_protagonist",
+      "public_state": "互疑",
+      "hidden_state": "未来会短暂联手"
+    }
+  ],
+  "dialogue_samples": [
+    "如果你刚才什么都没看见，那异常为什么会在你这里起反应？",
+    "我不是来救你的，我只是不想让局势现在就失控。"
+  ],
+  "knowledge_boundary": {
+    "knows": [
+      "异常事件并非孤例",
+      "主角与异常的反应不正常"
+    ],
+    "cannot_know": [
+      "异常完整来源",
+      "背后势力的终极目的"
+    ]
+  },
+  "world_bindings": [
+    "world_public_normal_blindness",
+    "world_hidden_pursuit_rule"
+  ],
+  "thread_bindings": [
+    {
+      "thread_id": "thread_prior_mystery",
+      "role": "investigator"
+    },
+    {
+      "thread_id": "thread_external_pressure",
+      "role": "observer"
+    }
+  ],
+  "spoiler_policy": {
+    "public_reveal_level": 1,
+    "hidden_reveal_level": 4
+  },
+  "projection_targets": [
+    "character_view",
+    "relationship_view",
+    "thread_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "core_cast"
+  }
+}

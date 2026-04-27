@@ -1,0 +1,16 @@
+{
+  "chapter_id": "ch001",
+  "passed": false,
+  "issue_count": 2,
+  "issues": [
+    {
+      "type": "knowledge_leak",
+      "message": "吴黎在正文中越权知道了不应知道的信息。"
+    },
+    {
+      "type": "knowledge_leak",
+      "message": "吴黎在正文中越权知道了不应知道的信息。"
+    }
+  ],
+  "summary": "剧透权限检查未通过，共发现 2 项问题。"
+}

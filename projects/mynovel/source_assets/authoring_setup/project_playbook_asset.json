@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0.0",
+  "project_id": "mynovel",
+  "platform_target": "番茄小说",
+  "target_reader_profile": {
+    "primary": "追求清晰推进、持续压力和阶段兑现的类型文读者。",
+    "reading_contract": "先给情境压力，再给行动选择和局势变化，不用说明腔替代戏剧推进。"
+  },
+  "genre_stack": [
+    "都市高武"
+  ],
+  "core_payoff_loop": [
+    "短周期给出局势变化或小兑现。",
+    "章内必须有可感知的推进与追更钩子。"
+  ],
+  "protagonist_bias_policy": {
+    "default": "允许主角保持主动判断，但不写无代价全知或无阻力兑现。",
+    "agency_floor": "关键选择必须让角色承担信息不足、关系压力或规则代价。"
+  },
+  "pov_default": "贴近当前行动视角，少做全知解释。",
+  "tone_baseline": [
+    "动作前压",
+    "关系带压",
+    "少解释多落点"
+  ],
+  "dialogue_density_target": "中等偏高；用对话制造试探、遮掩和压力，不用对话讲设定课。",
+  "must_have": [
+    "每章至少保留一个清晰推进点。",
+    "关键压力必须通过动作、选择或关系变化落地。"
+  ],
+  "must_avoid": [
+    "不要用旁白解释本章功能。",
+    "不要把规划术语写进正文。"
+  ],
+  "pruning_rules": [
+    "不能推进局势、关系、信息或压力的段落优先删减。",
+    "重复解释同一动机或设定时，只保留最有戏剧压力的一次。",
+    "规划语、功能说明和结果总结不得进入正文。"
+  ],
+  "branch_mode_preferences": {
+    "booming": "仅在常规规划缺少强转折或压力引爆时使用。",
+    "same_goal_amplifier": "章末目标不变但过程偏平时优先使用。"
+  },
+  "spoiler_boundary": {
+    "public_layer": "只写当前角色可感知的信息。",
+    "hidden_layer": "隐藏真相只能通过迹象和代价逐步露出。"
+  },
+  "consumer_routes": {
+    "chapter_room": [
+      "core_payoff_loop",
+      "must_have",
+      "must_avoid",
+      "pruning_rules",
+      "branch_mode_preferences"
+    ],
+    "scene_room": [
+      "tone_baseline",
+      "dialogue_density_target",
+      "must_avoid"
+    ],
+    "compile_context": [
+      "input_policy",
+      "output_policy",
+      "failure_mode_policy"
+    ],
+    "export_prompt_pack": [
+      "project_playbook",
+      "input_policy",
+      "output_policy",
+      "failure_mode_policy"
+    ]
+  },
+  "source_discussion_ref": {
+    "document": "Novel_Engine_v2.0.1_高分交互预设与工作流技能落地方案.md",
+    "section": "5.2/project_playbook_asset"
+  },
+  "summary_zh": "项目级写法基线、取舍规则与 consumer routes 已进入 authoring setup。"
+}

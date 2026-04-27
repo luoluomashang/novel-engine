@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "View Change Evidence",
+  "type": "object",
+  "required": ["schema_version", "chapter_id", "evidence", "status"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "evidence": {"type": "array"},
+    "status": {"type": "string"},
+    "evidences": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "pathway_life",
+  "name": "生命途径",
+  "lifecycle_status": "active",
+  "category": "power_system",
+  "summary": "生命力量缓慢积累，如根系蔓延渗入规则体系，后劲最强但启动最慢，透支生命底数换取压倒性力量。",
+  "content_zh": "生命力量缓慢积累，如根系蔓延渗入规则体系，后劲最强但启动最慢；持有者的伤口自愈速度和生命力远超常人，但每次催发大力量时会透支生命底数。",
+  "keys": [
+    "生命途径",
+    "生命积累",
+    "自愈",
+    "根系蔓延",
+    "生命底数"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用，建议作为中期主要威胁方向在100章后逐步浮现",
+    "notes": "生命途径可设计为中期主线的压力来源方向；缓慢积累的特性适合作为隐藏线索在多章节内以细节形式埋伏；持有者的强大自愈力与主角的权能代价形成反差对照"
+  },
+  "enabled": true,
+  "tags": [
+    "途径",
+    "生命",
+    "自愈",
+    "缓慢积累",
+    "规则系"
+  ],
+  "title": "生命途径",
+  "entry_type": "pathway",
+  "content": "生命力量缓慢积累，如根系蔓延渗入规则体系，后劲最强但启动最慢；持有者的伤口自愈速度和生命力远超常人，但每次催发大力量时会透支生命底数。",
+  "secondary_keys": [
+    "根系蔓延",
+    "生命底数"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "normal",
+  "activation_terms": [
+    "生命途径",
+    "生命积累",
+    "自愈"
+  ],
+  "retrieval_weight": 0.7,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

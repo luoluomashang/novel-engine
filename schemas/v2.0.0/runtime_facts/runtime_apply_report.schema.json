@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Runtime Apply Report",
+  "type": "object",
+  "required": ["schema_version", "chapter_id", "applied", "rejected", "conflicted", "status"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "applied": {"type": "array"},
+    "rejected": {"type": "array"},
+    "conflicted": {"type": "array"},
+    "status": {"type": "string"},
+    "applied_fact_ids": {"type": "array"},
+    "conflicts": {"type": "array"},
+    "consumer_ready": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}

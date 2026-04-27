@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Failure Mode Policy",
+  "type": "object",
+  "required": ["schema_version", "planning_blacklist", "draft_blacklist", "final_review_blacklist", "hard_banned_patterns", "rewrite_not_rephrase_rules", "allowlist_exceptions", "stage_bindings", "severity_levels", "review_routes", "source_discussion_ref"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "planning_blacklist": {"type": "array"},
+    "draft_blacklist": {"type": "array"},
+    "final_review_blacklist": {"type": "array"},
+    "hard_banned_patterns": {"type": "array"},
+    "rewrite_not_rephrase_rules": {"type": "array"},
+    "allowlist_exceptions": {"type": "array"},
+    "stage_bindings": {"type": "object"},
+    "severity_levels": {"type": "object"},
+    "review_routes": {"type": "object"},
+    "source_discussion_ref": {"type": "object"}
+  },
+  "additionalProperties": true
+}

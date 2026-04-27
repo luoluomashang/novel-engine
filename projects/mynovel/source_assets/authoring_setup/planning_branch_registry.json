@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.0.0",
+  "modes": [
+    {
+      "mode_id": "booming",
+      "mode_name": "高烈度改局",
+      "stage_scope": [
+        "chapter_planning"
+      ],
+      "target_effect": "在不破坏已确认核心承诺的前提下，引入强转折、强压迫或局势引爆方案。",
+      "can_change_end_goal": true,
+      "requires_user_confirm": true,
+      "forbidden_changes": [
+        "直接写正式 source assets",
+        "绕过 chapter planning proposal",
+        "删除已确认核心设定"
+      ],
+      "output_contract": {
+        "type": "planning_branch_proposal",
+        "must_include": [
+          "branch_goal",
+          "pressure_source",
+          "changed_chain",
+          "risk_notes"
+        ]
+      },
+      "source_discussion_ref": {
+        "document": "Novel_Engine_v2.0.1_高分交互预设与工作流技能落地方案.md",
+        "section": "5.2/planning_branch_registry"
+      }
+    },
+    {
+      "mode_id": "same_goal_amplifier",
+      "mode_name": "同终点加戏",
+      "stage_scope": [
+        "chapter_planning",
+        "scene_planning"
+      ],
+      "target_effect": "保持章末目标不变，强化过程中的阻力、误判、关系拉扯和信息落点。",
+      "can_change_end_goal": false,
+      "requires_user_confirm": true,
+      "forbidden_changes": [
+        "改变章末目标",
+        "新增未确认世界真相",
+        "直接写正式 chapter_goal 或 scene_beats"
+      ],
+      "output_contract": {
+        "type": "planning_branch_proposal",
+        "must_include": [
+          "same_end_goal",
+          "amplified_steps",
+          "pressure_curve",
+          "merge_notes"
+        ]
+      },
+      "source_discussion_ref": {
+        "document": "Novel_Engine_v2.0.1_高分交互预设与工作流技能落地方案.md",
+        "section": "5.2/planning_branch_registry"
+      }
+    }
+  ],
+  "summary_zh": "planning branch mode 只定义分支能力边界，不直接写正式规划产物。"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "user_agency_mode": "用户输入先解释为世界内动作尝试、对话意图或决策边界，不直接替用户完成不可逆行动。",
+  "dialogue_integration_mode": "用户给出的台词可改写为角色语气，但不得扩写成用户未授权的立场承诺。",
+  "action_attempt_translation": {
+    "default": "把命令式输入转换为角色试图采取的可失败动作。",
+    "requires_world_response": true
+  },
+  "decision_boundary": [
+    "生死、背叛、告白、阵营转换等强后果选择必须等待明确确认。",
+    "可自动补齐动作前后的合理微反应，但不能替用户做战略级决定。"
+  ],
+  "auto_action_forbidden_types": [
+    "不可逆牺牲",
+    "永久关系定性",
+    "重大阵营转换",
+    "提前揭示隐藏真相"
+  ],
+  "implicit_expansion_rules": [
+    "可补环境反应、动作阻力和对方试探。",
+    "可补角色犹豫和代价感，但不能补出新世界事实。"
+  ],
+  "ooc_filter_rules": [
+    "括号说明、系统指令和作者意图不得原样进入正文。",
+    "现代平台词、AI 词和规划术语必须转为世界内可感知表达或丢弃。"
+  ],
+  "retry_when_ambiguous": [
+    "用户输入同时可能代表动作和设定改写时，优先生成 proposal 或追问。",
+    "输入会改变已确认终点时，不直接写入正式规划。"
+  ],
+  "projection_targets": [
+    "authoring_view.input_policy"
+  ],
+  "source_discussion_ref": {
+    "document": "Novel_Engine_v2.0.1_高分交互预设与工作流技能落地方案.md",
+    "section": "5.2/input_interpretation_policy"
+  },
+  "summary_zh": "输入解释层已从 prompt 经验升级为正式 authoring policy。"
+}

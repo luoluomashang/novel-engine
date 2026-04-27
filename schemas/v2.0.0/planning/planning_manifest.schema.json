@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Planning Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "chapter_id",
+    "chapter_plan_source_id",
+    "scene_plan_source_id",
+    "latest_chapter_proposal_id",
+    "latest_scene_proposal_id",
+    "latest_confirmed_chapter_proposal_id",
+    "latest_confirmed_scene_proposal_id",
+    "status",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "chapter_plan_source_id": {"type": "string"},
+    "scene_plan_source_id": {"type": "string"},
+    "latest_chapter_proposal_id": {"type": "string"},
+    "latest_scene_proposal_id": {"type": "string"},
+    "latest_confirmed_chapter_proposal_id": {"type": "string"},
+    "latest_confirmed_scene_proposal_id": {"type": "string"},
+    "upstream_story_view_build_id": {"type": "string"},
+    "upstream_progression_view_build_id": {"type": "string"},
+    "status": {"type": "string"},
+    "updated_at": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Permission Pack",
+  "type": "object",
+  "required": ["schema_version", "chapter_id", "status"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "status": {"type": "string"}
+  },
+  "additionalProperties": true
+}

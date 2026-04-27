@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "pathway_mystery",
+  "name": "神秘途径",
+  "lifecycle_status": "active",
+  "category": "power_system",
+  "summary": "通晓不可知之域，触碰超凡世界的根本谜题",
+  "content_zh": "神秘途径的适格者能够感应超凡世界中人类理性无法触及的信息层——预言碎片、跨时间线残响、规则体系尚未成文的部分。其力量不来自技巧，而来自'接触未知'的深度；触及的未知越深，力量越强，但随之而来的是认知边界的侵蚀——持有者清醒与混沌之间的界限会逐渐模糊。适格者往往以'先知''异见者''解读者'等形象出现。",
+  "keys": [
+    "神秘途径",
+    "预言",
+    "未知感应",
+    "先知",
+    "认知侵蚀"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用，建议在情报线和追踪场景中首次引入",
+    "notes": "神秘途径适格者对不可知信息层具有感应能力，裴棠以此为掩护，实则是在追踪某个超出正常认知的神秘异常——神楔就是她感应到的那个异常的边缘残响（她感应到了某种异常，但完全无法确认来源，更不知道是神楔）；途径相关角色的行为动机由感应到的'未知'驱动，具体角色与线索绑定由作者决定"
+  },
+  "enabled": true,
+  "tags": [
+    "神秘",
+    "预言",
+    "未知",
+    "先知",
+    "认知侵蚀"
+  ],
+  "title": "神秘途径",
+  "entry_type": "pathway",
+  "content": "神秘途径的适格者能够感应超凡世界中人类理性无法触及的信息层——预言碎片、跨时间线残响、规则体系尚未成文的部分。其力量不来自技巧，而来自'接触未知'的深度；触及的未知越深，力量越强，但随之而来的是认知边界的侵蚀——持有者清醒与混沌之间的界限会逐渐模糊。适格者往往以'先知''异见者''解读者'等形象出现。",
+  "secondary_keys": [
+    "先知",
+    "认知侵蚀"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "normal",
+  "activation_terms": [
+    "神秘途径",
+    "预言",
+    "未知感应"
+  ],
+  "retrieval_weight": 0.7,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

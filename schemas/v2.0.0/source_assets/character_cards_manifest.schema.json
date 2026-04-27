@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Character Cards Manifest",
+  "allOf": [
+    {"$ref": "../common/schema_envelope.schema.json"},
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_type",
+        "active_character_ids",
+        "inactive_character_ids",
+        "archived_character_ids",
+        "default_cast",
+        "updated_at"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "asset_type": {"type": "string"},
+        "active_character_ids": {"type": "array"},
+        "inactive_character_ids": {"type": "array"},
+        "archived_character_ids": {"type": "array"},
+        "default_cast": {"type": "array"},
+        "updated_at": {"type": "string"}
+      },
+      "additionalProperties": true
+    }
+  ]
+}

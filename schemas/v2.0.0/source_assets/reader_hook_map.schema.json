@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reader Hook Map",
+  "type": "object",
+  "required": ["schema_version", "hooks", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "hooks": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

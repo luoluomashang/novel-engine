@@ -1,0 +1,34 @@
+{
+  "schema_version": "2.0.0",
+  "view_ids": [
+    "story_view",
+    "character_view",
+    "world_view",
+    "relationship_view",
+    "thread_view",
+    "progression_view",
+    "authoring_view"
+  ],
+  "source_asset_refs": [
+    "source_assets/story_setup/story_setup_manifest.json",
+    "source_assets/story_setup/story_setup_brief.json",
+    "source_assets/dna/dna_manifest.json",
+    "source_assets/authoring_setup/authoring_setup_manifest.json",
+    "source_assets/authoring_setup/project_playbook_asset.json",
+    "source_assets/authoring_setup/input_interpretation_policy.json",
+    "source_assets/authoring_setup/output_sidecar_contract.json",
+    "source_assets/authoring_setup/failure_mode_policy.json",
+    "source_assets/authoring_setup/planning_branch_registry.json"
+  ],
+  "schema_refs": [
+    "published_views/story_view.schema.json",
+    "published_views/character_view.schema.json",
+    "published_views/world_view.schema.json",
+    "published_views/relationship_view.schema.json",
+    "published_views/thread_view.schema.json",
+    "published_views/progression_view.schema.json",
+    "published_views/authoring_view.schema.json"
+  ],
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "build_id": "view-build:2026-04-26T13:59:11+00:00"
+}

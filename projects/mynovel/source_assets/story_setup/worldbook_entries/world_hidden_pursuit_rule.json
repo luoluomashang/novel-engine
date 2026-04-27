@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "world_hidden_pursuit_rule",
+  "lifecycle_status": "inactive",
+  "title": "高层追索规则",
+  "entry_type": "hidden_rule",
+  "visibility": "hidden",
+  "content": "越接近核心异常，追索系统的反应就越快。",
+  "keys": [
+    "追索",
+    "异常"
+  ],
+  "secondary_keys": [
+    "高层",
+    "锁定"
+  ],
+  "binding_scope": "arc_bound",
+  "binding_targets": [
+    "thread_external_pressure"
+  ],
+  "insertion_phase": "scene_planning",
+  "priority": "medium",
+  "enabled": true,
+  "activation_terms": [
+    "追索",
+    "异常",
+    "锁定"
+  ],
+  "related_characters": [
+    "char_enemy",
+    "char_female_lead"
+  ],
+  "related_threads": [
+    "thread_external_pressure"
+  ],
+  "reveal_policy": {
+    "level": 3,
+    "mode": "只能用局部迹象慢慢抬出"
+  },
+  "retrieval_weight": 0.8,
+  "projection_targets": [
+    "world_view",
+    "thread_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "hidden_truths"
+  }
+}

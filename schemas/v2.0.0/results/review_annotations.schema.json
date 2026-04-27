@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Review Annotations",
+  "type": "object",
+  "required": ["chapter_id", "chunks"],
+  "properties": {
+    "chapter_id": {"type": "string"},
+    "chunks": {"type": "array"},
+    "annotations": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

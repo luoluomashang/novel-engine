@@ -1,0 +1,1484 @@
+{
+  "passed": true,
+  "schema_count": 61,
+  "validated_file_count": 81,
+  "schema_groups": [
+    {
+      "group_id": "source_assets",
+      "summary": "第一类 source assets 正式 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "reference_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\reference_analysis\\reference_manifest.json",
+          "schema_path": "source_assets/reference_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "参考分析资产清单。"
+        },
+        {
+          "label": "reference_summary",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\reference_analysis\\reference_summary.json",
+          "schema_path": "source_assets/reference_summary.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "参考分析汇总。"
+        },
+        {
+          "label": "dna_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\dna_manifest.json",
+          "schema_path": "source_assets/dna_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "DNA 资产清单。"
+        },
+        {
+          "label": "style_dna",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\style_dna.json",
+          "schema_path": "source_assets/style_dna.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "风格 DNA。"
+        },
+        {
+          "label": "scene_formulas",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\scene_formulas.json",
+          "schema_path": "source_assets/scene_formulas.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景公式。"
+        },
+        {
+          "label": "reader_hook_map",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\reader_hook_map.json",
+          "schema_path": "source_assets/reader_hook_map.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "读者钩子映射。"
+        },
+        {
+          "label": "banned_patterns",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\banned_patterns.json",
+          "schema_path": "source_assets/banned_patterns.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "禁用模式。"
+        },
+        {
+          "label": "prose_constraints",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\prose_constraints.json",
+          "schema_path": "source_assets/prose_constraints.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "prose 约束。"
+        },
+        {
+          "label": "story_setup_brief",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_setup_brief.json",
+          "schema_path": "source_assets/story_setup_brief.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事立项 brief。"
+        },
+        {
+          "label": "story_core_asset",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_core_asset.json",
+          "schema_path": "source_assets/story_core_asset.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事核心资产。"
+        },
+        {
+          "label": "character_cards_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\manifest.json",
+          "schema_path": "source_assets/character_cards_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "角色卡 manifest。"
+        },
+        {
+          "label": "character_card_assets",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\ai_fei_nie_er.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_enemy.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_female_lead.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_protagonist.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\gu_lin.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\lin_chang_xi.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\pei_tang.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\wu_li.json",
+          "schema_path": "source_assets/character_card_asset.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "角色卡资产。"
+        },
+        {
+          "label": "worldbook_entries_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\manifest.json",
+          "schema_path": "source_assets/worldbook_entries_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "世界书 manifest。"
+        },
+        {
+          "label": "worldbook_entry_assets",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\cost_mechanism.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\divine_wedge.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_abyss.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_destruction.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_guardian.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_life.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_mystery.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_truth.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\qualified_ones.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\six_pathways_overview.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\the_veil.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_hidden_protagonist_link.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_hidden_pursuit_rule.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_public_city_order.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_public_normal_blindness.json",
+          "schema_path": "source_assets/worldbook_entry_asset.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "世界书条目资产。"
+        },
+        {
+          "label": "story_thread_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_thread_pack.json",
+          "schema_path": "source_assets/story_thread_pack.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "线程资产。"
+        },
+        {
+          "label": "story_setup_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_setup_manifest.json",
+          "schema_path": "source_assets/story_setup_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事立项资产清单。"
+        },
+        {
+          "label": "project_playbook_asset",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\project_playbook_asset.json",
+          "schema_path": "source_assets/project_playbook_asset.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "项目级写法基线资产。"
+        },
+        {
+          "label": "input_interpretation_policy",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\input_interpretation_policy.json",
+          "schema_path": "source_assets/input_interpretation_policy.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "输入解释 policy。"
+        },
+        {
+          "label": "output_sidecar_contract",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\output_sidecar_contract.json",
+          "schema_path": "source_assets/output_sidecar_contract.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "输出 sidecar contract。"
+        },
+        {
+          "label": "failure_mode_policy",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\failure_mode_policy.json",
+          "schema_path": "source_assets/failure_mode_policy.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "失败模式治理 policy。"
+        },
+        {
+          "label": "planning_branch_registry",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\planning_branch_registry.json",
+          "schema_path": "source_assets/planning_branch_registry.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "planning branch mode registry。"
+        },
+        {
+          "label": "authoring_setup_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\authoring_setup_manifest.json",
+          "schema_path": "source_assets/authoring_setup_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "authoring setup 资产清单。"
+        }
+      ]
+    },
+    {
+      "group_id": "published_views",
+      "summary": "桥接层正式发布契约。",
+      "passed": true,
+      "files": [
+        {
+          "label": "published_view_registry",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\published_view_registry.json",
+          "schema_path": "published_views/published_view_registry.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "发布视图注册表。"
+        },
+        {
+          "label": "view_freshness",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\view_freshness.json",
+          "schema_path": "published_views/view_freshness.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "freshness 状态表。"
+        },
+        {
+          "label": "view_build_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\build_reports\\latest_view_build_report.json",
+          "schema_path": "published_views/view_build_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "最近一次 view build 报告。"
+        },
+        {
+          "label": "base_view_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\base_views\\base_view_manifest.json",
+          "schema_path": "published_views/base_view_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "base view manifest。"
+        },
+        {
+          "label": "effective_view_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\effective_view_manifest.json",
+          "schema_path": "published_views/effective_view_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "effective view manifest。"
+        },
+        {
+          "label": "story_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\story_view.json",
+          "schema_path": "published_views/story_view.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "story view。"
+        },
+        {
+          "label": "character_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\character_view.json",
+          "schema_path": "published_views/character_view.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "character view。"
+        },
+        {
+          "label": "world_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\world_view.json",
+          "schema_path": "published_views/world_view.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "world view。"
+        },
+        {
+          "label": "relationship_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\relationship_view.json",
+          "schema_path": "published_views/relationship_view.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "relationship view。"
+        },
+        {
+          "label": "thread_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\thread_view.json",
+          "schema_path": "published_views/thread_view.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "thread view。"
+        },
+        {
+          "label": "progression_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\progression_view.json",
+          "schema_path": "published_views/progression_view.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "progression view。"
+        },
+        {
+          "label": "authoring_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\authoring_view.json",
+          "schema_path": "published_views/authoring_view.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "authoring view。"
+        },
+        {
+          "label": "retrieval_bundle",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\retrieval_bundle.json",
+          "schema_path": "published_views/retrieval_bundle.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 retrieval bundle。"
+        },
+        {
+          "label": "permission_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\permission_pack.json",
+          "schema_path": "published_views/permission_pack.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 permission pack。"
+        },
+        {
+          "label": "context_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\context_pack.json",
+          "schema_path": "published_views/context_pack.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 context pack。"
+        },
+        {
+          "label": "prompt_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\prompt_pack.json",
+          "schema_path": "published_views/prompt_pack.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 prompt pack 元数据。"
+        },
+        {
+          "label": "compiled_pack_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\compiled_pack_manifest.json",
+          "schema_path": "published_views/compiled_pack_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 compiled pack manifest。"
+        }
+      ]
+    },
+    {
+      "group_id": "planning",
+      "summary": "章节与场景规划 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "planning_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\planning_manifest.json",
+          "schema_path": "planning/planning_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "规划阶段 manifest。"
+        },
+        {
+          "label": "chapter_plan_source",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_plan_source.json",
+          "schema_path": "planning/chapter_plan_source.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节规划源合同。"
+        },
+        {
+          "label": "chapter_goal",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_goal.json",
+          "schema_path": "planning/chapter_goal.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节任务合同。"
+        },
+        {
+          "label": "chapter_outline",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_outline.json",
+          "schema_path": "planning/chapter_outline.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "正式章纲合同。"
+        },
+        {
+          "label": "scene_plan_source",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\scene_plan_source.json",
+          "schema_path": "planning/scene_plan_source.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景规划源合同。"
+        },
+        {
+          "label": "scene_beats",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\scene_beats.json",
+          "schema_path": "planning/scene_beats.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景合同。"
+        },
+        {
+          "label": "planning_branch_proposal",
+          "path": "projects/<project_id>/chapters/<chapter_id>/planning_branches/<branch_id>.json",
+          "schema_path": "planning/planning_branch_proposal.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "planning branch proposal 合同。"
+        }
+      ]
+    },
+    {
+      "group_id": "runtime_facts",
+      "summary": "运行态事实与 evidence contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "runtime_fact_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\runtime_fact_manifest.json",
+          "schema_path": "runtime_facts/runtime_fact_manifest.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "runtime fact 清单。"
+        },
+        {
+          "label": "chapter_delta",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\chapter_deltas\\ch001.json",
+          "schema_path": "runtime_facts/chapter_delta.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "正式章节事实候选。"
+        },
+        {
+          "label": "view_change_evidence",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\view_change_evidence\\ch001.json",
+          "schema_path": "runtime_facts/view_change_evidence.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "视图变更依据。"
+        },
+        {
+          "label": "runtime_fact_log",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\runtime_fact_log\\ch001.json",
+          "schema_path": "runtime_facts/runtime_fact_event.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "事实事件流。"
+        },
+        {
+          "label": "runtime_apply_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\apply_reports\\ch001.json",
+          "schema_path": "runtime_facts/runtime_apply_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "事实应用结果。"
+        }
+      ]
+    },
+    {
+      "group_id": "results",
+      "summary": "章节结果物 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "review_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\review_report.json",
+          "schema_path": "results/review_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "审阅报告。"
+        },
+        {
+          "label": "review_annotations",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\review_annotations.json",
+          "schema_path": "results/review_annotations.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "审阅标注。"
+        },
+        {
+          "label": "rewrite_plan",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\rewrite_plan.json",
+          "schema_path": "results/rewrite_plan.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "重写计划。"
+        },
+        {
+          "label": "finalize_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\finalize_report.json",
+          "schema_path": "results/finalize_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "定稿报告。"
+        }
+      ]
+    },
+    {
+      "group_id": "control_plane",
+      "summary": "控制平面正式 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "workflow_progress",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\progress.json",
+          "schema_path": "control_plane/workflow_progress.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "工作流进度。"
+        },
+        {
+          "label": "capability_status",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\capability_status.json",
+          "schema_path": "control_plane/capability_status.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "阶段能力状态。"
+        },
+        {
+          "label": "view_readiness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\view_readiness_report.json",
+          "schema_path": "control_plane/view_readiness_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "视图 readiness 报告。"
+        },
+        {
+          "label": "freshness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\freshness_report.json",
+          "schema_path": "control_plane/freshness_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "freshness 显式报告。"
+        },
+        {
+          "label": "evidence_completeness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\evidence_completeness_report.json",
+          "schema_path": "control_plane/evidence_completeness_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "evidence completeness 显式报告。"
+        },
+        {
+          "label": "runtime_conflict_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\runtime_conflict_report.json",
+          "schema_path": "control_plane/runtime_conflict_report.schema.json",
+          "passed": true,
+          "issues": [],
+          "summary": "runtime conflict 显式报告。"
+        }
+      ]
+    }
+  ],
+  "semantic_groups": [
+    {
+      "group_id": "source_assets",
+      "summary": "第一类 source assets 正式 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "reference_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\reference_analysis\\reference_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "参考分析资产清单。"
+        },
+        {
+          "label": "reference_summary",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\reference_analysis\\reference_summary.json",
+          "passed": true,
+          "issues": [],
+          "summary": "参考分析汇总。"
+        },
+        {
+          "label": "dna_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\dna_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "DNA 资产清单。"
+        },
+        {
+          "label": "style_dna",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\style_dna.json",
+          "passed": true,
+          "issues": [],
+          "summary": "风格 DNA。"
+        },
+        {
+          "label": "scene_formulas",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\scene_formulas.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景公式。"
+        },
+        {
+          "label": "reader_hook_map",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\reader_hook_map.json",
+          "passed": true,
+          "issues": [],
+          "summary": "读者钩子映射。"
+        },
+        {
+          "label": "banned_patterns",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\banned_patterns.json",
+          "passed": true,
+          "issues": [],
+          "summary": "禁用模式。"
+        },
+        {
+          "label": "prose_constraints",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\prose_constraints.json",
+          "passed": true,
+          "issues": [],
+          "summary": "prose 约束。"
+        },
+        {
+          "label": "story_setup_brief",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_setup_brief.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事立项 brief。"
+        },
+        {
+          "label": "story_core_asset",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_core_asset.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事核心资产。"
+        },
+        {
+          "label": "character_cards_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "角色卡 manifest。"
+        },
+        {
+          "label": "character_card_assets",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\ai_fei_nie_er.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_enemy.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_female_lead.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_protagonist.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\gu_lin.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\lin_chang_xi.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\pei_tang.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\wu_li.json",
+          "passed": true,
+          "issues": [],
+          "summary": "角色卡资产。"
+        },
+        {
+          "label": "worldbook_entries_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "世界书 manifest。"
+        },
+        {
+          "label": "worldbook_entry_assets",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\cost_mechanism.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\divine_wedge.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_abyss.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_destruction.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_guardian.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_life.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_mystery.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_truth.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\qualified_ones.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\six_pathways_overview.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\the_veil.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_hidden_protagonist_link.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_hidden_pursuit_rule.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_public_city_order.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_public_normal_blindness.json",
+          "passed": true,
+          "issues": [],
+          "summary": "世界书条目资产。"
+        },
+        {
+          "label": "story_thread_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_thread_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "线程资产。"
+        },
+        {
+          "label": "story_setup_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_setup_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事立项资产清单。"
+        },
+        {
+          "label": "project_playbook_asset",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\project_playbook_asset.json",
+          "passed": true,
+          "issues": [],
+          "summary": "项目级写法基线资产。"
+        },
+        {
+          "label": "input_interpretation_policy",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\input_interpretation_policy.json",
+          "passed": true,
+          "issues": [],
+          "summary": "输入解释 policy。"
+        },
+        {
+          "label": "output_sidecar_contract",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\output_sidecar_contract.json",
+          "passed": true,
+          "issues": [],
+          "summary": "输出 sidecar contract。"
+        },
+        {
+          "label": "failure_mode_policy",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\failure_mode_policy.json",
+          "passed": true,
+          "issues": [],
+          "summary": "失败模式治理 policy。"
+        },
+        {
+          "label": "planning_branch_registry",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\planning_branch_registry.json",
+          "passed": true,
+          "issues": [],
+          "summary": "planning branch mode registry。"
+        },
+        {
+          "label": "authoring_setup_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\authoring_setup_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "authoring setup 资产清单。"
+        }
+      ]
+    },
+    {
+      "group_id": "published_views",
+      "summary": "桥接层正式发布契约。",
+      "passed": true,
+      "files": [
+        {
+          "label": "published_view_registry",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\published_view_registry.json",
+          "passed": true,
+          "issues": [],
+          "summary": "发布视图注册表。"
+        },
+        {
+          "label": "view_freshness",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\view_freshness.json",
+          "passed": true,
+          "issues": [],
+          "summary": "freshness 状态表。"
+        },
+        {
+          "label": "view_build_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\build_reports\\latest_view_build_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "最近一次 view build 报告。"
+        },
+        {
+          "label": "base_view_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\base_views\\base_view_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "base view manifest。"
+        },
+        {
+          "label": "effective_view_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\effective_view_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "effective view manifest。"
+        },
+        {
+          "label": "story_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\story_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "story view。"
+        },
+        {
+          "label": "character_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\character_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "character view。"
+        },
+        {
+          "label": "world_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\world_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "world view。"
+        },
+        {
+          "label": "relationship_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\relationship_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "relationship view。"
+        },
+        {
+          "label": "thread_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\thread_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "thread view。"
+        },
+        {
+          "label": "progression_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\progression_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "progression view。"
+        },
+        {
+          "label": "authoring_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\authoring_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "authoring view。"
+        },
+        {
+          "label": "retrieval_bundle",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\retrieval_bundle.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 retrieval bundle。"
+        },
+        {
+          "label": "permission_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\permission_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 permission pack。"
+        },
+        {
+          "label": "context_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\context_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 context pack。"
+        },
+        {
+          "label": "prompt_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\prompt_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 prompt pack 元数据。"
+        },
+        {
+          "label": "compiled_pack_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\compiled_pack_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 compiled pack manifest。"
+        }
+      ]
+    },
+    {
+      "group_id": "planning",
+      "summary": "章节与场景规划 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "planning_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\planning_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "规划阶段 manifest。"
+        },
+        {
+          "label": "chapter_plan_source",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_plan_source.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节规划源合同。"
+        },
+        {
+          "label": "chapter_goal",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_goal.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节任务合同。"
+        },
+        {
+          "label": "chapter_outline",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_outline.json",
+          "passed": true,
+          "issues": [],
+          "summary": "正式章纲合同。"
+        },
+        {
+          "label": "scene_plan_source",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\scene_plan_source.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景规划源合同。"
+        },
+        {
+          "label": "scene_beats",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\scene_beats.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景合同。"
+        },
+        {
+          "label": "planning_branch_proposal",
+          "path": "chapters/{chapter_id}/planning_branches/<branch_id>.json",
+          "passed": true,
+          "issues": [],
+          "summary": "planning branch proposal 合同。"
+        }
+      ]
+    },
+    {
+      "group_id": "runtime_facts",
+      "summary": "运行态事实与 evidence contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "runtime_fact_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\runtime_fact_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "runtime fact 清单。"
+        },
+        {
+          "label": "chapter_delta",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\chapter_deltas\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "正式章节事实候选。"
+        },
+        {
+          "label": "view_change_evidence",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\view_change_evidence\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "视图变更依据。"
+        },
+        {
+          "label": "runtime_fact_log",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\runtime_fact_log\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "事实事件流。"
+        },
+        {
+          "label": "runtime_apply_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\apply_reports\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "事实应用结果。"
+        }
+      ]
+    },
+    {
+      "group_id": "results",
+      "summary": "章节结果物 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "review_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\review_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "审阅报告。"
+        },
+        {
+          "label": "review_annotations",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\review_annotations.json",
+          "passed": true,
+          "issues": [],
+          "summary": "审阅标注。"
+        },
+        {
+          "label": "rewrite_plan",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\rewrite_plan.json",
+          "passed": true,
+          "issues": [],
+          "summary": "重写计划。"
+        },
+        {
+          "label": "finalize_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\finalize_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "定稿报告。"
+        }
+      ]
+    },
+    {
+      "group_id": "control_plane",
+      "summary": "控制平面正式 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "workflow_progress",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\progress.json",
+          "passed": true,
+          "issues": [],
+          "summary": "工作流进度。"
+        },
+        {
+          "label": "capability_status",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\capability_status.json",
+          "passed": true,
+          "issues": [],
+          "summary": "阶段能力状态。"
+        },
+        {
+          "label": "view_readiness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\view_readiness_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "视图 readiness 报告。"
+        },
+        {
+          "label": "freshness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\freshness_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "freshness 显式报告。"
+        },
+        {
+          "label": "evidence_completeness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\evidence_completeness_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "evidence completeness 显式报告。"
+        },
+        {
+          "label": "runtime_conflict_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\runtime_conflict_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "runtime conflict 显式报告。"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "source_assets",
+      "summary": "第一类 source assets 正式 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "reference_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\reference_analysis\\reference_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "参考分析资产清单。"
+        },
+        {
+          "label": "reference_summary",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\reference_analysis\\reference_summary.json",
+          "passed": true,
+          "issues": [],
+          "summary": "参考分析汇总。"
+        },
+        {
+          "label": "dna_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\dna_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "DNA 资产清单。"
+        },
+        {
+          "label": "style_dna",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\style_dna.json",
+          "passed": true,
+          "issues": [],
+          "summary": "风格 DNA。"
+        },
+        {
+          "label": "scene_formulas",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\scene_formulas.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景公式。"
+        },
+        {
+          "label": "reader_hook_map",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\reader_hook_map.json",
+          "passed": true,
+          "issues": [],
+          "summary": "读者钩子映射。"
+        },
+        {
+          "label": "banned_patterns",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\banned_patterns.json",
+          "passed": true,
+          "issues": [],
+          "summary": "禁用模式。"
+        },
+        {
+          "label": "prose_constraints",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\dna\\prose_constraints.json",
+          "passed": true,
+          "issues": [],
+          "summary": "prose 约束。"
+        },
+        {
+          "label": "story_setup_brief",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_setup_brief.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事立项 brief。"
+        },
+        {
+          "label": "story_core_asset",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_core_asset.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事核心资产。"
+        },
+        {
+          "label": "character_cards_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "角色卡 manifest。"
+        },
+        {
+          "label": "character_card_assets",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\ai_fei_nie_er.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_enemy.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_female_lead.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\char_protagonist.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\gu_lin.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\lin_chang_xi.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\pei_tang.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\character_cards\\wu_li.json",
+          "passed": true,
+          "issues": [],
+          "summary": "角色卡资产。"
+        },
+        {
+          "label": "worldbook_entries_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "世界书 manifest。"
+        },
+        {
+          "label": "worldbook_entry_assets",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\cost_mechanism.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\divine_wedge.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_abyss.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_destruction.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_guardian.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_life.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_mystery.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\pathway_truth.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\qualified_ones.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\six_pathways_overview.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\the_veil.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_hidden_protagonist_link.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_hidden_pursuit_rule.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_public_city_order.json, E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\worldbook_entries\\world_public_normal_blindness.json",
+          "passed": true,
+          "issues": [],
+          "summary": "世界书条目资产。"
+        },
+        {
+          "label": "story_thread_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_thread_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "线程资产。"
+        },
+        {
+          "label": "story_setup_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\story_setup\\story_setup_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "故事立项资产清单。"
+        },
+        {
+          "label": "project_playbook_asset",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\project_playbook_asset.json",
+          "passed": true,
+          "issues": [],
+          "summary": "项目级写法基线资产。"
+        },
+        {
+          "label": "input_interpretation_policy",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\input_interpretation_policy.json",
+          "passed": true,
+          "issues": [],
+          "summary": "输入解释 policy。"
+        },
+        {
+          "label": "output_sidecar_contract",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\output_sidecar_contract.json",
+          "passed": true,
+          "issues": [],
+          "summary": "输出 sidecar contract。"
+        },
+        {
+          "label": "failure_mode_policy",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\failure_mode_policy.json",
+          "passed": true,
+          "issues": [],
+          "summary": "失败模式治理 policy。"
+        },
+        {
+          "label": "planning_branch_registry",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\planning_branch_registry.json",
+          "passed": true,
+          "issues": [],
+          "summary": "planning branch mode registry。"
+        },
+        {
+          "label": "authoring_setup_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\source_assets\\authoring_setup\\authoring_setup_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "authoring setup 资产清单。"
+        }
+      ]
+    },
+    {
+      "group_id": "published_views",
+      "summary": "桥接层正式发布契约。",
+      "passed": true,
+      "files": [
+        {
+          "label": "published_view_registry",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\published_view_registry.json",
+          "passed": true,
+          "issues": [],
+          "summary": "发布视图注册表。"
+        },
+        {
+          "label": "view_freshness",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\view_freshness.json",
+          "passed": true,
+          "issues": [],
+          "summary": "freshness 状态表。"
+        },
+        {
+          "label": "view_build_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\build_reports\\latest_view_build_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "最近一次 view build 报告。"
+        },
+        {
+          "label": "base_view_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\base_views\\base_view_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "base view manifest。"
+        },
+        {
+          "label": "effective_view_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\effective_view_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "effective view manifest。"
+        },
+        {
+          "label": "story_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\story_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "story view。"
+        },
+        {
+          "label": "character_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\character_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "character view。"
+        },
+        {
+          "label": "world_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\world_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "world view。"
+        },
+        {
+          "label": "relationship_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\relationship_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "relationship view。"
+        },
+        {
+          "label": "thread_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\thread_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "thread view。"
+        },
+        {
+          "label": "progression_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\progression_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "progression view。"
+        },
+        {
+          "label": "authoring_view",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\effective_views\\authoring_view.json",
+          "passed": true,
+          "issues": [],
+          "summary": "authoring view。"
+        },
+        {
+          "label": "retrieval_bundle",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\retrieval_bundle.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 retrieval bundle。"
+        },
+        {
+          "label": "permission_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\permission_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 permission pack。"
+        },
+        {
+          "label": "context_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\context_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 context pack。"
+        },
+        {
+          "label": "prompt_pack",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\prompt_pack.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 prompt pack 元数据。"
+        },
+        {
+          "label": "compiled_pack_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\published\\compiled\\chapters\\ch001\\compiled_pack_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节 compiled pack manifest。"
+        }
+      ]
+    },
+    {
+      "group_id": "planning",
+      "summary": "章节与场景规划 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "planning_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\planning_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "规划阶段 manifest。"
+        },
+        {
+          "label": "chapter_plan_source",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_plan_source.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节规划源合同。"
+        },
+        {
+          "label": "chapter_goal",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_goal.json",
+          "passed": true,
+          "issues": [],
+          "summary": "章节任务合同。"
+        },
+        {
+          "label": "chapter_outline",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_outline.json",
+          "passed": true,
+          "issues": [],
+          "summary": "正式章纲合同。"
+        },
+        {
+          "label": "scene_plan_source",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\scene_plan_source.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景规划源合同。"
+        },
+        {
+          "label": "scene_beats",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\scene_beats.json",
+          "passed": true,
+          "issues": [],
+          "summary": "场景合同。"
+        },
+        {
+          "label": "planning_branch_proposal",
+          "path": "chapters/{chapter_id}/planning_branches/<branch_id>.json",
+          "passed": true,
+          "issues": [],
+          "summary": "planning branch proposal 合同。"
+        }
+      ]
+    },
+    {
+      "group_id": "runtime_facts",
+      "summary": "运行态事实与 evidence contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "runtime_fact_manifest",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\runtime_fact_manifest.json",
+          "passed": true,
+          "issues": [],
+          "summary": "runtime fact 清单。"
+        },
+        {
+          "label": "chapter_delta",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\chapter_deltas\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "正式章节事实候选。"
+        },
+        {
+          "label": "view_change_evidence",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\view_change_evidence\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "视图变更依据。"
+        },
+        {
+          "label": "runtime_fact_log",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\runtime_fact_log\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "事实事件流。"
+        },
+        {
+          "label": "runtime_apply_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\runtime_facts\\apply_reports\\ch001.json",
+          "passed": true,
+          "issues": [],
+          "summary": "事实应用结果。"
+        }
+      ]
+    },
+    {
+      "group_id": "results",
+      "summary": "章节结果物 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "review_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\review_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "审阅报告。"
+        },
+        {
+          "label": "review_annotations",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\review_annotations.json",
+          "passed": true,
+          "issues": [],
+          "summary": "审阅标注。"
+        },
+        {
+          "label": "rewrite_plan",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\rewrite_plan.json",
+          "passed": true,
+          "issues": [],
+          "summary": "重写计划。"
+        },
+        {
+          "label": "finalize_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\finalize_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "定稿报告。"
+        }
+      ]
+    },
+    {
+      "group_id": "control_plane",
+      "summary": "控制平面正式 contract。",
+      "passed": true,
+      "files": [
+        {
+          "label": "workflow_progress",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\progress.json",
+          "passed": true,
+          "issues": [],
+          "summary": "工作流进度。"
+        },
+        {
+          "label": "capability_status",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\capability_status.json",
+          "passed": true,
+          "issues": [],
+          "summary": "阶段能力状态。"
+        },
+        {
+          "label": "view_readiness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\view_readiness_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "视图 readiness 报告。"
+        },
+        {
+          "label": "freshness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\freshness_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "freshness 显式报告。"
+        },
+        {
+          "label": "evidence_completeness_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\evidence_completeness_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "evidence completeness 显式报告。"
+        },
+        {
+          "label": "runtime_conflict_report",
+          "path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\workflow\\runtime_conflict_report.json",
+          "passed": true,
+          "issues": [],
+          "summary": "runtime conflict 显式报告。"
+        }
+      ]
+    }
+  ],
+  "schema_violations": [],
+  "semantic_violations": [],
+  "issues": [],
+  "project_id": "mynovel",
+  "chapter_id": "ch001"
+}

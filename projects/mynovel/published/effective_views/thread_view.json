@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.0.0",
+  "view_id": "thread_view",
+  "layer": "effective",
+  "build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "consumer_ready": true,
+  "threads": [
+    {
+      "thread_id": "thread_external_pressure",
+      "title": "thread_external_pressure",
+      "category": "pressure",
+      "priority": "medium",
+      "status": "open",
+      "payoff_window": "ch005-ch010",
+      "seed_note": "这股异常与主角之间存在一条尚未揭开的隐秘关联。"
+    },
+    {
+      "thread_id": "thread_harem_arc",
+      "title": "thread_harem_arc",
+      "category": "story",
+      "priority": "medium",
+      "status": "open",
+      "payoff_window": "ch005-ch010",
+      "seed_note": "以普通人之躯硬撑神明之力（每次使用神楔代价为精神崩坏与身体损耗，无死亡硬线），查明来历不明的神楔真相并活到拯救世界那天，以凡人异数完成六大途径无法完成的终局"
+    },
+    {
+      "thread_id": "thread_core_mystery",
+      "title": "thread_core_mystery",
+      "category": "mystery",
+      "priority": "high",
+      "status": "open",
+      "payoff_window": "ch005-ch010",
+      "seed_note": "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。"
+    },
+    {
+      "thread_id": "thread_prior_mystery",
+      "title": "thread_prior_mystery",
+      "category": "mystery",
+      "priority": "medium",
+      "status": "open",
+      "payoff_window": "ch005-ch010",
+      "seed_note": "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。"
+    }
+  ],
+  "open_hooks": [
+    {
+      "id": "hook_001",
+      "type": "身份",
+      "owner_thread": "thread_external_pressure",
+      "content": "大一穷生捡到神明位格核心，时空权能随用随崩，偏偏没人知道为什么是他",
+      "priority": "high",
+      "status": "open",
+      "allowed_hint_level": 1
+    },
+    {
+      "id": "hook_002",
+      "type": "推进",
+      "owner_thread": "thread_harem_arc",
+      "content": "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。",
+      "priority": "medium",
+      "status": "open",
+      "allowed_hint_level": 1
+    }
+  ],
+  "foreshadows": [
+    {
+      "id": "foreshadow_001",
+      "type": "感知残片",
+      "owner_thread": "thread_core_mystery",
+      "content": "神楔激活时吴黎偶尔听到陌生声音的残片，来源不明，具体含义未揭示",
+      "plant_chapter": "ch001",
+      "payoff_chapter": "mid_arc",
+      "status": "planted",
+      "allowed_hint_level": 1
+    }
+  ],
+  "payoff_windows": [
+    {
+      "thread_id": "thread_external_pressure",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_harem_arc",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_core_mystery",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_prior_mystery",
+      "window": "ch005-ch010"
+    }
+  ],
+  "reader_hooks": [
+    {
+      "id": "戛然而止型",
+      "label": "章末极简死亡/失去意识/突发异常截断",
+      "template": "一句话截断，不做任何解释，直接结束章节。",
+      "example": "下一瞬间，他死了。",
+      "reader_effect": "强烈悬念，迫使翻页，不给读者喘息空间",
+      "usage_frequency": "每3-4章用一次"
+    },
+    {
+      "id": "喜剧反转型",
+      "label": "严肃铺垫后用荒诞笑点收章，将情绪刹车",
+      "template": "前文严肃→最后一句/一行是荒诞的骂人或自嘲，留下轻松余韵。",
+      "example": "罗素你妈的……",
+      "reader_effect": "笑着翻下一章；缓解前文紧张，但留下期待感",
+      "usage_frequency": "每2-3章用一次，尤其在情感重场景后"
+    },
+    {
+      "id": "悬念积压型",
+      "label": "半揭示新信息后，在段尾吊住更大问题",
+      "template": "揭示一件奇怪的事，但不解释→直接换场景或睡觉，留读者抓狂。",
+      "example": "那些档案竟然在飞速地增多，直到最后停下来的时候，足足有七十几张。",
+      "reader_effect": "强烈的'这是什么'好奇心，读者不得不继续读",
+      "usage_frequency": "每1-2章用一次，是最常用的钩子类型"
+    },
+    {
+      "id": "宏大渐近型",
+      "label": "排比式宏大叙事递进，最后落在轻描淡写的行动",
+      "template": "排比描写宇宙级/世界级变化（3-5行）→最后一行主角极度日常的行动/反应。",
+      "example": "就地一躺，满怀信任的祈祷：交给你了，未来的我！",
+      "reader_effect": "宏大与日常的强烈反差带来喜感；英雄的可爱感",
+      "usage_frequency": "大结局/重大节点章使用"
+    },
+    {
+      "id": "信息吊钩型",
+      "label": "对话中埋入一个无法当场解答的问题",
+      "template": "角色A抛出一个奇怪问题/事实→角色B无法回答或故意回避→换场景。",
+      "example": "'你认真的吗？'……'我们走吧。'槐诗牵起了她的手……",
+      "reader_effect": "读者感到信息残缺，主动追读以求答案",
+      "usage_frequency": "每章可用多次，尤其在揭示类场景"
+    }
+  ],
+  "summary_zh": "尚未生成故事线程资产。",
+  "base_build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "applied_fact_ids": [],
+  "rejected_fact_ids": [],
+  "conflicted_fact_ids": [],
+  "runtime_conflicts": []
+}

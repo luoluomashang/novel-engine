@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Story Core Asset",
+  "type": "object",
+  "required": ["title_working", "genre", "platform_target", "one_line_hook", "main_drive", "platform_promise", "reader_payoff_cycle", "long_arc_mystery", "power_growth_track", "relationship_mainline", "world_rule_pressure", "consumer_routes", "compile_hints", "source_notes"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "title_working": {"type": "string"},
+    "genre": {"type": "string"},
+    "platform_target": {"type": "string"},
+    "one_line_hook": {"type": "string"},
+    "main_drive": {"type": "string"},
+    "platform_promise": {"type": "object"},
+    "reader_payoff_cycle": {"type": "object"},
+    "long_arc_mystery": {"type": "object"},
+    "power_growth_track": {"type": "object"},
+    "relationship_mainline": {"type": "object"},
+    "world_rule_pressure": {"type": "object"},
+    "consumer_routes": {"type": "object"},
+    "compile_hints": {"type": "object"},
+    "source_notes": {"type": "object"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Base View Manifest",
+  "type": "object",
+  "required": ["schema_version", "view_ids", "source_asset_refs", "schema_refs", "generated_at", "build_id"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "view_ids": {"type": "array"},
+    "source_asset_refs": {"type": "array"},
+    "schema_refs": {"type": "array"},
+    "generated_at": {"type": "string"},
+    "build_id": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,105 @@
+{
+  "chapter_id": "ch001",
+  "stage_name": "章节对齐",
+  "goal": "先确认本章推进骨架，再把确认结果投影为正式章纲。",
+  "source_summary": "当前暂无已定稿历史章节。",
+  "promise_anchor": "大一穷学生意外持有神明'芯片'，时空权能爽到飞却随时精神崩碎——没人知道为什么偏偏选中他，包括他自己。",
+  "arc_reference": "第一卷-异常逼近",
+  "story_promise_inputs": {
+    "one_line_hook": "大一穷学生意外持有神明'芯片'，时空权能爽到飞却随时精神崩碎——没人知道为什么偏偏选中他，包括他自己。",
+    "main_drive": "以普通人之躯硬撑神明之力（每次使用神楔代价为精神崩坏与身体损耗，无死亡硬线），查明来历不明的神楔真相并活到拯救世界那天，以凡人异数完成六大途径无法完成的终局",
+    "platform_promise": {
+      "core_fantasy": "零资质草根持神级时空权能，体系外异数打脸规则体系精英，每次出招都是'这操作不合规矩'式降维打击",
+      "power_tension": "神楔权能越强越爽，精神崩坏与身体损耗越重；爽感与代价同步递进，永远无法无痛升级——读者在'再用一次就崩了'的边缘反复上头",
+      "relationship_payoff": "四条女性线各有节奏闭环：青梅竹马邻家姐姐（温情底色，全程陪跑）、腹黑神秘学妹（智力博弈，信息差互坑）、异国金发美女（热烈碰撞，文化差喜剧）、高冷黑长直学姐（冰山破防，最晚但最重）",
+      "world_hook": "帷幕之下超凡公开存在，六大途径各有规则逻辑与势力版图；吴黎是帷幕之外的变量——所有人都想研究他、利用他或直接消灭他"
+    },
+    "reader_payoff_cycle": {
+      "short_cycle": "每 1-2 章至少给一次局势实锤或小兑现。",
+      "mid_cycle": "每 5-8 章给一次阶段反击、关系跃迁或规则升级。",
+      "chapter_expectation": "首章先立住危险门缝感和异常实锤，不急着直接兑现完整爽点。"
+    },
+    "long_arc_mystery": {
+      "anchor": "神楔的来历与'为什么选中吴黎'",
+      "surface_clue": "神楔激活时吴黎偶尔听到陌生声音的残片；多个势力的封存档案里有一个被抹去的名字，与吴黎存在某种关联，但具体信息已遭人为清除",
+      "mid_revelation": "神楔并非随机降落——上一位持有者在某次拯救行动的最后时刻主动将其定向转移，转移目标经过某种特定筛选条件，吴黎符合但对此毫不知情；势力方开始意识到吴黎不是意外，而是一个被设计好的变量",
+      "finale_truth": "（质方向定性，具体内容由作者最终决定）神楔的选中机制指向吴黎身上某种前任持有者刻意埋下的'遗愿变量'，其本质是一场跨越时间节点的意志传递——吴黎的'普通'本身可能才是被选中的真正原因，方向上属于'凡人意志对抗神明逻辑'的主题收束",
+      "chapter_question": "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。"
+    },
+    "relationship_mainline": {
+      "primary_pair": "主角-关键配角",
+      "baseline": "陌生试探",
+      "midline": "从互疑到暂时联手，再到共同卷入旧案。",
+      "chapter_tension": "本章先把怀疑坐实，不做真正和解。"
+    },
+    "forbidden_drift": [
+      "旁白宣布升级：禁止叙述者口吻宣告'吴黎变强了'，权能成长只能通过实战行动与对话中他人反应体现",
+      "总结腔收尾：禁止章末'这件事告诉了他……''他终于明白……'式总结，用行动或钩子收章",
+      "文学化情感铺陈：禁止'某种莫名情绪涌上心头'式铺陈，情感只能通过骂人/沉默/笑/具体行为动作呈现",
+      "无代价连续爽文：权能使用必须附带代价呈现，禁止连续三章以上无任何代价描写的纯爽段落",
+      "独白说教腔：吴黎内心独白必须口语化自嘲，禁止出现正式文学沉思语气或自我升华式独白",
+      "悲壮英雄主义结局：终局必须是英雄退休式平凡收尾，禁止以壮烈牺牲或神话化升华结束全书",
+      "提前剧透神楔谜底：正式揭示节点前，任何面向读者的叙事均不得明示神楔选中机制的完整逻辑",
+      "静态世界观独立铺陈：六大途径与帷幕设定禁止以超过3行的纯说明段呈现，必须嵌入对话或战斗动作中透出"
+    ],
+    "reader_emotion_target": []
+  },
+  "micro_plot_points": [
+    {
+      "point_id": 1,
+      "label": "axis_a",
+      "scene_title_hint": "axis_a",
+      "point_origin": "plan_source",
+      "who": "主角",
+      "what": "三幕紧凑结构：S1日常底色（E1）→S2主动激活+代价（E2+E3）→S3林长熙出现+钩子（E4+E5）",
+      "why": "节奏最紧，信息密度高，适合平台读者快节奏阅读；三幕内完成所有事件",
+      "where": "城中村附近街道+余波现场+代价发作现场",
+      "when": "ch001首章",
+      "how": "E2/E3合并在一个连续动作序列中，代价在同一幕内紧接触发"
+    },
+    {
+      "point_id": 2,
+      "label": "axis_b（推荐）",
+      "scene_title_hint": "axis_b（推荐）",
+      "point_origin": "plan_source",
+      "who": "主角",
+      "what": "四幕标准结构：S1日常底色（E1）→S2主动激活（E2）→S3代价与暴露感（E3）→S4错位与钩子（E4+E5）",
+      "why": "E3代价发作能有足够篇幅落地；E3尾段暴露感独立呈现，悬念感更强；E4错位感在独立场景中呈现，情绪节拍更清晰",
+      "where": "城中村附近街道+余波现场+代价发作现场+林长熙出现的附近位置",
+      "when": "ch001首章",
+      "how": "按axis_b四幕结构展开，E3代价独立一幕，S3尾段处理'被人看见了吗'的暴露感"
+    },
+    {
+      "point_id": 3,
+      "label": "axis_c",
+      "scene_title_hint": "axis_c",
+      "point_origin": "plan_source",
+      "who": "主角",
+      "what": "四幕变体（对话锚点分幕）：S1开篇外部压力（E1）→S2余波+激活+目击者反应（E2+E3前段）→S3代价尾段（E3）→S4林长熙+钩子（E4+E5）",
+      "why": "S2目击者反应明确呈现，暴露风险因果铺垫更严密；对话锚点分幕法结构感更强",
+      "where": "城中村附近街道+余波现场+代价发作现场",
+      "when": "ch001首章",
+      "how": "以对话锚点分幕，S2将目击者反应明确呈现"
+    }
+  ],
+  "confirmation": {
+    "status": "confirmed",
+    "required_before_outline": true,
+    "confirmed_by": "chapter_room",
+    "confirmation_summary": "已先完成章节对齐卡确认，再生成正式 chapter_outline.json。",
+    "confirmed_points": [
+      "axis_a",
+      "axis_b（推荐）",
+      "axis_c"
+    ]
+  },
+  "planning_source_ref": "chapter_plan:ch001:2026-04-26T14:15:22+00:00",
+  "planning_trace": {
+    "primary_source": "chapter_file",
+    "fallback_used": false,
+    "fallback_fields": [],
+    "source_path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_plan_source.json",
+    "proposal_scope": "bundle",
+    "discussion_ref": "{'requirement_analyst': 'chapter-requirement-analyst:ch001', 'architect_pass': 'chapter-architect:ch001'}。"
+  }
+}

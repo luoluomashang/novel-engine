@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pending Confirmation Manifest",
+  "type": "object",
+  "required": ["stage", "pending_files", "generated_at"],
+  "properties": {
+    "stage": {"type": "string"},
+    "pending_files": {"type": "array"},
+    "generated_at": {"type": "string"}
+  },
+  "additionalProperties": true
+}

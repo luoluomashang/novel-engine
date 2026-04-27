@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "pathway_abyss",
+  "name": "深渊途径",
+  "lifecycle_status": "active",
+  "category": "power_system",
+  "summary": "凝视深渊即凝视规则的裂隙，在规则残缺处汲取力量，越混沌越强，代价是精神稳定性的缓慢侵蚀直至与深渊同化。",
+  "content_zh": "凝视深渊即凝视规则的裂隙，持有者在规则残缺处汲取力量，越混沌越强；代价是持有者自身的精神稳定性会随使用次数缓慢侵蚀，最终与深渊同化。",
+  "keys": [
+    "深渊途径",
+    "规则裂隙",
+    "混沌力量",
+    "精神侵蚀",
+    "深渊同化"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用，建议在吴黎首次遭遇高阶超凡对手时引入",
+    "notes": "深渊途径角色强烈的探知欲可作为推动情报线和势力博弈的动力；其精神侵蚀代价与主角的权能代价形成对照，但机制不同；'精准性'对立面的混沌人格特质与主角的随机歪招形成另一种反差"
+  },
+  "enabled": true,
+  "tags": [
+    "途径",
+    "深渊",
+    "混沌",
+    "精神侵蚀",
+    "规则系"
+  ],
+  "title": "深渊途径",
+  "entry_type": "pathway",
+  "content": "凝视深渊即凝视规则的裂隙，持有者在规则残缺处汲取力量，越混沌越强；代价是持有者自身的精神稳定性会随使用次数缓慢侵蚀，最终与深渊同化。",
+  "secondary_keys": [
+    "精神侵蚀",
+    "深渊同化"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "normal",
+  "activation_terms": [
+    "深渊途径",
+    "规则裂隙",
+    "混沌力量"
+  ],
+  "retrieval_weight": 0.7,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Planning Branch Proposal",
+  "type": "object",
+  "required": ["schema_version", "branch_id", "mode_id", "chapter_id", "status", "requires_user_confirm", "forbidden_changes", "output_contract"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "branch_id": {"type": "string"},
+    "mode_id": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "status": {"type": "string"},
+    "requires_user_confirm": {"type": "boolean"},
+    "can_change_end_goal": {"type": "boolean"},
+    "forbidden_changes": {"type": "array"},
+    "output_contract": {"type": "object"}
+  },
+  "additionalProperties": true
+}

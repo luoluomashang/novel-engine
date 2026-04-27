@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Contract Ref",
+  "type": "object",
+  "required": ["path"],
+  "properties": {
+    "path": {"type": "string"},
+    "schema": {"type": "string"}
+  },
+  "additionalProperties": true
+}

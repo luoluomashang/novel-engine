@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Worldbook Entries Manifest",
+  "allOf": [
+    {"$ref": "../common/schema_envelope.schema.json"},
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_type",
+        "active_entry_ids",
+        "inactive_entry_ids",
+        "archived_entry_ids",
+        "default_enabled_sets",
+        "updated_at"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "asset_type": {"type": "string"},
+        "active_entry_ids": {"type": "array"},
+        "inactive_entry_ids": {"type": "array"},
+        "archived_entry_ids": {"type": "array"},
+        "default_enabled_sets": {"type": "array"},
+        "updated_at": {"type": "string"}
+      },
+      "additionalProperties": true
+    }
+  ]
+}

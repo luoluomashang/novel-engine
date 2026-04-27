@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "stage_id": "rewrite_chunk",
+  "stage_name": "定向重写",
+  "status": "ready",
+  "summary": "章节审阅完成，总体 pass_with_warnings。5项警告（无阻塞）：2项脚本 spoiler 假阳性需改措辞、1项总结腔命中、1项林长熙擦线风险、1项比喻密度建议。建议 5-8 行定向微调后推进 full draft 或 finalize。",
+  "recommended_next": [
+    "rewrite-chunk"
+  ],
+  "pending_user_confirmation": false,
+  "confirmation_context": {},
+  "updated_at": "2026-04-26T16:15:00+00:00"
+}

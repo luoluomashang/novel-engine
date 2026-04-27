@@ -1,0 +1,465 @@
+{
+  "schema_version": "2.0.0",
+  "view_id": "world_view",
+  "layer": "effective",
+  "build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "consumer_ready": true,
+  "active_entry_ids": [
+    "cost_mechanism",
+    "divine_wedge",
+    "pathway_abyss",
+    "pathway_destruction",
+    "pathway_guardian",
+    "pathway_life",
+    "pathway_mystery",
+    "pathway_truth",
+    "qualified_ones",
+    "six_pathways_overview",
+    "the_veil"
+  ],
+  "entries": [
+    {
+      "entry_id": "cost_mechanism",
+      "lifecycle_status": "active",
+      "title": "代价机制",
+      "entry_type": "rule",
+      "visibility": "open",
+      "content": "神楔的代价机制遵循'层级递进·累积不重置'原则：每次使用时空权能都会产生精神混乱与身体损耗，代价等级与当次操作的时空干预幅度挂钩，且历次代价以叠加方式积累，不因休息或外部治疗完全归零——上一次操作留下的损耗始终作为基底存在。精神崩坏的表现形态随层级递进而演变：初阶为短暂失忆片段与持续偏头痛；中阶为幻觉发作与认知扭曲；高阶为人格短暂崩离，自我边界模糊；终阶为持续性意识侵蚀——神楔的位格逻辑会在持有者意识最脆弱的时刻尝试以自身运行逻辑替换持有者的自我认同，吴黎需要以极强的'我就是吴黎'主体意志对抗这一过程。身体损耗同步递进（初阶骨裂·中阶内脏积累性损伤·高阶器质临界），但神楔存在一个隐性机制：似乎从不让持有者在使用过程中直接死亡，总在生命体征临界时维持最低限度——这一机制的存在本身也是尚未解明的谜题，与神楔的选中逻辑可能存在关联。",
+      "keys": [
+        "代价机制",
+        "精神崩坏",
+        "身体损耗",
+        "层级递进",
+        "累积",
+        "意识侵蚀"
+      ],
+      "secondary_keys": [
+        "累积",
+        "意识侵蚀"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [
+        "divine_wedge"
+      ],
+      "enabled": true,
+      "activation_terms": [
+        "代价机制",
+        "精神崩坏",
+        "身体损耗"
+      ],
+      "related_characters": [
+        "wu_li"
+      ],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "gradual",
+        "reveal_at": "初阶代价（失忆·偏头痛）第1章起可展示；中阶代价（幻觉·人格崩离）100章后；高阶代价（器质损伤·意识侵蚀）400章后；'维生隐性机制'与'代价不归零的深层原因'700章后方可向读者层面暗示",
+        "notes": "代价机制是全书'爽感与张力同步递进'的核心驱动，每次权能爽发后必须有代价呈现，禁止连续三章以上无代价描写的纯爽段落；意识侵蚀与位格替换机制在前期仅可以吴黎的朦胧感知暗示，不得明确定性"
+      },
+      "retrieval_weight": 0.9,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "divine_wedge",
+      "lifecycle_status": "active",
+      "title": "神楔",
+      "entry_type": "item",
+      "visibility": "author_only_for_mystery_layer",
+      "content": "神楔是某位神明位格的核心残片，以异物形态嵌入持有者体内，独立于六大超凡途径体系之外，无法被任何现有的适格者分类框架收录或评估。它赋予持有者操控时间与空间的近神级能力，但权能由内置的\"层数锁\"管控——每次使用都可能触发下一层解锁，同时带来对应等级的精神崩坏与身体损耗，且代价累积不归零。神楔会在不规律的时机向持有者传递破碎的残片声音，内容杂乱，来源不明，是目前已知的唯一暗示它曾有前任持有者的线索。多方超凡势力的封存档案中均存在与神楔相关的被清除记录；神楔如何落到吴黎手中、选中机制依据何种条件运作，目前没有任何在场方知晓答案，包括吴黎本人。神楔独一无二，目前无任何超凡组织或适格者知晓其存在；其位格极高，即便是六大途径的顶尖适格者也无法通过常规手段感知或观测到神楔的存在。【谜题层·封锁至终局】神楔的转移并非偶然——前任持有者在某次拯救行动的最后时刻主动进行了定向传递，筛选条件刻意指向吴黎身上某种'凡人特质'；神楔的完整选中逻辑属于跨时间节点的意志传递，其谜底与全书终局主题直接绑定，严禁在700章前向读者层面明示。",
+      "keys": [
+        "神楔",
+        "位格碎片",
+        "时空权能",
+        "前任持有者",
+        "层数锁"
+      ],
+      "secondary_keys": [
+        "位格",
+        "时空权能",
+        "层数锁"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "神楔",
+        "位格碎片",
+        "时空权能"
+      ],
+      "related_characters": [
+        "wu_li"
+      ],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "gradual",
+        "reveal_at": "公开属性层第1章起可用；残片声音线索300章后可向读者展示；转移机制与选中逻辑300章中揭·700章终揭，终极谜底严禁提前明示",
+        "notes": "条目正文末段【谜题层·封锁至终局】为作者内部参考，不得以任何直接叙事形式透露给读者；叙事层仅可呈现已知属性（嵌入体内、时空权能、代价、残片声音）；外界对神楔的存在完全无感知，任何'察觉到神楔'的情节需在700章以后才能引入"
+      },
+      "retrieval_weight": 1.0,
+      "projection_targets": [
+        "story_view",
+        "world_view",
+        "character_view"
+      ]
+    },
+    {
+      "entry_id": "pathway_abyss",
+      "lifecycle_status": "active",
+      "title": "深渊途径",
+      "entry_type": "pathway",
+      "visibility": "open",
+      "content": "凝视深渊即凝视规则的裂隙，持有者在规则残缺处汲取力量，越混沌越强；代价是持有者自身的精神稳定性会随使用次数缓慢侵蚀，最终与深渊同化。",
+      "keys": [
+        "深渊途径",
+        "规则裂隙",
+        "混沌力量",
+        "精神侵蚀",
+        "深渊同化"
+      ],
+      "secondary_keys": [
+        "精神侵蚀",
+        "深渊同化"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "深渊途径",
+        "规则裂隙",
+        "混沌力量"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用，建议在吴黎首次遭遇高阶超凡对手时引入",
+        "notes": "深渊途径角色强烈的探知欲可作为推动情报线和势力博弈的动力；其精神侵蚀代价与主角的权能代价形成对照，但机制不同；'精准性'对立面的混沌人格特质与主角的随机歪招形成另一种反差"
+      },
+      "retrieval_weight": 0.7,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "pathway_destruction",
+      "lifecycle_status": "active",
+      "title": "毁灭途径",
+      "entry_type": "pathway",
+      "visibility": "open",
+      "content": "毁灭途径以绝对武力为核心规则逻辑，走此途者相信力量本身就是规则——足够强则可正面碾压一切既定边界，无需与规则谈判、解读或绕行。其能力形态以直接的物理强化与能量爆发为主，门槛低、上手快、成长曲线陡峭，是六大途径中适格者人数最多的一条，也是正面冲突频次最高、最容易引发次生伤害的方向，因此是超凡管控机构优先纳管的重点对象。毁灭途径高层的致命弱点不是更强的战力，而是根本不按规则出牌的体系外变量。",
+      "keys": [
+        "毁灭途径",
+        "绝对武力",
+        "正面强攻",
+        "力量规则"
+      ],
+      "secondary_keys": [
+        "正面强攻",
+        "力量规则"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "毁灭途径",
+        "绝对武力",
+        "正面强攻"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用，建议在首次正面冲突场景中自然引入",
+        "notes": "通过毁灭途径适格者的行事风格和对话透出规则逻辑，禁止单独说明段"
+      },
+      "retrieval_weight": 0.7,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "pathway_guardian",
+      "lifecycle_status": "active",
+      "title": "守护途径",
+      "entry_type": "pathway",
+      "visibility": "open",
+      "content": "守护是最古老的规则之一，持有者的防御与反击强度取决于守护对象的'重量'，守护的对象越重要，力量越大；失去守护对象则途径崩解。",
+      "keys": [
+        "守护途径",
+        "守护对象",
+        "防御反击",
+        "守护重量",
+        "途径崩解"
+      ],
+      "secondary_keys": [
+        "守护重量",
+        "途径崩解"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "守护途径",
+        "守护对象",
+        "防御反击"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用，建议在以守护途径适格者为对手或盟友的场景中引入",
+        "notes": "守护途径的'途径崩解'机制可设计为一个具体剧情节点，作为守护对象的戏剧性失去与强化节点；走此途角色主动寻找守护对象的逻辑可制造主动保护型冲突"
+      },
+      "retrieval_weight": 0.7,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "pathway_life",
+      "lifecycle_status": "active",
+      "title": "生命途径",
+      "entry_type": "pathway",
+      "visibility": "open",
+      "content": "生命力量缓慢积累，如根系蔓延渗入规则体系，后劲最强但启动最慢；持有者的伤口自愈速度和生命力远超常人，但每次催发大力量时会透支生命底数。",
+      "keys": [
+        "生命途径",
+        "生命积累",
+        "自愈",
+        "根系蔓延",
+        "生命底数"
+      ],
+      "secondary_keys": [
+        "根系蔓延",
+        "生命底数"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "生命途径",
+        "生命积累",
+        "自愈"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用，建议作为中期主要威胁方向在100章后逐步浮现",
+        "notes": "生命途径可设计为中期主线的压力来源方向；缓慢积累的特性适合作为隐藏线索在多章节内以细节形式埋伏；持有者的强大自愈力与主角的权能代价形成反差对照"
+      },
+      "retrieval_weight": 0.7,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "pathway_mystery",
+      "lifecycle_status": "active",
+      "title": "神秘途径",
+      "entry_type": "pathway",
+      "visibility": "open",
+      "content": "神秘途径的适格者能够感应超凡世界中人类理性无法触及的信息层——预言碎片、跨时间线残响、规则体系尚未成文的部分。其力量不来自技巧，而来自'接触未知'的深度；触及的未知越深，力量越强，但随之而来的是认知边界的侵蚀——持有者清醒与混沌之间的界限会逐渐模糊。适格者往往以'先知''异见者''解读者'等形象出现。",
+      "keys": [
+        "神秘途径",
+        "预言",
+        "未知感应",
+        "先知",
+        "认知侵蚀"
+      ],
+      "secondary_keys": [
+        "先知",
+        "认知侵蚀"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "神秘途径",
+        "预言",
+        "未知感应"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用，建议在情报线和追踪场景中首次引入",
+        "notes": "神秘途径适格者对不可知信息层具有感应能力，裴棠以此为掩护，实则是在追踪某个超出正常认知的神秘异常——神楔就是她感应到的那个异常的边缘残响（她感应到了某种异常，但完全无法确认来源，更不知道是神楔）；途径相关角色的行为动机由感应到的'未知'驱动，具体角色与线索绑定由作者决定"
+      },
+      "retrieval_weight": 0.7,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "pathway_truth",
+      "lifecycle_status": "active",
+      "title": "真理途径",
+      "entry_type": "pathway",
+      "visibility": "open",
+      "content": "以真理之名重写规则，持有者可颁布'裁决'强制约束超凡者乃至现实逻辑的运行，越接近真理核心，约束力越强；违逆真理途径持有者颁布的裁决，会受到现实层面的反噬。",
+      "keys": [
+        "真理途径",
+        "裁决",
+        "规则约束",
+        "真理核心",
+        "现实反噬"
+      ],
+      "secondary_keys": [
+        "真理核心",
+        "现实反噬"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "真理途径",
+        "裁决",
+        "规则约束"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用，建议在涉及势力谈判或超凡裁决场景中自然引入",
+        "notes": "真理途径的'裁决'机制可作为驱动冲突的工具，走此途角色在与体系外异数交涉时会产生结构性困境——若对手持有超越裁决约束范围的权能，从真理途径逻辑框架看是根本性的悖论"
+      },
+      "retrieval_weight": 0.7,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "qualified_ones",
+      "lifecycle_status": "active",
+      "title": "适格者",
+      "entry_type": "faction_concept",
+      "visibility": "open",
+      "content": "适格者是对六大超凡途径中至少一条拥有天然适应性的觉醒者——这种适应性在觉醒前以潜力形态存在，无法主动激活，通常由外部刺激或所属势力的主动筛查触发。觉醒后的适格者在法律层面受超凡管控机构登记监管，持有身份认证，享有普通市民不具备的部分特权，同时承担相应的义务与行为约束；六大途径的势力版图以此为基础向下延伸，形成各自的门派传承与晋升体系。普通市民对适格者的态度是混合体：羡慕与敬畏并存，保持距离，偶尔因超凡事件的次生伤害积累隐性怨气。吴黎对六大途径均无适格性，在官方体系中登记为普通市民，但实际权能已超越多数途径高层——这一身份与实力的双重错位是他所有麻烦的结构性根源。",
+      "keys": [
+        "适格者",
+        "觉醒者",
+        "超凡管控",
+        "途径适应性"
+      ],
+      "secondary_keys": [
+        "超凡管控",
+        "途径适应性"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "适格者",
+        "觉醒者",
+        "超凡管控"
+      ],
+      "related_characters": [
+        "wu_li"
+      ],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用",
+        "notes": "基础社会设定，可在校园日常场景中自然透出；吴黎的'非适格者'身份应在前50章内通过对比反差完成建立"
+      },
+      "retrieval_weight": 0.8,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "six_pathways_overview",
+      "lifecycle_status": "active",
+      "title": "六大超凡途径·总览",
+      "entry_type": "power_system",
+      "visibility": "open",
+      "content": "六大超凡途径是目前已知的全部适格者觉醒路径，涵盖毁灭、神秘、真理、深渊、守护、生命六条方向，每条途径对应一套独立的规则逻辑与能力体系，各自拥有势力版图与门派传承。六大途径的共同特征是'可预期性'：权能成长有迹可循，上限边界相对清晰，代价机制各异但均在可规划范围内——这套可预期性是超凡管控机构得以建立秩序并维持博弈稳定的底层基础。途径之间存在竞争与对立，各方围绕势力版图与传承资源持续博弈。",
+      "keys": [
+        "六大途径",
+        "超凡途径",
+        "规则体系",
+        "适格者觉醒"
+      ],
+      "secondary_keys": [
+        "规则体系",
+        "适格者觉醒"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "六大途径",
+        "超凡途径",
+        "规则体系"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用，建议前30章内完成六条途径名称的首次呈现",
+        "notes": "总览条目不在正文中独立展开，各途径细节靠单独条目和战斗对话自然透出；禁止以旁白说明段方式整段列举六条途径"
+      },
+      "retrieval_weight": 0.85,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    },
+    {
+      "entry_id": "the_veil",
+      "lifecycle_status": "active",
+      "title": "帷幕",
+      "entry_type": "world_structure",
+      "visibility": "open",
+      "content": "帷幕是现代都市与超凡世界之间的概念性分界线，而非物理屏障——普通市民知道适格者和超凡能力的存在，像对待职业运动员或自然灾害一样将其视为社会既成事实，习以为常但不主动介入。帷幕之下是真正的超凡版图：六大途径各自形成势力版图与传承体系，国家级、民间及跨国超凡管控机构持续博弈，运行着一套与普通法律并行但优先级更高的规则秩序。帷幕的核心功能是隔离'参与资格'——没有适格资质的人无从实质接触超凡事务，这也是吴黎以非适格者身份持有神楔后成为最大异常变量的根本结构原因。",
+      "keys": [
+        "帷幕",
+        "超凡世界",
+        "适格资质",
+        "双层世界"
+      ],
+      "secondary_keys": [
+        "超凡世界",
+        "适格资质"
+      ],
+      "binding_scope": "all_chapters",
+      "binding_targets": [],
+      "enabled": true,
+      "activation_terms": [
+        "帷幕",
+        "超凡世界",
+        "适格资质"
+      ],
+      "related_characters": [],
+      "related_threads": [],
+      "reveal_policy": {
+        "mode": "open",
+        "reveal_at": "第1章起可用",
+        "notes": "世界观基础设定，全书公开可用；叙事层应通过角色对话和日常场景自然透出，禁止超过3行的纯说明段"
+      },
+      "retrieval_weight": 0.9,
+      "projection_targets": [
+        "story_view",
+        "world_view"
+      ]
+    }
+  ],
+  "summary_zh": "当前共有 11 条 active 世界条目进入 published view。",
+  "base_build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "applied_fact_ids": [],
+  "rejected_fact_ids": [],
+  "conflicted_fact_ids": [],
+  "runtime_conflicts": []
+}

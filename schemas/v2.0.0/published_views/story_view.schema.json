@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Story View",
+  "type": "object",
+  "required": ["schema_version", "view_id", "layer", "build_id", "generated_at", "story_core"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "view_id": {"type": "string"},
+    "layer": {"type": "string"},
+    "build_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "story_core": {"type": "object"}
+  },
+  "additionalProperties": true
+}

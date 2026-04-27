@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "asset_bundle_id": "authoring-setup:mynovel",
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "producer_stage": "authoring_setup",
+  "source_files": [
+    "source_assets/story_setup/story_setup_brief.json",
+    "source_assets/story_setup/story_core_asset.json"
+  ],
+  "content_hashes": {
+    "source_assets/authoring_setup/project_playbook_asset.json": "88a87a420f3861577694d5bce917b5f39a9973d4809173c5ccb50d39a17b50af",
+    "source_assets/authoring_setup/input_interpretation_policy.json": "35f7f2a2c936b99602201ff16935aab5408d2484ef8b426b2bad175dc6a67fc8",
+    "source_assets/authoring_setup/output_sidecar_contract.json": "897a16e5021c527deea703ffcb105c8b59a8e24f63c830a30527651d02710dfa",
+    "source_assets/authoring_setup/failure_mode_policy.json": "67e46d0d0b1af394c08bb914e189e2716d50d0183fdbec3edb85be724d75a7c6",
+    "source_assets/authoring_setup/planning_branch_registry.json": "76c3e4d94dfb674f98e9cb3fbaccd1ddfd519fadeadb041141763ed4691dcf57"
+  },
+  "depends_on": [
+    "source_assets/story_setup/story_setup_brief.json",
+    "source_assets/story_setup/story_core_asset.json"
+  ],
+  "status": "ready",
+  "projection_targets": [
+    "authoring_view"
+  ],
+  "published_view_targets": [
+    "authoring_view"
+  ],
+  "consumer_contracts": {
+    "chapter_room": [
+      "published/effective_views/authoring_view.json"
+    ],
+    "scene_room": [
+      "published/effective_views/authoring_view.json"
+    ],
+    "compile_context": [
+      "published/effective_views/authoring_view.json"
+    ],
+    "export_prompt_pack": [
+      "published/effective_views/authoring_view.json"
+    ],
+    "review_chapter": [
+      "published/effective_views/authoring_view.json"
+    ]
+  },
+  "compile_hints": {
+    "compiler": "scripts/bridge/authoring_setup_compiler.py",
+    "rebuild": "scripts/bridge/rebuild_published_views.py",
+    "consumer_boundary": "published/effective_views/authoring_view.json",
+    "source_asset_layout": [
+      "project_playbook_asset.json",
+      "input_interpretation_policy.json",
+      "output_sidecar_contract.json",
+      "failure_mode_policy.json",
+      "planning_branch_registry.json"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "six_pathways_overview",
+  "name": "六大超凡途径·总览",
+  "lifecycle_status": "active",
+  "category": "power_system",
+  "summary": "目前已知的全部适格者觉醒路径，每条对应独立规则逻辑，共同构成超凡秩序的合法框架。",
+  "content_zh": "六大超凡途径是目前已知的全部适格者觉醒路径，涵盖毁灭、神秘、真理、深渊、守护、生命六条方向，每条途径对应一套独立的规则逻辑与能力体系，各自拥有势力版图与门派传承。六大途径的共同特征是'可预期性'：权能成长有迹可循，上限边界相对清晰，代价机制各异但均在可规划范围内——这套可预期性是超凡管控机构得以建立秩序并维持博弈稳定的底层基础。途径之间存在竞争与对立，各方围绕势力版图与传承资源持续博弈。",
+  "keys": [
+    "六大途径",
+    "超凡途径",
+    "规则体系",
+    "适格者觉醒"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用，建议前30章内完成六条途径名称的首次呈现",
+    "notes": "总览条目不在正文中独立展开，各途径细节靠单独条目和战斗对话自然透出；禁止以旁白说明段方式整段列举六条途径"
+  },
+  "enabled": true,
+  "tags": [
+    "力量体系",
+    "世界规则",
+    "六大途径",
+    "总览"
+  ],
+  "title": "六大超凡途径·总览",
+  "entry_type": "power_system",
+  "content": "六大超凡途径是目前已知的全部适格者觉醒路径，涵盖毁灭、神秘、真理、深渊、守护、生命六条方向，每条途径对应一套独立的规则逻辑与能力体系，各自拥有势力版图与门派传承。六大途径的共同特征是'可预期性'：权能成长有迹可循，上限边界相对清晰，代价机制各异但均在可规划范围内——这套可预期性是超凡管控机构得以建立秩序并维持博弈稳定的底层基础。途径之间存在竞争与对立，各方围绕势力版图与传承资源持续博弈。",
+  "secondary_keys": [
+    "规则体系",
+    "适格者觉醒"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "high",
+  "activation_terms": [
+    "六大途径",
+    "超凡途径",
+    "规则体系"
+  ],
+  "retrieval_weight": 0.85,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

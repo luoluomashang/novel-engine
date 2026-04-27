@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Story Thread Pack",
+  "type": "object",
+  "required": ["threads", "open_hooks", "foreshadows", "progression_baseline", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "threads": {"type": "array"},
+    "open_hooks": {"type": "array"},
+    "foreshadows": {"type": "array"},
+    "progression_baseline": {"type": "object"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

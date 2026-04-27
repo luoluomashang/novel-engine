@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scene Beats",
+  "type": "object",
+  "required": [
+    "chapter_id",
+    "beats",
+    "coverage_validation",
+    "draft_consumption_map",
+    "story_promise_inputs",
+    "summary"
+  ],
+  "properties": {
+    "chapter_id": {"type": "string"},
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "beat_id",
+          "beat_type",
+          "beat_goal",
+          "beat_conflict",
+          "visible_action",
+          "relationship_shift",
+          "information_drop",
+          "emotion_curve",
+          "micro_hook",
+          "exit_state",
+          "writer_view"
+        ],
+        "properties": {
+          "beat_id": {"type": "integer"},
+          "beat_type": {"type": "string"},
+          "beat_goal": {"type": "string"},
+          "beat_conflict": {"type": "string"},
+          "visible_action": {"type": "string"},
+          "relationship_shift": {"type": "string"},
+          "information_drop": {"type": "string"},
+          "emotion_curve": {"type": "object"},
+          "micro_hook": {"type": "string"},
+          "exit_state": {"type": "string"},
+          "writer_view": {"type": "object"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "coverage_validation": {
+      "type": "object",
+      "required": ["passed", "issues", "net_progress_beats"],
+      "properties": {
+        "passed": {"type": "boolean"},
+        "issues": {"type": "array"},
+        "net_progress_beats": {"type": "integer"}
+      },
+      "additionalProperties": true
+    },
+    "draft_consumption_map": {"type": "array"},
+    "story_promise_inputs": {"type": "object"},
+    "summary": {"type": "string"}
+  },
+  "additionalProperties": true
+}

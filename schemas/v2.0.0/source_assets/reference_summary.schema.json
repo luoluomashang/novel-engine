@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reference Summary",
+  "type": "object",
+  "required": ["schema_version", "reference_count", "generated_at", "references", "structured_field_coverage", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "reference_count": {"type": "integer"},
+    "generated_at": {"type": "string"},
+    "references": {"type": "array"},
+    "structured_field_coverage": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "pathway_destruction",
+  "name": "毁灭途径",
+  "lifecycle_status": "active",
+  "category": "power_system",
+  "summary": "以绝对武力碾压规则边界，信奉'够强就够了'，适格者人数最多，是超凡管控机构的首要纳管对象。",
+  "content_zh": "毁灭途径以绝对武力为核心规则逻辑，走此途者相信力量本身就是规则——足够强则可正面碾压一切既定边界，无需与规则谈判、解读或绕行。其能力形态以直接的物理强化与能量爆发为主，门槛低、上手快、成长曲线陡峭，是六大途径中适格者人数最多的一条，也是正面冲突频次最高、最容易引发次生伤害的方向，因此是超凡管控机构优先纳管的重点对象。毁灭途径高层的致命弱点不是更强的战力，而是根本不按规则出牌的体系外变量。",
+  "keys": [
+    "毁灭途径",
+    "绝对武力",
+    "正面强攻",
+    "力量规则"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用，建议在首次正面冲突场景中自然引入",
+    "notes": "通过毁灭途径适格者的行事风格和对话透出规则逻辑，禁止单独说明段"
+  },
+  "enabled": true,
+  "tags": [
+    "途径",
+    "武力",
+    "正面冲突",
+    "规则系"
+  ],
+  "title": "毁灭途径",
+  "entry_type": "pathway",
+  "content": "毁灭途径以绝对武力为核心规则逻辑，走此途者相信力量本身就是规则——足够强则可正面碾压一切既定边界，无需与规则谈判、解读或绕行。其能力形态以直接的物理强化与能量爆发为主，门槛低、上手快、成长曲线陡峭，是六大途径中适格者人数最多的一条，也是正面冲突频次最高、最容易引发次生伤害的方向，因此是超凡管控机构优先纳管的重点对象。毁灭途径高层的致命弱点不是更强的战力，而是根本不按规则出牌的体系外变量。",
+  "secondary_keys": [
+    "正面强攻",
+    "力量规则"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "normal",
+  "activation_terms": [
+    "毁灭途径",
+    "绝对武力",
+    "正面强攻"
+  ],
+  "retrieval_weight": 0.7,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

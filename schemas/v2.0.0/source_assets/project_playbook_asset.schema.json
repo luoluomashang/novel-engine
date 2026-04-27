@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Playbook Asset",
+  "type": "object",
+  "required": ["schema_version", "project_id", "platform_target", "target_reader_profile", "genre_stack", "core_payoff_loop", "protagonist_bias_policy", "pov_default", "tone_baseline", "dialogue_density_target", "must_have", "must_avoid", "pruning_rules", "branch_mode_preferences", "spoiler_boundary", "consumer_routes", "source_discussion_ref"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "project_id": {"type": "string"},
+    "platform_target": {"type": "string"},
+    "target_reader_profile": {"type": "object"},
+    "genre_stack": {"type": "array"},
+    "core_payoff_loop": {"type": "array"},
+    "protagonist_bias_policy": {"type": "object"},
+    "pov_default": {"type": "string"},
+    "tone_baseline": {"type": "array"},
+    "dialogue_density_target": {"type": "string"},
+    "must_have": {"type": "array"},
+    "must_avoid": {"type": "array"},
+    "pruning_rules": {"type": "array"},
+    "branch_mode_preferences": {"type": "object"},
+    "spoiler_boundary": {"type": "object"},
+    "consumer_routes": {"type": "object"},
+    "source_discussion_ref": {"type": "object"}
+  },
+  "additionalProperties": true
+}

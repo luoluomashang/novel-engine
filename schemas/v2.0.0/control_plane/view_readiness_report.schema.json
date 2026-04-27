@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "View Readiness Report",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "overall_status", "base_views", "effective_views", "compiled_packs"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "overall_status": {"type": "string"},
+    "base_views": {"type": "object"},
+    "effective_views": {"type": "object"},
+    "compiled_packs": {"type": "object"},
+    "ready": {"type": "boolean"},
+    "required_views": {"type": "array"},
+    "missing_views": {"type": "array"},
+    "consumer_routes": {"type": "object"}
+  },
+  "additionalProperties": true
+}

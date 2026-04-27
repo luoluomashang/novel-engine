@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Story Setup Brief",
+  "allOf": [
+    {"$ref": "../common/schema_envelope.schema.json"},
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "project_id",
+        "title_candidates",
+        "genre",
+        "target_platform",
+        "core_hook",
+        "main_drive",
+        "target_reader_fantasy",
+        "must_have_elements",
+        "must_avoid_elements",
+        "tone_preferences",
+        "world_complexity_target",
+        "character_complexity_target",
+        "spoiler_boundaries",
+        "discussion_summary",
+        "user_confirmed_constraints"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "project_id": {"type": "string"},
+        "title_candidates": {"type": "array"},
+        "genre": {"type": "string"},
+        "target_platform": {"type": "string"},
+        "core_hook": {"type": "string"},
+        "main_drive": {"type": "string"},
+        "target_reader_fantasy": {"type": "string"},
+        "must_have_elements": {"type": "array"},
+        "must_avoid_elements": {"type": "array"},
+        "tone_preferences": {"type": "array"},
+        "world_complexity_target": {"type": "string"},
+        "character_complexity_target": {"type": "string"},
+        "spoiler_boundaries": {"type": "object"},
+        "discussion_summary": {"type": "string"},
+        "user_confirmed_constraints": {"type": "array"}
+      },
+      "additionalProperties": true
+    }
+  ]
+}

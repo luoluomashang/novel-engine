@@ -1,0 +1,11 @@
+{
+  "schema_version": "2.0.0",
+  "base_build_id": "view-build:2026-04-26T13:59:11+00:00",
+  "applied_fact_ids": [],
+  "rejected_fact_ids": [],
+  "conflicted_fact_ids": [],
+  "conflicts": [],
+  "conflict_count": 0,
+  "generated_at": "2026-04-26T13:59:11+00:00",
+  "consumer_ready": true
+}

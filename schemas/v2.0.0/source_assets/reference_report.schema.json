@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reference Report",
+  "type": "object",
+  "required": ["reference_name", "opening_patterns", "conflict_escalation_patterns", "reveal_rhythm", "dialogue_density", "paragraph_pressure_modes", "ending_hook_patterns", "narrative_distance", "exposition_ratio", "action_psychology_ratio", "cleaning_report"],
+  "properties": {
+    "reference_name": {"type": "string"},
+    "opening_patterns": {"type": "array"},
+    "conflict_escalation_patterns": {"type": "array"},
+    "reveal_rhythm": {"type": "object"},
+    "dialogue_density": {"type": "object"},
+    "paragraph_pressure_modes": {"type": "array"},
+    "ending_hook_patterns": {"type": "array"},
+    "narrative_distance": {"type": "object"},
+    "exposition_ratio": {"type": "object"},
+    "action_psychology_ratio": {"type": "object"},
+    "cleaning_report": {"type": "object"}
+  },
+  "additionalProperties": true
+}

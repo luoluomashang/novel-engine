@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Freshness Report",
+  "allOf": [
+    {"$ref": "../common/schema_envelope.schema.json"},
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "generated_at",
+        "overall_status",
+        "blocking_items",
+        "base_views",
+        "effective_views",
+        "compiled_packs"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "generated_at": {"type": "string"},
+        "overall_status": {"type": "string"},
+        "blocking_items": {"type": "array"},
+        "base_views": {"type": "object"},
+        "effective_views": {"type": "object"},
+        "compiled_packs": {"type": "object"},
+        "summary_zh": {"type": "string"}
+      },
+      "additionalProperties": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "pathway_truth",
+  "name": "真理途径",
+  "lifecycle_status": "active",
+  "category": "power_system",
+  "summary": "以真理之名重写规则，持有者可颁布'裁决'强制约束超凡者乃至现实逻辑，越接近真理核心，约束力越强。",
+  "content_zh": "以真理之名重写规则，持有者可颁布'裁决'强制约束超凡者乃至现实逻辑的运行，越接近真理核心，约束力越强；违逆真理途径持有者颁布的裁决，会受到现实层面的反噬。",
+  "keys": [
+    "真理途径",
+    "裁决",
+    "规则约束",
+    "真理核心",
+    "现实反噬"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用，建议在涉及势力谈判或超凡裁决场景中自然引入",
+    "notes": "真理途径的'裁决'机制可作为驱动冲突的工具，走此途角色在与体系外异数交涉时会产生结构性困境——若对手持有超越裁决约束范围的权能，从真理途径逻辑框架看是根本性的悖论"
+  },
+  "enabled": true,
+  "tags": [
+    "途径",
+    "真理",
+    "裁决",
+    "规则约束",
+    "规则系"
+  ],
+  "title": "真理途径",
+  "entry_type": "pathway",
+  "content": "以真理之名重写规则，持有者可颁布'裁决'强制约束超凡者乃至现实逻辑的运行，越接近真理核心，约束力越强；违逆真理途径持有者颁布的裁决，会受到现实层面的反噬。",
+  "secondary_keys": [
+    "真理核心",
+    "现实反噬"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "normal",
+  "activation_terms": [
+    "真理途径",
+    "裁决",
+    "规则约束"
+  ],
+  "retrieval_weight": 0.7,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

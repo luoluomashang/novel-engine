@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DNA Manifest",
+  "type": "object",
+  "required": ["schema_version", "asset_bundle_id", "generated_at", "producer_stage", "source_files", "content_hashes", "depends_on", "status"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "asset_bundle_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "producer_stage": {"type": "string"},
+    "source_files": {"type": "array"},
+    "content_hashes": {"type": "object"},
+    "depends_on": {"type": "array"},
+    "status": {"type": "string"}
+  },
+  "additionalProperties": true
+}

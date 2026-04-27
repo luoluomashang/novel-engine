@@ -1,0 +1,12 @@
+{
+  "chapter_id": "ch001",
+  "passed": false,
+  "issue_count": 1,
+  "issues": [
+    {
+      "type": "summary_tone",
+      "message": "检测到总结腔短语：这意味着。"
+    }
+  ],
+  "summary": "AI 风格检查发现 1 项风险。"
+}

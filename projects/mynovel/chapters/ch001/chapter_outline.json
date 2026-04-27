@@ -1,0 +1,80 @@
+{
+  "chapter_id": "ch001",
+  "stage_name": "章节规划",
+  "outline": [
+    {
+      "scene_id": 1,
+      "title": "axis_a",
+      "goal": "三幕紧凑结构：S1日常底色（E1）→S2主动激活+代价（E2+E3）→S3林长熙出现+钩子（E4+E5）。",
+      "conflict": "节奏最紧，信息密度高，适合平台读者快节奏阅读；三幕内完成所有事件，E2/E3合并在一个连续动作序列中，代价在同一幕内紧接触发。",
+      "turn": "眼前这一拍刚落下，三幕紧凑结构：S1日常底色（E1）→S2主动激活+代价（E2+E3）→S3林长熙出现+钩子（E4+E5）就已经不再只是猜测，真正压过来的已经是axis_b（推荐）。",
+      "exit_hook": "眼前这一拍刚压下去，axis_b（推荐）就已经顺着裂口追了上来。",
+      "where": "城中村附近街道+余波现场+代价发作现场",
+      "when": "ch001首章",
+      "how": "E2/E3合并在一个连续动作序列中，代价在同一幕内紧接触发",
+      "source_point_label": "axis_a",
+      "point_origin": "plan_source"
+    },
+    {
+      "scene_id": 2,
+      "title": "axis_b（推荐）",
+      "goal": "四幕标准结构：S1日常底色（E1）→S2主动激活（E2）→S3代价与暴露感（E3）→S4错位与钩子（E4+E5）。",
+      "conflict": "E3代价发作能有足够篇幅落地；E3尾段暴露感独立呈现，悬念感更强；E4错位感在独立场景中呈现，情绪节拍更清晰，按axis_b四幕结构展开，E3代价独立一幕，S3尾段处理'被人看见了吗'的暴露感。",
+      "turn": "眼前这一拍刚落下，四幕标准结构：S1日常底色（E1）→S2主动激活（E2）→S3代价与暴露感（E3）→S4错位与钩子（E4+E5）就已经不再只是猜测，真正压过来的已经是axis_c。",
+      "exit_hook": "眼前这一拍刚压下去，axis_c就已经顺着裂口追了上来。",
+      "where": "城中村附近街道+余波现场+代价发作现场+林长熙出现的附近位置",
+      "when": "ch001首章",
+      "how": "按axis_b四幕结构展开，E3代价独立一幕，S3尾段处理'被人看见了吗'的暴露感",
+      "source_point_label": "axis_b（推荐）",
+      "point_origin": "plan_source"
+    },
+    {
+      "scene_id": 3,
+      "title": "axis_c",
+      "goal": "四幕变体（对话锚点分幕）：S1开篇外部压力（E1）→S2余波+激活+目击者反应（E2+E3前段）→S3代价尾段（E3）→S4林长熙+钩子（E4+E5）。",
+      "conflict": "S2目击者反应明确呈现，暴露风险因果铺垫更严密；对话锚点分幕法结构感更强，以对话锚点分幕，S2将目击者反应明确呈现。",
+      "turn": "眼前这一拍刚落下，四幕变体（对话锚点分幕）：S1开篇外部压力（E1）→S2余波+激活+目击者反应（E2+E3前段）→S3代价尾段（E3）→S4林长熙+钩子（E4+E5）就已经不再只是猜测。",
+      "exit_hook": "异常既然已经坐实，主角还能不能在追索贴脸前把自己藏住？",
+      "where": "城中村附近街道+余波现场+代价发作现场",
+      "when": "ch001首章",
+      "how": "以对话锚点分幕，S2将目击者反应明确呈现",
+      "source_point_label": "axis_c",
+      "point_origin": "plan_source"
+    }
+  ],
+  "contract_validation": {
+    "passed": true,
+    "chapter_and_arc_task_parallel": true,
+    "outline_complete": true,
+    "issues": []
+  },
+  "summary": "本章承接“当前暂无已定稿历史章节。”，当前核心任务是 继续把当前危机往前推进。。",
+  "arc_reference": "第一卷-异常逼近",
+  "payoff_windows": [
+    {
+      "thread_id": "thread_external_pressure",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_harem_arc",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_core_mystery",
+      "window": "ch005-ch010"
+    },
+    {
+      "thread_id": "thread_prior_mystery",
+      "window": "ch005-ch010"
+    }
+  ],
+  "planning_source_ref": "chapter_plan:ch001:2026-04-26T14:15:22+00:00",
+  "planning_trace": {
+    "primary_source": "chapter_file",
+    "fallback_used": false,
+    "fallback_fields": [],
+    "source_path": "E:\\opencodeProject\\new-novel\\novel-engine\\projects\\mynovel\\chapters\\ch001\\chapter_plan_source.json",
+    "proposal_scope": "bundle",
+    "discussion_ref": "{'requirement_analyst': 'chapter-requirement-analyst:ch001', 'architect_pass': 'chapter-architect:ch001'}。"
+  }
+}

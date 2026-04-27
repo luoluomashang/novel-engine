@@ -1,0 +1,51 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "world_public_city_order",
+  "lifecycle_status": "inactive",
+  "title": "城市表面秩序",
+  "entry_type": "world_fact",
+  "visibility": "public",
+  "content": "城市表面秩序仍在运转，但地下力量正在暗中争夺异常线索与资源。",
+  "keys": [
+    "城市",
+    "异常线索",
+    "地下势力"
+  ],
+  "secondary_keys": [
+    "秩序",
+    "黑市"
+  ],
+  "binding_scope": "global",
+  "binding_targets": [
+    "scene_room",
+    "retrieve_assets"
+  ],
+  "insertion_phase": "scene_planning",
+  "priority": "high",
+  "enabled": true,
+  "activation_terms": [
+    "城市",
+    "异常线索",
+    "地下势力"
+  ],
+  "related_characters": [
+    "char_protagonist",
+    "char_enemy"
+  ],
+  "related_threads": [
+    "thread_core_mystery",
+    "thread_external_pressure"
+  ],
+  "reveal_policy": {
+    "level": 1,
+    "mode": "可直接暴露"
+  },
+  "retrieval_weight": 1.0,
+  "projection_targets": [
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "world_rules"
+  }
+}

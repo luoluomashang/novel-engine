@@ -1,0 +1,22 @@
+{
+  "schema_version": "2.0.0",
+  "project_id": "mynovel",
+  "current_stage_id": "rewrite_chunk",
+  "current_stage_name": "定向重写",
+  "completed_stages": [
+    "project_init",
+    "reference_analysis",
+    "story_setup",
+    "authoring_setup",
+    "chapter_planning",
+    "scene_planning",
+    "context_compile",
+    "trial_draft",
+    "chapter_review"
+  ],
+  "pending_user_confirmation": false,
+  "confirmation_context": {},
+  "chapter_count": 0,
+  "last_completed_chapter": null,
+  "updated_at": "2026-04-26T16:15:00+00:00"
+}

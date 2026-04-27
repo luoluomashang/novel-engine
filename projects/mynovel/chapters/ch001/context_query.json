@@ -1,0 +1,32 @@
+{
+  "chapter_id": "ch001",
+  "character_ids": [
+    "wu_li",
+    "lin_chang_xi"
+  ],
+  "thread_ids": [
+    "thread_core_mystery",
+    "thread_external_pressure"
+  ],
+  "keyword_queries": [
+    "开篇立钩/立规则/立关系/给反压。",
+    "大一穷学生意外持有神明'芯片'，时空权能爽到飞却随时精神崩碎——没人知道为什么偏偏选中他，包括他自己。",
+    "本章只回答‘异常不是错觉’，不回答‘异常从何而来’。",
+    "试探",
+    "追索",
+    "陌生试探",
+    "本章必须让主角感到‘再暴露一次就会被更高层盯上’。"
+  ],
+  "planning_source_ref": "scene_plan:ch001:2026-04-26T14:45:00+00:00",
+  "planning_trace": {
+    "primary_source": "explicit",
+    "fallback_used": true,
+    "proposal_scope": "bundle",
+    "revision_mode": "bundle",
+    "fallback_fields": [
+      "world_focus"
+    ],
+    "source_path": "projects\\mynovel\\chapters\\ch001\\scene_plan_source.json",
+    "discussion_ref": "{'scene_architect_pass': 'scene-architect:ch001:axis_b:2026-04-26', 'beat_designer_pass': 'beat-designer:ch001:axis_b:v1:2026-04-26'}"
+  }
+}

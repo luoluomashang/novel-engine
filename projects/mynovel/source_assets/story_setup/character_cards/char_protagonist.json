@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0.0",
+  "character_id": "char_protagonist",
+  "lifecycle_status": "active",
+  "name": "待定主角",
+  "role": "主角",
+  "public_profile": {
+    "goal": "先活下来，再弄清异常为何会主动找上自己。",
+    "state": "被动求生",
+    "surface_identity": "表面上仍是普通人。"
+  },
+  "hidden_profile": {
+    "truth": "主角并非偶然卷入异常，而是被某种异常力量主动锁定。",
+    "pressure": "一旦身份坐实，就会成为更高层追索目标。"
+  },
+  "personality_core": [
+    "谨慎",
+    "被逼急后会硬顶",
+    "对异常高度敏感"
+  ],
+  "voice_profile": {
+    "speech_style": "短句、压着情绪说话，危险逼近时会突然变硬。",
+    "emotion_register": "克制中的持续紧绷。"
+  },
+  "behavior_rules": [
+    "没有把握时不主动暴露自己知道异常。",
+    "先确认风险，再决定是否出手。"
+  ],
+  "motivation_stack": [
+    "活下去",
+    "查清异常来源",
+    "保护被自己牵连的人"
+  ],
+  "fear_trigger": "身份暴露后连累家人和无辜者。",
+  "desire_trigger": "从被动求生转向掌握异常规则。",
+  "relationship_edges": [
+    {
+      "target_id": "char_female_lead",
+      "public_state": "陌生试探",
+      "hidden_state": "共同卷入旧案后会短暂联手"
+    },
+    {
+      "target_id": "char_enemy",
+      "public_state": "敌意锁定",
+      "hidden_state": "被异常物标记后成为清除目标"
+    }
+  ],
+  "dialogue_samples": [
+    "你先告诉我，为什么异常偏偏只对我有反应？",
+    "我不是想逞强，我只是已经没退路了。"
+  ],
+  "knowledge_boundary": {
+    "knows": [
+      "异常会主动发出信号",
+      "异常一旦暴露会引来追索"
+    ],
+    "cannot_know": [
+      "异常与自己真正关联的来源"
+    ]
+  },
+  "world_bindings": [
+    "world_public_city_order",
+    "world_hidden_protagonist_link"
+  ],
+  "thread_bindings": [
+    {
+      "thread_id": "thread_core_mystery",
+      "role": "core"
+    },
+    {
+      "thread_id": "thread_prior_mystery",
+      "role": "witness"
+    }
+  ],
+  "spoiler_policy": {
+    "public_reveal_level": 1,
+    "hidden_reveal_level": 4
+  },
+  "projection_targets": [
+    "character_view",
+    "relationship_view",
+    "thread_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "core_cast"
+  }
+}

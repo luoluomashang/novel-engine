@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Runtime Fact Manifest",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "covered_chapters", "fact_event_count", "status"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "covered_chapters": {"type": "array"},
+    "fact_event_count": {"type": "integer"},
+    "status": {"type": "string"},
+    "chapter_ids": {"type": "array"},
+    "runtime_fact_files": {"type": "array"},
+    "apply_report_files": {"type": "array"}
+  },
+  "additionalProperties": true
+}

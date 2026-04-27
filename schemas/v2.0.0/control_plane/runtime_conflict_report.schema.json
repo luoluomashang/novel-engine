@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Runtime Conflict Report",
+  "allOf": [
+    {"$ref": "../common/schema_envelope.schema.json"},
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "generated_at",
+        "chapter_id",
+        "status",
+        "conflicted_fact_ids",
+        "conflicts"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "generated_at": {"type": "string"},
+        "chapter_id": {"type": "string"},
+        "status": {"type": "string"},
+        "conflicted_fact_ids": {"type": "array"},
+        "conflicts": {"type": "array"},
+        "summary_zh": {"type": "string"}
+      },
+      "additionalProperties": true
+    }
+  ]
+}

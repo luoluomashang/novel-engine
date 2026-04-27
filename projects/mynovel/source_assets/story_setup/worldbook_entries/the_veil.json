@@ -1,0 +1,55 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "the_veil",
+  "name": "帷幕",
+  "lifecycle_status": "active",
+  "category": "world_structure",
+  "summary": "现代都市与超凡世界之间的概念性分界，隔离的是'参与资格'而非信息本身。",
+  "content_zh": "帷幕是现代都市与超凡世界之间的概念性分界线，而非物理屏障——普通市民知道适格者和超凡能力的存在，像对待职业运动员或自然灾害一样将其视为社会既成事实，习以为常但不主动介入。帷幕之下是真正的超凡版图：六大途径各自形成势力版图与传承体系，国家级、民间及跨国超凡管控机构持续博弈，运行着一套与普通法律并行但优先级更高的规则秩序。帷幕的核心功能是隔离'参与资格'——没有适格资质的人无从实质接触超凡事务，这也是吴黎以非适格者身份持有神楔后成为最大异常变量的根本结构原因。",
+  "keys": [
+    "帷幕",
+    "超凡世界",
+    "适格资质",
+    "双层世界"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用",
+    "notes": "世界观基础设定，全书公开可用；叙事层应通过角色对话和日常场景自然透出，禁止超过3行的纯说明段"
+  },
+  "enabled": true,
+  "tags": [
+    "世界结构",
+    "超凡公开",
+    "双层世界",
+    "基础设定"
+  ],
+  "title": "帷幕",
+  "entry_type": "world_structure",
+  "content": "帷幕是现代都市与超凡世界之间的概念性分界线，而非物理屏障——普通市民知道适格者和超凡能力的存在，像对待职业运动员或自然灾害一样将其视为社会既成事实，习以为常但不主动介入。帷幕之下是真正的超凡版图：六大途径各自形成势力版图与传承体系，国家级、民间及跨国超凡管控机构持续博弈，运行着一套与普通法律并行但优先级更高的规则秩序。帷幕的核心功能是隔离'参与资格'——没有适格资质的人无从实质接触超凡事务，这也是吴黎以非适格者身份持有神楔后成为最大异常变量的根本结构原因。",
+  "secondary_keys": [
+    "超凡世界",
+    "适格资质"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "high",
+  "activation_terms": [
+    "帷幕",
+    "超凡世界",
+    "适格资质"
+  ],
+  "retrieval_weight": 0.9,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

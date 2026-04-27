@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output Sidecar Contract",
+  "type": "object",
+  "required": ["schema_version", "summary_policy", "state_delta_policy", "option_policy", "display_block_policy", "trigger_rules", "meta_leak_forbidden", "writer_visible_only_blocks", "chapter_end_policy", "projection_targets", "source_discussion_ref"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "summary_policy": {"type": "object"},
+    "state_delta_policy": {"type": "object"},
+    "option_policy": {"type": "object"},
+    "display_block_policy": {"type": "object"},
+    "trigger_rules": {"type": "array"},
+    "meta_leak_forbidden": {"type": "array"},
+    "writer_visible_only_blocks": {"type": "array"},
+    "chapter_end_policy": {"type": "object"},
+    "projection_targets": {"type": "array"},
+    "source_discussion_ref": {"type": "object"}
+  },
+  "additionalProperties": true
+}

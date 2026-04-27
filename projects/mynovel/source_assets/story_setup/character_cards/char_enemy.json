@@ -1,0 +1,83 @@
+{
+  "schema_version": "2.0.0",
+  "character_id": "char_enemy",
+  "lifecycle_status": "active",
+  "name": "待定压迫源",
+  "role": "阶段压迫源",
+  "public_profile": {
+    "goal": "回收异常线索并抹掉见过它的人。",
+    "state": "主动追索",
+    "surface_identity": "比主角先熟悉异常规则的猎手。"
+  },
+  "hidden_profile": {
+    "truth": "压迫源背后势力需要确认主角与异常的真实关联。",
+    "pressure": "他不能空手回去，也不能让主角过早死掉。"
+  },
+  "personality_core": [
+    "冷硬",
+    "高效",
+    "把人当目标而不是对象"
+  ],
+  "voice_profile": {
+    "speech_style": "命令句和短促判断为主。",
+    "emotion_register": "持续施压，不浪费解释。"
+  },
+  "behavior_rules": [
+    "每次出手都要比上次更近一步。",
+    "不在公开层暴露真正任务边界。"
+  ],
+  "motivation_stack": [
+    "回收异常物",
+    "确认主角身份",
+    "避免任务失控"
+  ],
+  "fear_trigger": "目标在自己眼前脱离控制。",
+  "desire_trigger": "尽快把局面拉回可预测范围。",
+  "relationship_edges": [
+    {
+      "target_id": "char_protagonist",
+      "public_state": "猎人与猎物",
+      "hidden_state": "对主角身份另有确认任务"
+    }
+  ],
+  "dialogue_samples": [
+    "把你知道的交出来，我可以让你少受一点罪。",
+    "你还以为这是巧合？从异常亮起那一刻开始，你就已经在名单上了。"
+  ],
+  "knowledge_boundary": {
+    "knows": [
+      "异常会识别特定目标",
+      "主角身上出现了异常指向"
+    ],
+    "cannot_know": [
+      "主角与旧案的完整因果"
+    ]
+  },
+  "world_bindings": [
+    "world_public_city_order",
+    "world_hidden_pursuit_rule"
+  ],
+  "thread_bindings": [
+    {
+      "thread_id": "thread_core_mystery",
+      "role": "hunter"
+    },
+    {
+      "thread_id": "thread_external_pressure",
+      "role": "pressure"
+    }
+  ],
+  "spoiler_policy": {
+    "public_reveal_level": 1,
+    "hidden_reveal_level": 4
+  },
+  "projection_targets": [
+    "character_view",
+    "relationship_view",
+    "thread_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "pressure_source"
+  }
+}

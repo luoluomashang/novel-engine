@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence Ref",
+  "type": "object",
+  "required": ["chapter_id"],
+  "properties": {
+    "chapter_id": {"type": "string"},
+    "anchor": {"type": "string"},
+    "description": {"type": "string"}
+  },
+  "additionalProperties": true
+}

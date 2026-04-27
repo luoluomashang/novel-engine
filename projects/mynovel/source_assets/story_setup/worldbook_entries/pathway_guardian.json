@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "entry_id": "pathway_guardian",
+  "name": "守护途径",
+  "lifecycle_status": "active",
+  "category": "power_system",
+  "summary": "守护是最古老的规则之一，防御与反击强度取决于守护对象的'重量'，守护的对象越重要，力量越大，失去守护对象则途径崩解。",
+  "content_zh": "守护是最古老的规则之一，持有者的防御与反击强度取决于守护对象的'重量'，守护的对象越重要，力量越大；失去守护对象则途径崩解。",
+  "keys": [
+    "守护途径",
+    "守护对象",
+    "防御反击",
+    "守护重量",
+    "途径崩解"
+  ],
+  "binding_scope": "all_chapters",
+  "binding_targets": [],
+  "related_characters": [],
+  "related_threads": [],
+  "visibility": "open",
+  "reveal_policy": {
+    "mode": "open",
+    "reveal_at": "第1章起可用，建议在以守护途径适格者为对手或盟友的场景中引入",
+    "notes": "守护途径的'途径崩解'机制可设计为一个具体剧情节点，作为守护对象的戏剧性失去与强化节点；走此途角色主动寻找守护对象的逻辑可制造主动保护型冲突"
+  },
+  "enabled": true,
+  "tags": [
+    "途径",
+    "守护",
+    "防御",
+    "守护对象",
+    "规则系"
+  ],
+  "title": "守护途径",
+  "entry_type": "pathway",
+  "content": "守护是最古老的规则之一，持有者的防御与反击强度取决于守护对象的'重量'，守护的对象越重要，力量越大；失去守护对象则途径崩解。",
+  "secondary_keys": [
+    "守护重量",
+    "途径崩解"
+  ],
+  "insertion_phase": "context_pack",
+  "priority": "normal",
+  "activation_terms": [
+    "守护途径",
+    "守护对象",
+    "防御反击"
+  ],
+  "retrieval_weight": 0.7,
+  "projection_targets": [
+    "story_view",
+    "world_view"
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "worldbook"
+  }
+}

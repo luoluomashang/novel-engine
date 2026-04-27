@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "build_order": [
+    "reference_manifest",
+    "reference_summary",
+    "reference_report",
+    "dna_manifest",
+    "style_dna",
+    "scene_formulas",
+    "reader_hook_map",
+    "banned_patterns",
+    "prose_constraints",
+    "story_core_asset",
+    "character_cards",
+    "worldbook_entries",
+    "story_thread_pack",
+    "story_setup_manifest",
+    "project_playbook_asset",
+    "input_interpretation_policy",
+    "output_sidecar_contract",
+    "failure_mode_policy",
+    "planning_branch_registry",
+    "authoring_setup_manifest",
+    "planning_branch_proposal",
+    "base_view_manifest",
+    "effective_view_manifest",
+    "compiled_pack_manifest"
+  ],
+  "validation_order": [
+    "source_assets",
+    "published_views",
+    "runtime_facts",
+    "results",
+    "control_plane"
+  ]
+}

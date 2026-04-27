@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chapter Plan Source",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "plan_id",
+    "chapter_id",
+    "discussion_summary",
+    "user_intent_summary",
+    "chapter_role_options",
+    "must_hit_events",
+    "must_keep_constraints",
+    "relationship_focus",
+    "information_release_budget",
+    "ending_hook_options",
+    "scene_count_target",
+    "candidate_scene_axes",
+    "source_discussion_ref"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "plan_id": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "discussion_summary": {"type": "string"},
+    "user_intent_summary": {"type": "string"},
+    "chapter_role_options": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string"}
+    },
+    "must_hit_events": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {"type": "string"},
+          {"type": "object"}
+        ]
+      }
+    },
+    "must_keep_constraints": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "forbidden_moves": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "relationship_focus": {
+      "type": "object",
+      "required": ["pair", "from", "to", "progress_mode"],
+      "properties": {
+        "pair": {"type": "string"},
+        "from": {"type": "string"},
+        "to": {"type": "string"},
+        "progress_mode": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "information_release_budget": {
+      "type": "object",
+      "required": ["surface_truths", "withheld_truths", "release_rule"],
+      "properties": {
+        "surface_truths": {"type": "array", "items": {"type": "string"}},
+        "withheld_truths": {"type": "array", "items": {"type": "string"}},
+        "release_rule": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "emotion_curve_target": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "ending_hook_options": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string"}
+    },
+    "scene_count_target": {"type": "integer", "minimum": 1},
+    "candidate_scene_axes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["label", "what", "why", "where", "when", "how"],
+        "properties": {
+          "point_id": {"type": ["integer", "string"]},
+          "label": {"type": "string"},
+          "scene_title_hint": {"type": "string"},
+          "point_origin": {"type": "string"},
+          "who": {"type": "string"},
+          "what": {"type": "string"},
+          "why": {"type": "string"},
+          "where": {"type": "string"},
+          "when": {"type": "string"},
+          "how": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "alignment_notes": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "revision_notes": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "source_discussion_ref": {"type": "string"},
+    "user_confirmed_constraints": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "planning_trace": {"type": "object"}
+  },
+  "additionalProperties": true
+}

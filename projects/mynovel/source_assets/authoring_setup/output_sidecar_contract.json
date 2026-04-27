@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.0.0",
+  "summary_policy": {
+    "allowed": true,
+    "placement": "sidecar_only",
+    "forbidden_in_prose": true
+  },
+  "state_delta_policy": {
+    "allowed": true,
+    "placement": "sidecar_only",
+    "fact_layer_write_requires_finalize": true
+  },
+  "option_policy": {
+    "allowed": true,
+    "max_options": 4,
+    "must_be_world_actionable": true
+  },
+  "display_block_policy": {
+    "allowed_blocks": [
+      "summary",
+      "state_delta",
+      "options",
+      "warnings"
+    ],
+    "display_only_not_fact": [
+      "summary",
+      "options",
+      "warnings"
+    ]
+  },
+  "trigger_rules": [
+    "用户需要选择时允许 options sidecar。",
+    "章节或场景结束时允许 summary 和 state_delta sidecar。",
+    "正文内部不得插入作者解释块。"
+  ],
+  "meta_leak_forbidden": [
+    "本章功能",
+    "读者会看到",
+    "作为AI",
+    "创作意图是",
+    "下面将"
+  ],
+  "writer_visible_only_blocks": [
+    "beat_contract",
+    "failure_mode_checklist",
+    "planning_notes"
+  ],
+  "chapter_end_policy": {
+    "requires_hook": true,
+    "sidecar_after_prose_only": true,
+    "no_author_summary_inside_final_paragraph": true
+  },
+  "projection_targets": [
+    "authoring_view.output_policy"
+  ],
+  "source_discussion_ref": {
+    "document": "Novel_Engine_v2.0.1_高分交互预设与工作流技能落地方案.md",
+    "section": "5.2/output_sidecar_contract"
+  },
+  "summary_zh": "sidecar、展示层与正文边界已形成正式输出 contract。"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Authoring Setup Manifest",
+  "type": "object",
+  "required": ["schema_version", "asset_bundle_id", "generated_at", "producer_stage", "source_files", "content_hashes", "projection_targets", "consumer_contracts", "compile_hints"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "asset_bundle_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "producer_stage": {"type": "string"},
+    "source_files": {"type": "array"},
+    "content_hashes": {"type": "object"},
+    "projection_targets": {"type": "array"},
+    "published_view_targets": {"type": "array"},
+    "consumer_contracts": {"type": "object"},
+    "compile_hints": {"type": "object"}
+  },
+  "additionalProperties": true
+}

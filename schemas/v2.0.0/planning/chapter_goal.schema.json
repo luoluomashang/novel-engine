@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chapter Goal",
+  "type": "object",
+  "required": [
+    "chapter_id",
+    "chapter_role",
+    "chapter_function",
+    "plot_progress",
+    "relationship_progress",
+    "information_release",
+    "reader_hook_target",
+    "ending_question",
+    "must_achieve",
+    "forbidden",
+    "target_reader_effect",
+    "summary"
+  ],
+  "properties": {
+    "chapter_id": {"type": "string"},
+    "chapter_role": {"type": "string"},
+    "chapter_function": {"type": "string"},
+    "plot_progress": {
+      "type": "object",
+      "required": ["chapter_task", "arc_task", "continuity_rule"],
+      "properties": {
+        "chapter_task": {"type": "string"},
+        "arc_task": {"type": "string"},
+        "continuity_rule": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "relationship_progress": {
+      "type": "object",
+      "required": ["pair", "from", "to", "progress_mode"],
+      "properties": {
+        "pair": {"type": "string"},
+        "from": {"type": "string"},
+        "to": {"type": "string"},
+        "progress_mode": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "information_release": {
+      "type": "object",
+      "required": ["surface_truths", "withheld_truths", "release_rule"],
+      "properties": {
+        "surface_truths": {"type": "array", "items": {"type": "string"}},
+        "withheld_truths": {"type": "array", "items": {"type": "string"}},
+        "release_rule": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "reader_hook_target": {
+      "type": "object",
+      "required": ["hook_type", "target_emotion", "delivery"],
+      "properties": {
+        "hook_type": {"type": "string"},
+        "target_emotion": {"type": "string"},
+        "delivery": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "ending_question": {"type": "string"},
+    "must_achieve": {"type": "array", "items": {"type": "string"}},
+    "forbidden": {"type": "array", "items": {"type": "string"}},
+    "target_reader_effect": {"type": "array", "items": {"type": "string"}},
+    "summary": {"type": "string"}
+  },
+  "additionalProperties": true
+}

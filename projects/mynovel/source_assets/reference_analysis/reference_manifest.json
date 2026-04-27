@@ -1,0 +1,17 @@
+{
+  "schema_version": "2.0.0",
+  "asset_bundle_id": "reference-analysis:mynovel",
+  "generated_at": "2025-07-14T08:00:00+00:00",
+  "producer_stage": "reference_analysis",
+  "source_files": [
+    "references/raw/天启预报.txt"
+  ],
+  "content_hashes": {
+    "source_assets/reference_analysis/reference_summary.json": "",
+    "source_assets/reference_analysis/reports/天启预报.json": ""
+  },
+  "depends_on": [],
+  "status": "ready",
+  "reference_ids": ["天启预报"],
+  "references": ["天启预报.txt"]
+}

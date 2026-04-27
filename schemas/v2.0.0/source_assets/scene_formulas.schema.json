@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scene Formulas",
+  "type": "object",
+  "required": ["schema_version", "formulae", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "formulae": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

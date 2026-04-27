@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Banned Patterns",
+  "type": "object",
+  "required": ["schema_version", "patterns", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "patterns": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

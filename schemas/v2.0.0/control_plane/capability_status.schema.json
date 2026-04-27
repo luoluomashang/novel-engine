@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Capability Status",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "stages"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "stages": {"type": "object"},
+    "capabilities": {"type": "object"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Character Card Asset",
+  "allOf": [
+    {"$ref": "../common/schema_envelope.schema.json"},
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "character_id",
+        "lifecycle_status",
+        "name",
+        "role",
+        "public_profile",
+        "hidden_profile",
+        "personality_core",
+        "voice_profile",
+        "behavior_rules",
+        "motivation_stack",
+        "fear_trigger",
+        "desire_trigger",
+        "relationship_edges",
+        "dialogue_samples",
+        "knowledge_boundary",
+        "world_bindings",
+        "thread_bindings",
+        "spoiler_policy",
+        "projection_targets",
+        "source_discussion_ref"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "character_id": {"type": "string"},
+        "lifecycle_status": {"type": "string"},
+        "name": {"type": "string"},
+        "role": {"type": "string"},
+        "public_profile": {"type": "object"},
+        "hidden_profile": {"type": "object"},
+        "personality_core": {"type": "array"},
+        "voice_profile": {"type": "object"},
+        "behavior_rules": {"type": "array"},
+        "motivation_stack": {"type": "array"},
+        "fear_trigger": {"type": "string"},
+        "desire_trigger": {"type": "string"},
+        "relationship_edges": {"type": "array"},
+        "dialogue_samples": {"type": "array"},
+        "knowledge_boundary": {"type": "object"},
+        "world_bindings": {"type": "array"},
+        "thread_bindings": {"type": "array"},
+        "spoiler_policy": {"type": "object"},
+        "projection_targets": {"type": "array"},
+        "source_discussion_ref": {"type": "object"}
+      },
+      "additionalProperties": true
+    }
+  ]
+}

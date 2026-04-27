@@ -1,0 +1,76 @@
+{
+  "schema_version": "2.0.0",
+  "character_id": "lin_chang_xi",
+  "name": "林长熙",
+  "role": "love_interest_1",
+  "age": 20,
+  "gender": "女",
+  "lifecycle_status": "active",
+  "first_appearance_hint": "第1-3章，与吴黎同住一个城中村出租屋区域，开篇即出现",
+  "identity_surface": "某综合大学大三学生，守护途径适格者，外表普通但已觉醒，平时刻意低调隐藏身份",
+  "identity_hidden": "守护途径觉醒者，等级中阶，守护对象一直是吴黎（即使他本人不知道）——这条线在中期才会被揭开",
+  "personality_core": ["隐忍式爱意", "温柔强大", "情绪稳定型", "实际行动派"],
+  "personality_tags": [
+    "温柔强大",
+    "情绪稳定型",
+    "隐忍式爱意",
+    "实际行动派",
+    "边界感克制"
+  ],
+  "verbal_tic_or_habit": "打电话开头永远是「吃了没」，不管几点；习惯性把东西递到吴黎手边而不是等他开口要；被吴黎说谢谢的时候会微皱一下眉，像在说「谢什么」但嘴上什么都不说",
+  "relationship_to_protagonist": "青梅竹马，邻家姐姐，守护途径觉醒者，吴黎不知道她已觉醒",
+  "emotional_drive": "她的守护途径力量与守护吴黎的意志直接绑定，不是因为神楔，而是因为那个从小就硬撑的少年本人——途径力量与情感的双重守护，是全书人间尺度的情感锚",
+  "arc_summary": "从「守在原地等他偶尔回头」到「主动踏进他的危险里」——不是因为变强，是因为终于不肯再装作不知道",
+  "appearance_hint": "干净清透、笑起来有酒窝、总穿便服从不打扮",
+  "projection_targets": ["character_view", "relationship_view", "thread_view"],
+  "spoiler_policy": {
+    "public_reveal_level": 1,
+    "hidden_reveal_level": 4
+  },
+  "public_profile": {
+    "goal": "守护吴黎，确保他安全",
+    "state": "主动低调，隐藏守护途径觉醒者身份",
+    "surface_identity": "某综合大学大三学生，表面普通，实为守护途径适格者"
+  },
+  "hidden_profile": {
+    "truth": "守护途径中阶觉醒者，守护对象一直是吴黎，力量与守护意志直接绑定",
+    "pressure": "守护途径力量若被发现会被超凡组织纳入管控体系；同时不想让吴黎知道自己已觉醒"
+  },
+  "voice_profile": {
+    "speech_style": "打电话开头永远是「吃了没」，习惯把东西递到吴黎手边，被道谢时微皱眉什么都不说",
+    "emotion_register": "温柔稳定，把担心藏在日常关心里，从不点破"
+  },
+  "behavior_rules": [
+    "刻意把守护途径能力藏在生活关心里使用",
+    "不主动暴露觉醒者身份给吴黎",
+    "吴黎遇险时会以不暴露能力的方式介入"
+  ],
+  "motivation_stack": ["守护从小就硬撑的吴黎", "弄清守护途径与神楔是否存在某种联系", "在不让他察觉的前提下陪伴"],
+  "fear_trigger": "吴黎因为神楔的代价而真的崩坏，自己的守护变成无能为力",
+  "desire_trigger": "某一天能直接告诉他「我一直在守护你」，而不是用借口遮掩",
+  "relationship_edges": [
+    {
+      "target_id": "wu_li",
+      "public_state": "青梅竹马，邻家姐姐式亲近",
+      "hidden_state": "守护途径觉醒者，守护对象即吴黎，他不知道"
+    }
+  ],
+  "dialogue_samples": [
+    "吃了没？",
+    "我就是路过。",
+    "你别撑那么硬……偶尔可以让别人帮你的。"
+  ],
+  "knowledge_boundary": {
+    "knows": ["吴黎身边出现了超凡异常", "自己的守护途径力量与守护吴黎的意志绑定"],
+    "cannot_know": ["神楔的存在和来历", "吴黎使用神楔的代价有多重"]
+  },
+  "world_bindings": ["the_veil", "qualified_ones", "pathway_guardian"],
+  "thread_bindings": [
+    {"thread_id": "thread_harem_arc", "role": "anchor"},
+    {"thread_id": "thread_core_mystery", "role": "side"}
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "core_cast"
+  }
+}

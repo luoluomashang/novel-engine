@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0.0",
+  "asset_type": "worldbook_entries",
+  "active_entry_ids": [
+    "cost_mechanism",
+    "divine_wedge",
+    "pathway_abyss",
+    "pathway_destruction",
+    "pathway_guardian",
+    "pathway_life",
+    "pathway_mystery",
+    "pathway_truth",
+    "qualified_ones",
+    "six_pathways_overview",
+    "the_veil"
+  ],
+  "inactive_entry_ids": [
+    "world_hidden_protagonist_link",
+    "world_hidden_pursuit_rule",
+    "world_public_city_order",
+    "world_public_normal_blindness"
+  ],
+  "archived_entry_ids": [],
+  "default_enabled_sets": [
+    "cost_mechanism",
+    "divine_wedge",
+    "pathway_abyss",
+    "pathway_destruction",
+    "pathway_guardian",
+    "pathway_life",
+    "pathway_mystery",
+    "pathway_truth",
+    "qualified_ones",
+    "six_pathways_overview",
+    "the_veil",
+    "world_hidden_protagonist_link",
+    "world_hidden_pursuit_rule",
+    "world_public_city_order",
+    "world_public_normal_blindness"
+  ],
+  "updated_at": "2026-04-26T13:47:45+00:00"
+}

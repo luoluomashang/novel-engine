@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "View Build Report",
+  "type": "object",
+  "required": ["schema_version", "build_id", "generated_at", "status", "base_views", "effective_views", "compiled_packs", "conflicts", "errors"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "build_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "status": {"type": "string"},
+    "base_views": {"type": "object"},
+    "effective_views": {"type": "object"},
+    "compiled_packs": {"type": "object"},
+    "conflicts": {"type": "array"},
+    "errors": {"type": "array"}
+  },
+  "additionalProperties": true
+}

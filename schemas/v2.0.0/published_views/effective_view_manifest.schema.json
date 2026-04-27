@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Effective View Manifest",
+  "type": "object",
+  "required": ["schema_version", "base_build_id", "applied_fact_ids", "conflict_count", "generated_at", "consumer_ready"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "base_build_id": {"type": "string"},
+    "applied_fact_ids": {"type": "array"},
+    "conflict_count": {"type": "integer"},
+    "generated_at": {"type": "string"},
+    "consumer_ready": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}

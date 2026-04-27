@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chapter Delta",
+  "type": "object",
+  "required": ["schema_version", "chapter_id", "facts", "summary_for_next_chapter", "status"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "chapter_id": {"type": "string"},
+    "facts": {"type": "array"},
+    "summary_for_next_chapter": {"type": "string"},
+    "status": {"type": "string"},
+    "field_changes": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

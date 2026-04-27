@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prose Constraints",
+  "type": "object",
+  "required": ["schema_version", "sentence_style", "dialogue_ratio_target", "show_not_tell", "summary_zh"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "sentence_style": {"type": "array"},
+    "dialogue_ratio_target": {
+      "oneOf": [
+        {"type": "string"},
+        {"type": "object"}
+      ]
+    },
+    "show_not_tell": {"type": "array"},
+    "summary_zh": {"type": "string"}
+  },
+  "additionalProperties": true
+}

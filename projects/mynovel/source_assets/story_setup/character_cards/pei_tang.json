@@ -1,0 +1,76 @@
+{
+  "schema_version": "2.0.0",
+  "character_id": "pei_tang",
+  "name": "裴棠",
+  "role": "love_interest_2",
+  "age": 17,
+  "gender": "女",
+  "lifecycle_status": "active",
+  "first_appearance_hint": "第5-10章，以「新生活动偶遇」方式出现，初看只是普通学妹",
+  "identity_surface": "同校大一计算机系新生，学生会资讯部助理，平时话不多但存在感极强，常在吴黎视野边缘出现",
+  "identity_hidden": "神秘途径觉醒者，能感应到超凡世界中人类理性无法触及的信息残片；某暗线超凡组织的外围探查者，年龄是掩护，能力是真实的；她感应到了附近存在某种极为异常的'未知残响'，追踪而来接近吴黎——她感知到的只是异常的边缘信号，完全不知道来源是神楔，更不知道有'神楔'这回事。任务内部代号「未知源追踪」",
+  "personality_core": ["信息差掌控者", "腹黑双轨", "情绪不泄露", "算计被打破时的失控型心动"],
+  "personality_tags": [
+    "腹黑双轨",
+    "信息差掌控者",
+    "情绪不泄露",
+    "碎片化真心",
+    "算计被打破时的失控型心动"
+  ],
+  "verbal_tic_or_habit": "对话到关键节点习惯低头玩手机，给对方制造「她没在听」的错觉，实际上一字不漏；用「是吗，好巧」回应任何试探性话题，语气中性，但会歪头——歪头代表她在认真评估；被吴黎无意间破坏计划时会停顿0.5秒，然后说「……行」，跟吴黎的「行吧」口音不同但意思一样：接受现实",
+  "relationship_to_protagonist": "表面是同届学妹、偶然相识的普通同学；实为初期以任务为目的的接近者；中期因「预期被打破」产生真实情感；是神楔谜底线的重要信息节点",
+  "emotional_drive": "她的组织告诉她神楔宿主是「高价值超凡变量」，她做好了应对一个清醒算计者或一个无知被选中的傻瓜的准备——唯独没准备好应对一个自嘲着死撑、每次出招前先说「理论上没问题」的普通大学生。情感线驱动逻辑是「被打破预期而心动，以及第一次发现自己的计算里没有留自己的位置」",
+  "arc_summary": "从「执行任务的旁观者」到「主动叛离组织，用信息差反过来护住吴黎」——她用来对付别人的武器最后成了她保护人的方式",
+  "appearance_hint": "小巧精致、刘海遮额、眼神过于沉静（与年龄不符）",
+  "projection_targets": ["character_view", "relationship_view", "thread_view"],
+  "spoiler_policy": {
+    "public_reveal_level": 1,
+    "hidden_reveal_level": 4
+  },
+  "public_profile": {
+    "goal": "追踪感应到的未知残响，确认来源",
+    "state": "伪装成普通学妹，实际在执行暗线追踪任务",
+    "surface_identity": "某综合大学大一计算机系学生，表面是个爱玩手机的腹黑学妹"
+  },
+  "hidden_profile": {
+    "truth": "神秘途径觉醒者，能感应超凡世界中理性无法触及的信息残片；某暗线组织的外围探查者，感应到吴黎身边的未知残响",
+    "pressure": "组织要求她评估并上报，但她感应到的只是边缘信号，根本无法确认来源是什么"
+  },
+  "voice_profile": {
+    "speech_style": "关键节点低头玩手机，用「是吗，好巧」+歪头回应试探，话永远说七分",
+    "emotion_register": "克制、算计，但偶尔把那三分藏进一个多余的眼神"
+  },
+  "behavior_rules": [
+    "重要场合低头玩手机（实际一字不漏在听）",
+    "不主动透露自己的真实目的",
+    "被吴黎无意中破坏计划时停顿0.5秒说「……行」"
+  ],
+  "motivation_stack": ["追踪未知残响的来源", "弄清楚吴黎身上到底发生了什么", "（逐渐）在任务之外想守住吴黎这个人"],
+  "fear_trigger": "神秘途径带来的认知侵蚀越来越深，某一天清醒与混沌的边界消失",
+  "desire_trigger": "第一次发现自己的计算里没有留自己的位置——想留下",
+  "relationship_edges": [
+    {
+      "target_id": "wu_li",
+      "public_state": "腹黑学妹，时不时出现在他附近",
+      "hidden_state": "在观察他身上的未知残响，被他打破预期后逐渐心动"
+    }
+  ],
+  "dialogue_samples": [
+    "是吗，好巧。",
+    "……行。",
+    "我只是碰巧路过这里的。（第三次这周了）"
+  ],
+  "knowledge_boundary": {
+    "knows": ["吴黎身边存在超凡世界理性层无法解释的信息残响", "某暗线组织在关注这个异常"],
+    "cannot_know": ["神楔的存在", "那个「未知残响」实际上就是神楔的边缘信号"]
+  },
+  "world_bindings": ["the_veil", "qualified_ones", "pathway_mystery"],
+  "thread_bindings": [
+    {"thread_id": "thread_core_mystery", "role": "tracker"},
+    {"thread_id": "thread_harem_arc", "role": "late_joiner"}
+  ],
+  "source_discussion_ref": {
+    "brief": "story_setup_brief.json",
+    "section": "core_cast"
+  }
+}

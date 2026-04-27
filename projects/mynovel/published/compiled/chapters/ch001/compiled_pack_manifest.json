@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0.0",
+  "chapter_id": "ch001",
+  "generated_at": "2026-04-26T15:28:21+00:00",
+  "dependencies": [
+    "chapters/ch001/scene_beats.json",
+    "chapters/ch001/context_query.json",
+    "chapters/ch001/context_permission_source.json",
+    "published/effective_views/story_view.json",
+    "published/effective_views/progression_view.json"
+  ],
+  "status": "partial",
+  "consumer_ready": false,
+  "artifacts": {
+    "permission_pack": {
+      "path": "published/compiled/chapters/ch001/permission_pack.json",
+      "status": "ready",
+      "generated_at": "2026-04-26T15:27:23+00:00",
+      "summary_zh": "章节权限包已按 v2 bridge compiled pack 语义落盘。",
+      "source_path": "chapters/ch001/context_permission_source.json"
+    },
+    "retrieval_bundle": {
+      "path": "published/compiled/chapters/ch001/retrieval_bundle.json",
+      "status": "ready",
+      "generated_at": "2026-04-26T15:28:21+00:00",
+      "summary_zh": "已召回角色 3 个、世界信息 0 条、开放钩子 2 条。 但存在 2 项 retrieval 告警。",
+      "health_status": "degraded"
+    },
+    "context_pack": {
+      "path": "published/compiled/chapters/ch001/context_pack.json",
+      "status": "ready",
+      "generated_at": "2026-04-26T15:28:21+00:00",
+      "summary_zh": "已为 ch001 编译上下文：角色 3 个，世界信息 0 条，开放钩子 2 条。 但 retrieval 存在 2 项告警，当前 pack 为降级结果。",
+      "health_status": "degraded"
+    }
+  },
+  "build_id": "compiled-pack:2026-04-26T15:27:23+00:00"
+}
